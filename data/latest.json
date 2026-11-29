@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-11-28T03:20:47Z",
+ "generatedAt": "2026-11-29T02:08:49Z",
  "days": 30,
  "feeds": [
   {
@@ -9,7 +9,7 @@
    "feedUrl": "https://dev.classmethod.jp/feed/",
    "error": "",
    "parsed": 30,
-   "latest": "2026-11-28T01:15:36Z"
+   "latest": "2026-11-28T22:11:13Z"
   },
   {
    "name": "メルカリ Engineering Blog",
@@ -23,7 +23,7 @@
   {
    "name": "LINEヤフー Tech Blog",
    "ok": true,
-   "count": 13,
+   "count": 12,
    "feedUrl": "https://techblog.lycorp.co.jp/ja/feed/index.xml",
    "error": "",
    "parsed": 50,
@@ -59,7 +59,7 @@
   {
    "name": "SmartHR Tech Blog",
    "ok": true,
-   "count": 24,
+   "count": 23,
    "feedUrl": "https://tech.smarthr.jp/feed",
    "error": "",
    "parsed": 30,
@@ -77,7 +77,7 @@
   {
    "name": "ZOZO TECH BLOG",
    "ok": true,
-   "count": 6,
+   "count": 5,
    "feedUrl": "https://techblog.zozo.com/feed",
    "error": "",
    "parsed": 30,
@@ -86,7 +86,7 @@
   {
    "name": "マネーフォワード Developers Blog",
    "ok": true,
-   "count": 4,
+   "count": 3,
    "feedUrl": "https://moneyforward-dev.jp/feed",
    "error": "",
    "parsed": 30,
@@ -104,7 +104,7 @@
   {
    "name": "Sansan Builders Box",
    "ok": true,
-   "count": 22,
+   "count": 21,
    "feedUrl": "https://buildersbox.corp-sansan.com/feed",
    "error": "",
    "parsed": 30,
@@ -176,7 +176,7 @@
   {
    "name": "Meta Engineering",
    "ok": true,
-   "count": 9,
+   "count": 8,
    "feedUrl": "https://engineering.fb.com/feed/",
    "error": "",
    "parsed": 9,
@@ -185,7 +185,7 @@
   {
    "name": "Stripe Engineering",
    "ok": true,
-   "count": 4,
+   "count": 3,
    "feedUrl": "https://stripe.com/blog/feed.rss",
    "error": "",
    "parsed": 10,
@@ -291,7 +291,7 @@
   {
    "name": "Martin Fowler",
    "ok": true,
-   "count": 10,
+   "count": 8,
    "feedUrl": "https://martinfowler.com/feed.atom",
    "error": "",
    "parsed": 30,
@@ -372,76 +372,139 @@
  ],
  "items": [
   {
-   "id": "2863c566120c702e",
+   "id": "2b760b337c3de773",
    "blog": "DevelopersIO（クラスメソッド）",
    "category": "国内企業",
-   "title": "集約したCloudWatch Alarmの通知に発生元のアカウントIDを出すなら、Step Functionsで取り出そう",
-   "url": "https://dev.classmethod.jp/articles/centralized-cloudwatch-alarm-notification-source-account-id/",
-   "publishedAt": "2026-11-28T01:15:36Z",
-   "summary": "集約したCloudWatch Alarmの通知に発生元のアカウントIDを出そうとしたところ、EventBridgeのInput Transformerでは取り出せませんでした。取り"
+   "title": "GitHubの2FAだけでは中継型フィッシングを防げない ― パスキーとFIDO2セキュリティキーで守る",
+   "url": "https://dev.classmethod.jp/articles/20261129-protect-github-from-aitm-phishing-with-passkeys-and-fido2-keys/",
+   "publishedAt": "2026-11-28T22:11:13Z",
+   "summary": "GitHubのセキュリティ対策について、リアルタイム中継フィッシングなどの実在する脅威に対抗するため、セキュリティキーの活用を含めた多層防御について解説します。"
   },
   {
-   "id": "4dc0fcdfefbdb428",
+   "id": "11a8550e1eee7f64",
    "blog": "DevelopersIO（クラスメソッド）",
    "category": "国内企業",
-   "title": "Amazon RDS for PostgreSQL 18.7 を試してみた",
-   "url": "https://dev.classmethod.jp/articles/rds-postgresql-18-7-minor-versions-cve-eol/",
-   "publishedAt": "2026-11-27T18:04:11Z",
-   "summary": "PostgreSQL コミュニティが 2026年11月12日に公開したマイナーバージョンが、RDS で利用可能になりました。52 件の脆弱性が修正され、14 系は 14.25 が最"
+   "title": "[アップデート] Aurora の DB クラスターがインスタンスごと 1 回の操作で削除できるようになりました",
+   "url": "https://dev.classmethod.jp/articles/aurora-cluster-delete-with-instance/",
+   "publishedAt": "2026-11-28T21:13:59Z",
+   "summary": "なんで消せないんだ。とずっと思っていたが、ついに消せるように"
   },
   {
-   "id": "765893bb612ea7f1",
+   "id": "5393a4cef30d70b8",
    "blog": "DevelopersIO（クラスメソッド）",
    "category": "国内企業",
-   "title": "ELB for Envoy 経由で Aurora（PostgreSQL / MySQL）への DB 接続を試してみた",
-   "url": "https://dev.classmethod.jp/articles/elb-for-envoy-aurora-tcp-proxy/",
-   "publishedAt": "2026-11-27T17:34:52Z",
-   "summary": "Aurora PostgreSQL は、ELB for Envoy の tcp_proxy 経由で EC2 から接続できました。Aurora MySQL は、フィルターのタイムアウ"
+   "title": "Kiro Enterprise で GPT 6 Luna が Preview として利用できるようになりました",
+   "url": "https://dev.classmethod.jp/articles/kiro-enterprise-gpt-6-luna/",
+   "publishedAt": "2026-11-28T15:48:58Z",
+   "summary": "GPT 6 Luna が Kiro Enterprise で Preview として提供開始されました。クレジット倍率は前バージョンの GPT-5.6 Luna の 3分の1です。"
   },
   {
-   "id": "6a944cdeec00f272",
+   "id": "d5529ba7f15fc706",
    "blog": "DevelopersIO（クラスメソッド）",
    "category": "国内企業",
-   "title": "[アップデート] Generative AI Use Cases（GenU）v5.6.0 で管理者が全ユーザーのトークン数と概算料金を管理できるようになりました",
-   "url": "https://dev.classmethod.jp/articles/genu-v560-admin-token-usage-mng/",
-   "publishedAt": "2026-11-27T17:20:34Z",
-   "summary": "盾マークみたいなところから使える"
+   "title": "ELB for Envoy で Transit Gateway 越しの別 VPC の ALB へ HTTPS でリバースプロキシしてみた",
+   "url": "https://dev.classmethod.jp/articles/elb-for-envoy-transit-gateway-1to1-nat/",
+   "publishedAt": "2026-11-28T15:11:23Z",
+   "summary": "ELB for Envoy から別 VPC の ALB へ、通常の Transit Gateway 経由でも、CIDR が重複する VPC をつなぐ 1:1 NAT 経由でも、ホス"
   },
   {
-   "id": "712d6b690c8749ce",
+   "id": "a9d56c1cb4e69072",
    "blog": "DevelopersIO（クラスメソッド）",
    "category": "国内企業",
-   "title": "CloudWatch エージェントのログ収集パスを変更する手順（SSM パラメータストア + Run Command）",
-   "url": "https://dev.classmethod.jp/articles/cloudwatch-agent-change-log-path/",
-   "publishedAt": "2026-11-27T15:04:36Z",
-   "summary": "CloudWatch エージェントの設定をSSMパラメータストアで管理している場合、EC2（Windows）でログ収集パスを変更する手順を、パラメータ編集からRun Command"
+   "title": "Amazon Route 53 のアフィニティルーティングを試してみた",
+   "url": "https://dev.classmethod.jp/articles/amazon-route53-az-affinity-routing/",
+   "publishedAt": "2026-11-28T14:20:29Z",
+   "summary": "Amazon Route 53 のアフィニティルーティング（affinity routing）を試しました。クライアントと同じ AZ のレコードが返ること、なければ Zone Gr"
   },
   {
-   "id": "a7fc566a739727d6",
+   "id": "5e54194cea832a87",
    "blog": "DevelopersIO（クラスメソッド）",
    "category": "国内企業",
-   "title": "Elastic Load Balancing for Envoy の ddos_protection と AWS WAF 連携を試してみた",
-   "url": "https://dev.classmethod.jp/articles/aws-elb-for-envoy-syn-cookie-waf/",
-   "publishedAt": "2026-11-27T14:58:20Z",
-   "summary": "ddos_protection の SYN cookie mode を continuous にすると、SYN-ACK の形が変わり、不正な ACK に SYN-ACK を再送しな"
+   "title": "Amazon Kinesis Data Streams がサポートしたキューを試してみた",
+   "url": "https://dev.classmethod.jp/articles/kinesis-data-streams-queues-getting-started/",
+   "publishedAt": "2026-11-28T12:40:04Z",
+   "summary": "Amazon Kinesis Data Streams で、オンデマンドモードのデータストリームから、シャードを意識せずにデータを受信できるようになりました。AWS CLI でキュ"
   },
   {
-   "id": "730a42fc8278fccd",
+   "id": "8f2a7514f98e7006",
    "blog": "DevelopersIO（クラスメソッド）",
    "category": "国内企業",
-   "title": "【2027 Japan All AWS Credentials Engineers】 Microcredentialsを受験して、バッジを取得してみた！",
-   "url": "https://dev.classmethod.jp/articles/202611-mitsuguchi-awsexam-microcredentials-serverless/",
-   "publishedAt": "2026-11-27T14:47:57Z",
-   "summary": "2027年から AWS 認定に加えて Microcredentials の取得が条件になります。実際に「AWS サーバーレスの実証」を受験して合格しましたので、流れや難易度、受験し"
+   "title": "[アップデート] Amazon CloudWatch Query Studio でクエリを保存して再利用できるようになったので試してみた",
+   "url": "https://dev.classmethod.jp/articles/cloudwatch-query-studio-saved-queries/",
+   "publishedAt": "2026-11-28T11:41:40Z",
+   "summary": "Amazon CloudWatch の Query Studio でクエリを保存・再利用できるようになったので、コンソールと AWS CLI からの操作を試してみました。"
   },
   {
-   "id": "d4abca3d9680a81a",
+   "id": "fe5fe385fe79456b",
    "blog": "DevelopersIO（クラスメソッド）",
    "category": "国内企業",
-   "title": "CodeCommit のマージ方式（Fast Forward / 3-way / Squash）の違い、複数人が続けてマージするとエラーになる理由",
-   "url": "https://dev.classmethod.jp/articles/codecommit-merge-methods/",
-   "publishedAt": "2026-11-27T14:09:33Z",
-   "summary": "複数人が AWS CodeCommit の main ブランチへ続けてマージするときに、2人目以降がエラーになった経験はありませんか？Fast Forward、3-way、Squa"
+   "title": "Amazon OpenSearch Service Optimized engine で index を S3 Tables へ公開してみた",
+   "url": "https://dev.classmethod.jp/articles/opensearch-publish-indices-s3-tables/",
+   "publishedAt": "2026-11-28T10:02:56Z",
+   "summary": "index を公開してできたテーブルを、DuckDB から S3 Tables の table bucket を指定して、集計クエリで照会できました。catalog publish"
+  },
+  {
+   "id": "842882fc91b5ecca",
+   "blog": "DevelopersIO（クラスメソッド）",
+   "category": "国内企業",
+   "title": "初めて技術書典に出展してみました（技術書典21・『筋肉を支える技術』）",
+   "url": "https://dev.classmethod.jp/articles/techbookfest21-first-exhibit-muscle-tech-book/",
+   "publishedAt": "2026-11-28T09:52:06Z",
+   "summary": ""
+  },
+  {
+   "id": "a9bbc03645b3849f",
+   "blog": "DevelopersIO（クラスメソッド）",
+   "category": "国内企業",
+   "title": "AWS IoT Core の HTTP ルールアクションを専用 IPv6 レンジだけ許可した API Gateway で受けてみた",
+   "url": "https://dev.classmethod.jp/articles/aws-iot-core-http-action-ipv6-ranges/",
+   "publishedAt": "2026-11-28T09:31:55Z",
+   "summary": "AAAA レコードだけを公開した API Gateway へ IoT Core のルールから送信したところ、送信元は東京リージョンのレンジ 2406:da33:4000::/48 "
+  },
+  {
+   "id": "c3ae2bd84ab78a0e",
+   "blog": "DevelopersIO（クラスメソッド）",
+   "category": "国内企業",
+   "title": "ELB for Envoy を NLB 経由の PrivateLink で別 VPC に公開してみた",
+   "url": "https://dev.classmethod.jp/articles/elb-for-envoy-privatelink-nlb/",
+   "publishedAt": "2026-11-28T08:11:43Z",
+   "summary": "プロキシの IP を NLB の ip ターゲットに登録し、その NLB をエンドポイントサービスにすると、別 VPC の EC2 からのリクエストに PrivateLink 経由"
+  },
+  {
+   "id": "ac4ae4e964b4b458",
+   "blog": "DevelopersIO（クラスメソッド）",
+   "category": "国内企業",
+   "title": "無料提供が始まった Basic OpenTelemetry enrichment を有効にして Lambda のメトリクスを PromQL で取得してみた",
+   "url": "https://dev.classmethod.jp/articles/cloudwatch-basic-otel-enrichment-promql/",
+   "publishedAt": "2026-11-28T07:10:47Z",
+   "summary": "start-otel-enrichment で、課金対象の resource tag enrichment（取り込みに1GB あたり $0.50）を省いた Basic OpenTe"
+  },
+  {
+   "id": "c3a48f94d10e5162",
+   "blog": "DevelopersIO（クラスメソッド）",
+   "category": "国内企業",
+   "title": "CloudWatch の AWS 提供メトリクスに基本エンリッチメントの概念が生まれ、追加料金無しで OpenTelemetry メトリクス化できるようになりました（リソースタグも含める場合は追加課金）",
+   "url": "https://dev.classmethod.jp/articles/cloudwatch-aws-vended-basic-metric-free/",
+   "publishedAt": "2026-11-28T05:56:47Z",
+   "summary": "PromQL を使わない理由がどんどん消えていく"
+  },
+  {
+   "id": "73e5807126638afa",
+   "blog": "DevelopersIO（クラスメソッド）",
+   "category": "国内企業",
+   "title": "ELB for Envoy の IP 1 つあたりの帯域と同時接続数を測ってみた",
+   "url": "https://dev.classmethod.jp/articles/elb-for-envoy-per-ip-throughput/",
+   "publishedAt": "2026-11-28T05:52:27Z",
+   "summary": "Elastic Load Balancing (ELB) for Envoy 経由で Nginx の HTTP 配信性能を m9g.2xlarge で測ると、IP 1 つあたり約 "
+  },
+  {
+   "id": "5b416d19b33392ef",
+   "blog": "DevelopersIO（クラスメソッド）",
+   "category": "国内企業",
+   "title": "AWS re:Invent 2026 を日本から学び、楽しむ方法 ― ライブ配信の登録、日本時間のスケジュール、振り返りイベントまで #AWSreInvent",
+   "url": "https://dev.classmethod.jp/articles/20261128-aws-reinvent-2026-from-japan/",
+   "publishedAt": "2026-11-28T04:49:59Z",
+   "summary": "現地に行かなくても AWS re:Invent 2026 は日本から学べます。無料のライブ配信「Live from re:Invent」の登録手順、日本時間のキーノートと配信スケジ"
   },
   {
    "id": "3dae5460a491db95",
@@ -451,69 +514,6 @@
    "url": "https://engineering.atspotify.com/2026/11/september-29-outage-incident-report-what-we-learnt/",
    "publishedAt": "2026-11-27T14:00:11Z",
    "summary": "On September 29, Spotify experienced an outage that disrupted users’ access to the platfor"
-  },
-  {
-   "id": "f4a6e884e10c34b9",
-   "blog": "DevelopersIO（クラスメソッド）",
-   "category": "国内企業",
-   "title": "OpenSearch Service の新エンジンがサポートした join、高カーディナリティ集計、query DSL を試してみた",
-   "url": "https://dev.classmethod.jp/articles/opensearch-new-engine-joins-and-dsl/",
-   "publishedAt": "2026-11-27T13:43:52Z",
-   "summary": "単一ノードの新エンジンドメインで、100 万件のログに対し、PPL と SQL による約 51 万件の span との join、PPL の lookup、distinct な値の"
-  },
-  {
-   "id": "90c48d8ea1116975",
-   "blog": "DevelopersIO（クラスメソッド）",
-   "category": "国内企業",
-   "title": "Amazon OpenSearch Service が対応した OpenSearch 3.9 を試してみた",
-   "url": "https://dev.classmethod.jp/articles/opensearch-3-9-vector-compression-base64/",
-   "publishedAt": "2026-11-27T12:56:17Z",
-   "summary": "OpenSearch 3.9 でサポートされた half_float 型（1 次元 16 bit）、bf16 エンコーダ、2 bit・4 bit のスカラー量子化について、インデッ"
-  },
-  {
-   "id": "2cab88cb697fbd6e",
-   "blog": "DevelopersIO（クラスメソッド）",
-   "category": "国内企業",
-   "title": "NVIDIAのVLM「Cosmos 3」をローカルで触ってみた",
-   "url": "https://dev.classmethod.jp/articles/local-vlm-nvidia-cosmos/",
-   "publishedAt": "2026-11-27T11:46:13Z",
-   "summary": "NVIDIAのオープンなVLM「Cosmos 3」を、DGX Spark上のローカル環境でセットアップしてみました。uvのインストールから公式サンプルの実行、自分で撮った猫の画像を"
-  },
-  {
-   "id": "875f877af5f08e53",
-   "blog": "DevelopersIO（クラスメソッド）",
-   "category": "国内企業",
-   "title": "【登壇レポート】 勉強会 opsmethod#5 「Claudeを活用した、 運用報告書作成の自動化・効率化」というタイトルで登壇しました！",
-   "url": "https://dev.classmethod.jp/articles/opsmethod-5-2026-11-19-ryo-kikuchi/",
-   "publishedAt": "2026-11-27T11:31:47Z",
-   "summary": "Claudeで運用報告書作成を自動化する方法について、勉強会での登壇内容をご紹介します"
-  },
-  {
-   "id": "91a54e30a40b38ae",
-   "blog": "DevelopersIO（クラスメソッド）",
-   "category": "国内企業",
-   "title": "CodeCommitのプルリクで変更したファイルだけlint、formatする",
-   "url": "https://dev.classmethod.jp/articles/codecommit-pr-lint-format-changed-files/",
-   "publishedAt": "2026-11-27T11:30:04Z",
-   "summary": "CodeCommitでプルリクエストを作成、更新した際に、EventBridgeとCodeBuildを使ってlinterとformatterを実行する仕組みを構築してみました。この"
-  },
-  {
-   "id": "3857e6db7f9467ac",
-   "blog": "DevelopersIO（クラスメソッド）",
-   "category": "国内企業",
-   "title": "非エンジニアの私がCopilotでスキルを作ってみた",
-   "url": "https://dev.classmethod.jp/articles/20261127_copilot_agentskills/",
-   "publishedAt": "2026-11-27T10:42:03Z",
-   "summary": "Copilotに追加されたAgent Skils機能を試してみました。会社のテンプレートをスキル化することで、プレゼン資料作成時にAIが定型フォーマットやガイドラインを自動で反映で"
-  },
-  {
-   "id": "6975b1f09b411525",
-   "blog": "DevelopersIO（クラスメソッド）",
-   "category": "国内企業",
-   "title": "[アップデート] AWS CloudFormation でも ELB for Envoy を作成できるようになりました",
-   "url": "https://dev.classmethod.jp/articles/cloudformation-elb-envoy/",
-   "publishedAt": "2026-11-27T08:46:36Z",
-   "summary": "話題の ELB for Envoy が早速 CloudFormation に"
   },
   {
    "id": "d27a4d812e8bd994",
@@ -2782,87 +2782,6 @@
    "url": "https://blog.cybozu.io/entry/2026/10/30/113000",
    "publishedAt": "2026-10-30T02:30:00Z",
    "summary": "Cloud Platform部の萩原です。 Cloud Platform部では、Cybozuのクラウドサービス「cybozu.com」の提供基盤をVMベースの旧基盤からKubern"
-  },
-  {
-   "id": "48b5e15d1f9b686e",
-   "blog": "ZOZO TECH BLOG",
-   "category": "国内企業",
-   "title": "複数サービスに配信するembeddingの品質監視 ── 配信データ・ベクトル空間・推薦スコアの3観点",
-   "url": "https://techblog.zozo.com/entry/embedding-quality-monitoring",
-   "publishedAt": "2026-10-30T02:00:00Z",
-   "summary": "はじめに こんにちは、データシステム部MLOpsブロックの木村です。MLOpsブロックではZOZOTOWN、WEAR by ZOZOをはじめとして、弊社で提供するさまざまなサービス"
-  },
-  {
-   "id": "7a54912d238406aa",
-   "blog": "Sansan Builders Box",
-   "category": "国内企業",
-   "title": "Contract Oneの全文検索を評価する基盤を作成した（インターン成果報告）",
-   "url": "https://buildersbox.corp-sansan.com/entry/2026/10/30/110000",
-   "publishedAt": "2026-10-30T02:00:00Z",
-   "summary": "はじめに 技術本部 Contract One Engineering Unitで1カ月間インターンをしていたtsukuneです。Contract Oneは、Sansan株式会社が提"
-  },
-  {
-   "id": "d595d4e63b32cef5",
-   "blog": "Stripe Engineering",
-   "category": "海外企業",
-   "title": "Stripe on Stripe: What we learned moving $1B in vendor payments to Global Payouts",
-   "url": "https://stripe.com/blog/stripe-on-stripe-what-we-learned-moving-1b-in-vendor-payments-to-global-payouts",
-   "publishedAt": "2026-10-30T00:00:00Z",
-   "summary": "In early 2026, we began moving our vendor payments to Global Payouts, Stripe’s product for"
-  },
-  {
-   "id": "7d27ce7628a8a98b",
-   "blog": "Meta Engineering",
-   "category": "海外企業",
-   "title": "Catching Bugs Before They Land: JiTTesting’s Human-on-the-Loop Approach at Full Scale",
-   "url": "https://engineering.fb.com/2026/10/29/security/catching-bugs-before-they-land-jittestings-human-on-the-loop-approach-at-full-scale/",
-   "publishedAt": "2026-10-29T16:00:12Z",
-   "summary": "Over the last year we’ve been sharing our work leveraging large language models to catch b"
-  },
-  {
-   "id": "e58642a94bbadda3",
-   "blog": "Martin Fowler",
-   "category": "海外企業",
-   "title": "Bliki: LLM Voice",
-   "url": "https://martinfowler.com/bliki/LLM-Voice.html",
-   "publishedAt": "2026-10-29T14:28:00Z",
-   "summary": "Sometimes when I read a post, I get the growing feeling that I'm reading the output of an "
-  },
-  {
-   "id": "e7511c803d9cea71",
-   "blog": "Martin Fowler",
-   "category": "海外企業",
-   "title": "Why are good developers so wary of agentic development?",
-   "url": "https://martinfowler.com/rachels-ramblings/good-devs-wary.html",
-   "publishedAt": "2026-10-29T13:50:00Z",
-   "summary": "TL;DR Good developers’ caution about agentic development comes from knowing that built isn"
-  },
-  {
-   "id": "fc29a0630dfdf68b",
-   "blog": "SmartHR Tech Blog",
-   "category": "国内企業",
-   "title": "Chromaticのコストを下げたいっ！ —— TurboSnapが効かない原因と、その対策",
-   "url": "https://tech.smarthr.jp/entry/2026/10/29/163317",
-   "publishedAt": "2026-10-29T07:33:17Z",
-   "summary": "こんにちは、SmartHRでプロダクトエンジニアをしている@nabeliwoです。 SmartHRでは、多くのプロダクトがChromaticを使ってVRT（Visual Regre"
-  },
-  {
-   "id": "e76208188e9ab2bb",
-   "blog": "マネーフォワード Developers Blog",
-   "category": "国内企業",
-   "title": "DroidKaigi 2026：232人のAndroid開発者を本気で悩ませたクイズ。その答えを公開します！",
-   "url": "https://moneyforward-dev.jp/entry/2026/10/21/130342",
-   "publishedAt": "2026-10-29T06:00:00Z",
-   "summary": "こんにちは。マネーフォワードでEngineering ManagerをしているMaxです。 DroidKaigi 2026（9月1日〜3日）の弊社ブースでは、Android Kno"
-  },
-  {
-   "id": "c812fdefcfeb66af",
-   "blog": "LINEヤフー Tech Blog",
-   "category": "国内企業",
-   "title": "フロントエンドに関わる「みんな」の話が詰まった一日！フロントエンドカンファレンス関西2026 参加・協賛レポート",
-   "url": "https://techblog.lycorp.co.jp/ja/20261129b",
-   "publishedAt": "2026-10-29T05:00:00Z",
-   "summary": "こんにちは。@potato4dです。今回は2026年10月12日に開催された フロントエンドカンファレンス関西2026 の参加・協賛レポートをお届けします。本記事では、スポンサーブ"
   }
  ]
 }
