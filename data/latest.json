@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-12T11:11:40Z",
+ "generatedAt": "2026-12-13T09:08:17Z",
  "days": 30,
  "feeds": [
   {
@@ -9,7 +9,7 @@
    "feedUrl": "https://dev.classmethod.jp/feed/",
    "error": "",
    "parsed": 30,
-   "latest": "2026-12-12T05:53:17Z"
+   "latest": "2026-12-13T08:21:44Z"
   },
   {
    "name": "メルカリ Engineering Blog",
@@ -59,7 +59,7 @@
   {
    "name": "SmartHR Tech Blog",
    "ok": true,
-   "count": 29,
+   "count": 27,
    "feedUrl": "https://tech.smarthr.jp/feed",
    "error": "",
    "parsed": 30,
@@ -77,7 +77,7 @@
   {
    "name": "ZOZO TECH BLOG",
    "ok": true,
-   "count": 5,
+   "count": 4,
    "feedUrl": "https://techblog.zozo.com/feed",
    "error": "",
    "parsed": 30,
@@ -86,20 +86,20 @@
   {
    "name": "マネーフォワード Developers Blog",
    "ok": true,
-   "count": 6,
+   "count": 7,
    "feedUrl": "https://moneyforward-dev.jp/feed",
    "error": "",
    "parsed": 30,
-   "latest": "2026-12-08T06:00:00Z"
+   "latest": "2026-12-13T06:00:00Z"
   },
   {
    "name": "freee Developers Hub",
    "ok": true,
-   "count": 26,
+   "count": 28,
    "feedUrl": "https://developers.freee.co.jp/feed",
    "error": "",
    "parsed": 30,
-   "latest": "2026-12-12T01:00:00Z"
+   "latest": "2026-12-13T00:00:00Z"
   },
   {
    "name": "Sansan Builders Box",
@@ -108,16 +108,16 @@
    "feedUrl": "https://buildersbox.corp-sansan.com/feed",
    "error": "",
    "parsed": 30,
-   "latest": "2026-12-12T02:00:00Z"
+   "latest": "2026-12-13T02:00:00Z"
   },
   {
    "name": "M3 Tech Blog",
    "ok": true,
-   "count": 15,
+   "count": 17,
    "feedUrl": "https://www.m3tech.blog/feed",
    "error": "",
    "parsed": 30,
-   "latest": "2026-12-11T09:00:00Z"
+   "latest": "2026-12-13T02:00:00Z"
   },
   {
    "name": "ペパボテックブログ",
@@ -140,7 +140,7 @@
   {
    "name": "LayerX エンジニアブログ",
    "ok": true,
-   "count": 10,
+   "count": 9,
    "feedUrl": "https://tech.layerx.co.jp/feed",
    "error": "",
    "parsed": 30,
@@ -203,7 +203,7 @@
   {
    "name": "Shopify Engineering",
    "ok": true,
-   "count": 8,
+   "count": 7,
    "feedUrl": "https://shopify.engineering/blog.atom",
    "error": "",
    "parsed": 447,
@@ -264,7 +264,7 @@
   {
    "name": "Pinterest Engineering",
    "ok": true,
-   "count": 5,
+   "count": 4,
    "feedUrl": "https://medium.com/feed/pinterest-engineering",
    "error": "",
    "parsed": 10,
@@ -273,7 +273,7 @@
   {
    "name": "AWS Architecture Blog",
    "ok": true,
-   "count": 16,
+   "count": 13,
    "feedUrl": "https://aws.amazon.com/blogs/architecture/feed/",
    "error": "",
    "parsed": 20,
@@ -291,7 +291,7 @@
   {
    "name": "Martin Fowler",
    "ok": true,
-   "count": 5,
+   "count": 4,
    "feedUrl": "https://martinfowler.com/feed.atom",
    "error": "",
    "parsed": 30,
@@ -345,7 +345,7 @@
   {
    "name": "Expo Blog",
    "ok": true,
-   "count": 8,
+   "count": 7,
    "feedUrl": "https://expo.dev/blog/rss.xml",
    "error": "",
    "parsed": 50,
@@ -372,40 +372,193 @@
  ],
  "items": [
   {
-   "id": "5f1a09a34d401e72",
+   "id": "7ce40660eb656418",
    "blog": "DevelopersIO（クラスメソッド）",
    "category": "国内企業",
-   "title": "Mac のアプリ版 Ollama のクラウド機能を初回起動から無効にできるのか試してみた",
-   "url": "https://dev.classmethod.jp/articles/ollama-mac-disable-cloud-server-json/",
-   "publishedAt": "2026-12-12T05:53:17Z",
-   "summary": "Mac のアプリ版 Ollama は Cloud が初期状態でオンだったので、初回起動の前に server.json でオフにしてみました。"
+   "title": "キャッシュを壊さずClaude Codeの履歴を圧縮するmod作ってみた",
+   "url": "https://dev.classmethod.jp/articles/claude-code-context-optimization-mod/",
+   "publishedAt": "2026-12-13T08:21:44Z",
+   "summary": "会話履歴をキャッシュの損益が合うときだけ圧縮し、effort を自動で調整する Claude Code の mod を作りました。Opus 5.5 の 1 リクエストの換算費用は "
   },
   {
-   "id": "3ecaaeef4dffefa1",
+   "id": "4de860a2fee5f2be",
    "blog": "DevelopersIO（クラスメソッド）",
    "category": "国内企業",
-   "title": "Claude Code v2.1.346 の主要アップデート - OpenTelemetry スパンの拡充とサンドボックスの挙動変更",
-   "url": "https://dev.classmethod.jp/articles/20261212-cc-updates-v2-1-346/",
-   "publishedAt": "2026-12-12T05:09:49Z",
-   "summary": "Claude Code v2.1.346 の主要アップデートを解説します。システムプロンプトを OpenTelemetry のスパンに記録できる OTEL_LOG_SYSTEM_P"
+   "title": "自己改善する現場向けナビゲーターを Amazon Bedrock AgentCore で作る Builders' session「Build an AI navigator that makes every frontline worker an expert」に参加しました",
+   "url": "https://dev.classmethod.jp/articles/reinvent2026-aim322-r-frontline-navigator/",
+   "publishedAt": "2026-12-13T08:17:47Z",
+   "summary": "AWS re:Invent 2026のBuilders' session AIM322-Rに参加しました。会員サービス担当の課題をKnowledge Base、AgentCore "
   },
   {
-   "id": "25527ae9c71d86ec",
+   "id": "26a73a29ad9b30c4",
    "blog": "DevelopersIO（クラスメソッド）",
    "category": "国内企業",
-   "title": "Glue Data CatalogのBusiness ContextとAWS Contextを段階的に足して、エージェントの売上の答えがどう変わるかを試してみた",
-   "url": "https://dev.classmethod.jp/articles/regrowth-2026-glue-data-catalog-business-context-aws-context/",
-   "publishedAt": "2026-12-12T03:29:26Z",
-   "summary": "Glue Data CatalogとAWS Contextを実際に動かして段階的に情報を追加したらどうなるか検証してみました"
+   "title": "部のブログを音声に濃縮する「濃縮DevIO」を作ってみたら、AIの音声合成でいろいろハマった話",
+   "url": "https://dev.classmethod.jp/articles/noushuku-devio-ai-podcast-tts-pitfalls/",
+   "publishedAt": "2026-12-13T07:42:06Z",
+   "summary": "DevelopersIOのブログ、全部は読みきれないので、部のメンバーのブログだけでも耳で聞けるように、AIで対談ポッドキャストにしてみました。作ってみたら、AIの音声合成でいろい"
   },
   {
-   "id": "947ebeceb3ae1541",
+   "id": "8acf68d81eb700df",
    "blog": "DevelopersIO（クラスメソッド）",
    "category": "国内企業",
-   "title": "「要望」ではなく「状況」を聞く〜製造部1年目のデザイナーが見た、製造業のサービス開発にUXが欠かせない理由〜",
-   "url": "https://dev.classmethod.jp/articles/uxdesignatmbt/",
-   "publishedAt": "2026-12-12T03:04:55Z",
-   "summary": "リテールから製造部に異動して1年。UI/UXデザイナーの私が、製造業のサービス開発にUXが欠かせないと感じた理由を、AI時代の課題理解やHCDのルーツにも触れながらまとめます。"
+   "title": "[レポート] AWS Glue Data Catalog をメタデータハブとして活用する 〜データの自動検出から AI エージェントの活用まで〜（ANT313） #AWSreInvent",
+   "url": "https://dev.classmethod.jp/articles/reinvent-2026-ant313-aws-glue-data-catalog-metadata-hub/",
+   "publishedAt": "2026-12-13T06:44:14Z",
+   "summary": "AWS re:Invent 2026の「ANT313」セッションで、AWS Glue Data Catalogを使ったメタデータハブの構築について学びました。データの所在・定義・集"
+  },
+  {
+   "id": "bf7a05c1a78283c0",
+   "blog": "マネーフォワード Developers Blog",
+   "category": "国内企業",
+   "title": "問うか、問われるか。問い合わせの「その先」を探しに行ったCREの、2026年ふりかえり",
+   "url": "https://moneyforward-dev.jp/entry/2026/12/13/cre-year-in-review-2026",
+   "publishedAt": "2026-12-13T06:00:00Z",
+   "summary": "まえがき この記事は、CRE Camp Advent Calendar 2026の12月13日の記事です。 こんにちは。 クラウド経費の保守運用チーム「Guardian」のリーダー"
+  },
+  {
+   "id": "78a83c7f35a654f9",
+   "blog": "DevelopersIO（クラスメソッド）",
+   "category": "国内企業",
+   "title": "AgentCore GatewayのMemoryコネクタでユーザーごとに記憶を分けられるか検証してみた",
+   "url": "https://dev.classmethod.jp/articles/agentcore-gateway-memory-connector-per-user-isolation/",
+   "publishedAt": "2026-12-13T04:47:43Z",
+   "summary": "Amazon Bedrock AgentCore GatewayのMemoryコネクタとAgentCore Policyで、AgentCore Memoryの記憶をユーザーごとに分"
+  },
+  {
+   "id": "8619f33a2f06bd11",
+   "blog": "DevelopersIO（クラスメソッド）",
+   "category": "国内企業",
+   "title": "[レポート] バッテリー製造ラインの立ち上げをどうリハーサルするか 〜フォルクスワーゲンの NVIDIA Omniverse と AWS 活用事例〜（IND102-S） #AWSreInvent",
+   "url": "https://dev.classmethod.jp/articles/reinvent-2026-ind102-s-vw-battery-digital-twin/",
+   "publishedAt": "2026-12-13T03:48:51Z",
+   "summary": "AWS re:Invent 2026で、Volkswagen がバッテリー製造ラインの立ち上げにNVIDIA Omniverse のデジタルツインを活用した事例を紹介します。設備の"
+  },
+  {
+   "id": "1b453b4ae66f8cda",
+   "blog": "DevelopersIO（クラスメソッド）",
+   "category": "国内企業",
+   "title": "[アップデート] AWS Quick がデスクトップアプリとモバイルアプリで音声による会話をサポートしました（プレビュー）",
+   "url": "https://dev.classmethod.jp/articles/20261213-aws-quick-talk-preview/",
+   "publishedAt": "2026-12-13T03:31:13Z",
+   "summary": "AWS Quick に、カレンダー・メール・メッセージについて音声で会話できる音声モードがプレビューで追加されました。デスクトップアプリと iOS・Android アプリに対応しま"
+  },
+  {
+   "id": "4faf9ad100156e77",
+   "blog": "DevelopersIO（クラスメソッド）",
+   "category": "国内企業",
+   "title": "[レポート] スマートプロダクトを支える IoT 基盤をどう進化させるか 〜Chamberlain とダイキンの事例から〜（IND344） #AWSreInvent",
+   "url": "https://dev.classmethod.jp/articles/reinvent-2026-ind344-chamberlain-daikin-smart-products/",
+   "publishedAt": "2026-12-13T03:22:01Z",
+   "summary": "AWS re:Invent 2026のセッションで、Chamberlain GroupとダイキンがスマートプロダクトでAWSをどう活用しているかについて紹介します。600以上のマイ"
+  },
+  {
+   "id": "f72d2e334f1b0e60",
+   "blog": "DevelopersIO（クラスメソッド）",
+   "category": "国内企業",
+   "title": "[アップデート] Amazon S3 Vectorsでサーバーアクセスログが使えるようになりました！",
+   "url": "https://dev.classmethod.jp/articles/amazon-s3-vectors-server-access-logging/",
+   "publishedAt": "2026-12-13T02:55:38Z",
+   "summary": "Amazon S3 Vectorsでサーバーアクセスログが使えるようになりました！"
+  },
+  {
+   "id": "9a8e792ff0c7c7c5",
+   "blog": "Sansan Builders Box",
+   "category": "国内企業",
+   "title": "新サーバーへの移行をAWS ALBのパスルールで実現するまでの試行錯誤",
+   "url": "https://buildersbox.corp-sansan.com/entry/2026/12/13/110000",
+   "publishedAt": "2026-12-13T02:00:00Z",
+   "summary": "この記事は、Sansan Advent Calendar 2026、13日目の記事です。 こんにちは。技術本部Sansan Engineering Unit Infrastruct"
+  },
+  {
+   "id": "0225a37c5dec66b8",
+   "blog": "M3 Tech Blog",
+   "category": "国内企業",
+   "title": "Rustの浮動小数点ライブラリrustc_apfloatに平方根がないのってなんでなの",
+   "url": "https://www.m3tech.blog/entry/rustc-apfloat-sqrt",
+   "publishedAt": "2026-12-13T02:00:00Z",
+   "summary": "こんにちは、デジスマチームの立花です。 この記事はエムスリー Advent Calendar 2026 の 13 日目の記事です。 趣味でRustでRISC-Vのエミュレータfiv"
+  },
+  {
+   "id": "884125061d26615a",
+   "blog": "DevelopersIO（クラスメソッド）",
+   "category": "国内企業",
+   "title": "AWS Ops Agentのセカンダリアカウントと Agent Space Constellationsの違いを整理してみた",
+   "url": "https://dev.classmethod.jp/articles/aws-ops-agent-constellations-vs-secondary-account/",
+   "publishedAt": "2026-12-13T01:59:02Z",
+   "summary": "AWS Ops Agentのセカンダリアカウントと、re:Invent 2026で発表されたAgent Space Constellationsの違い整理しました"
+  },
+  {
+   "id": "0ffc913a8e54edab",
+   "blog": "DevelopersIO（クラスメソッド）",
+   "category": "国内企業",
+   "title": "組織ポリシーのgcp.restrictServiceUsageでGemini APIの利用を止めたかった",
+   "url": "https://dev.classmethod.jp/articles/orgpolicy-restrict-gemini-api/",
+   "publishedAt": "2026-12-13T01:49:13Z",
+   "summary": "Google Cloudの組織ポリシーgcp.restrictServiceUsageでGemini APIを拒否したときの動きを、2026年12月時点で検証しました。制限なしのA"
+  },
+  {
+   "id": "56d3ab702f734f19",
+   "blog": "DevelopersIO（クラスメソッド）",
+   "category": "国内企業",
+   "title": "[アップデート] Kiro Crew v0.15.0 で、会話の要約後もルールを渡し続ける「ピン留めメモリ」が使えるようになりました",
+   "url": "https://dev.classmethod.jp/articles/kirocrew-v0150-pinned-memory/",
+   "publishedAt": "2026-12-13T00:21:05Z",
+   "summary": "Compactしても失いたくない情報を指定できる"
+  },
+  {
+   "id": "4347bd28f2448e8f",
+   "blog": "freee Developers Hub",
+   "category": "国内企業",
+   "title": "テストシナリオから、ドメイン理解の教材をつくってみた話",
+   "url": "https://developers.freee.co.jp/entry/freee-qa-adventcalendar-2026-day13",
+   "publishedAt": "2026-12-13T00:00:00Z",
+   "summary": "こんにちは。freee申告で QA をしている nao です。 freee QA Advent Calendar 2026 13日目です。 今日は、リファクタリングの品質確認のため"
+  },
+  {
+   "id": "93537b1883b51f35",
+   "blog": "freee Developers Hub",
+   "category": "国内企業",
+   "title": "AI時代にテストレシピをやってみた",
+   "url": "https://developers.freee.co.jp/entry/trying-out-a-test-recipe-in-the-ai-era",
+   "publishedAt": "2026-12-13T00:00:00Z",
+   "summary": "こんにちは、freee で経費精算の開発をしているエンジニアの mituba です。この記事は freee Developers Advent Calendar 2026 の 13"
+  },
+  {
+   "id": "539e21e2a7657dab",
+   "blog": "DevelopersIO（クラスメソッド）",
+   "category": "国内企業",
+   "title": "ルート EBS を手動で拡張した後、CloudFormation の VolumeSize を実際の容量に合わせて更新してみた",
+   "url": "https://dev.classmethod.jp/articles/cloudformation-root-ebs-size-update-after-manual-expansion/",
+   "publishedAt": "2026-12-12T22:00:10Z",
+   "summary": "CloudFormation で管理している EC2 のルート EBS を手動拡張した後、テンプレートの VolumeSize を実際の容量に合わせれば、既存 EC2 をそのまま使"
+  },
+  {
+   "id": "4b109ad0137d84b7",
+   "blog": "DevelopersIO（クラスメソッド）",
+   "category": "国内企業",
+   "title": "JAWS-UG 栃木 オフライン # 11 -年末特別版-で「Aurora Database Branching 触ってみて注意点を見てみた」というタイトルでLT登壇しました",
+   "url": "https://dev.classmethod.jp/articles/maruto-lt-20261212-jaws-ug-tochigi-offline-11/",
+   "publishedAt": "2026-12-12T13:28:50Z",
+   "summary": "JAWS-UG栃木支部でAWS re:Invent 2026で発表されたAurora PostgreSQLの新機能「Database branching」について、仕組みや注意点を"
+  },
+  {
+   "id": "7b1489e269a9e813",
+   "blog": "DevelopersIO（クラスメソッド）",
+   "category": "国内企業",
+   "title": "Redmine を Docker で EC2 に構築し無料プラグインでガントチャートとカンバンを 1 つのツールにまとめてみた",
+   "url": "https://dev.classmethod.jp/articles/shoma-tried-building-redmine-with-docker-on-ec2-and-combining-gantt-chart-and-kanban-into-one-tool-with-free-plugin/",
+   "publishedAt": "2026-12-12T12:46:21Z",
+   "summary": "15人のチームで費用をかけずにガントチャートとカンバンボードを一つのツールで管理したいというご相談を受け、オープンソースのRedmineをDockerでEC2に構築してみました。A"
+  },
+  {
+   "id": "3b15709e2d99d2ae",
+   "blog": "M3 Tech Blog",
+   "category": "国内企業",
+   "title": "最強のプロダクトマネージャーに最短で近づく学び方：pmconf 2026 大阪登壇&ランチセッション振り返り",
+   "url": "https://www.m3tech.blog/entry/pmconf2026-osaka-retrospective",
+   "publishedAt": "2026-12-12T12:21:15Z",
+   "summary": "皆さんこんにちは、こんばんは。12月になってから今シーズン初のキャンプで出遅れ気味の取締役CPO/CAIOの山崎です。今回は6人でのグループキャンプ（3人ソロ泊+3人リビングシェル"
   },
   {
    "id": "a46e7033cdc65e07",
@@ -415,24 +568,6 @@
    "url": "https://buildersbox.corp-sansan.com/entry/2026/12/12/110000",
    "publishedAt": "2026-12-12T02:00:00Z",
    "summary": "この記事は、Sansan Advent Calendar 2026、12日目の記事です。 こんにちは。Contract One Engineering Unitで部長をしている大島"
-  },
-  {
-   "id": "dfdb6e0da60b1081",
-   "blog": "DevelopersIO（クラスメソッド）",
-   "category": "国内企業",
-   "title": "Cloudflare Accessで利用者を制限したアプリの/healthだけを公開する：public path overrideの一致範囲を確かめた",
-   "url": "https://dev.classmethod.jp/articles/cloudflare-access-public-path-overrides/",
-   "publishedAt": "2026-12-12T01:33:44Z",
-   "summary": "Cloudflare Accessの既存アプリに、認証なしで公開するパスを足せるpublic path overrideが入りました。workers.devのWorkerで、完全一"
-  },
-  {
-   "id": "d48ec99192ea4ef2",
-   "blog": "DevelopersIO（クラスメソッド）",
-   "category": "国内企業",
-   "title": "ElevenLabsの音声透かしはどう見つかる？ Content Provenance APIを図解",
-   "url": "https://dev.classmethod.jp/articles/elevenlabs-content-provenance-api/",
-   "publishedAt": "2026-12-12T01:21:55Z",
-   "summary": "ElevenLabs が公開した Content Provenance API（ベータ）は、音声ファイルから人の耳には聞こえない透かしを探します。音声データに目印を埋め込む仕組みを"
   },
   {
    "id": "d8f1848a62aef084",
@@ -453,24 +588,6 @@
    "summary": "この記事は、freee Developers Advent Calendar 2026 の12日目の記事です。 こんにちは。freee 25卒エンジニアの akechan です！普"
   },
   {
-   "id": "c21f5931713f1007",
-   "blog": "DevelopersIO（クラスメソッド）",
-   "category": "国内企業",
-   "title": "[アップデート] Amazon Aurora DSQL の CDC ストリームが AWS CloudFormation で作成・管理できるようになりました",
-   "url": "https://dev.classmethod.jp/articles/aurora-dsql-cloudformation-cdc-streams/",
-   "publishedAt": "2026-12-12T00:50:48Z",
-   "summary": "IaC管理できるようになった"
-  },
-  {
-   "id": "e7d2c9dd3053643f",
-   "blog": "DevelopersIO（クラスメソッド）",
-   "category": "国内企業",
-   "title": "re:Growth 2026 大阪で「AIエージェント周りのre:Inventアップデートをキャッチアップしよう！」というタイトルで登壇しました！ #AWSreInvent #regrowth_osaka",
-   "url": "https://dev.classmethod.jp/articles/regrowth-2026-osaka-aiagent-update/",
-   "publishedAt": "2026-12-12T00:31:53Z",
-   "summary": "re:Invent 2026のAIエージェント関連アップデートから、個人的に気になったIAM for agents・AWS Greenlight・AWS Contextの3つをピッ"
-  },
-  {
    "id": "27010a7a3d2c65aa",
    "blog": "TVer Tech Blog",
    "category": "国内企業",
@@ -478,24 +595,6 @@
    "url": "https://techblog.tver.co.jp/entry/ios-rearchitecture-2026",
    "publishedAt": "2026-12-12T00:00:00Z",
    "summary": "この記事は TVer Advent Calendar 2026 の 12 日目の記事です。 TVer で iOS アプリを開発しているはるふ（@_ha1f）です。 TVer では、"
-  },
-  {
-   "id": "d08cd7f948271369",
-   "blog": "DevelopersIO（クラスメソッド）",
-   "category": "国内企業",
-   "title": "Claude CodeからAWS ContextのMCPサーバーにつないで、業務用語の定義どおりのSQLが組み立てられるか試してみた",
-   "url": "https://dev.classmethod.jp/articles/aws-context-glossary/",
-   "publishedAt": "2026-12-11T23:01:22Z",
-   "summary": "AWS Contextで業務用語の定義をS3のMarkdownとGlueテーブルに結び付け、Claude CodeからMCPで質問してみました。テーブル説明なしでも会計年度や除外条"
-  },
-  {
-   "id": "648653a954db942b",
-   "blog": "DevelopersIO（クラスメソッド）",
-   "category": "国内企業",
-   "title": "AWS Managed Microsoft AD のコンソールアクセスの委任で、1 つのユーザーに複数のロールを付与したときの挙動を調べてみた",
-   "url": "https://dev.classmethod.jp/articles/aws-msad-management-console-access-multiple-roles/",
-   "publishedAt": "2026-12-11T21:30:04Z",
-   "summary": "AWS Managed Microsoft AD の 1 ユーザーに複数の IAM ロールを付与した場合の挙動を検証しました。サインイン時のロール選択画面、選択したロールの権限、ユ"
   },
   {
    "id": "d082605ea3a2a4bc",
@@ -534,42 +633,6 @@
    "summary": "We built Infire in Rust with disaggregated prefill over RDMA to push GPU efficiency, achie"
   },
   {
-   "id": "713513ad71b688ee",
-   "blog": "DevelopersIO（クラスメソッド）",
-   "category": "国内企業",
-   "title": "Amplify Gen3 でバックエンドの型を生成してフロントエンドで使ってみる",
-   "url": "https://dev.classmethod.jp/articles/amplify-gen3-gentypes/",
-   "publishedAt": "2026-12-11T13:37:32Z",
-   "summary": "Amplify Gen3のDB型生成コマンドで、バックエンドのテーブル定義からTypeScriptの型を自動生成し、Next.jsのフロントエンドで活用する方法を試してみました。"
-  },
-  {
-   "id": "ae7dafea6b3c1f07",
-   "blog": "DevelopersIO（クラスメソッド）",
-   "category": "国内企業",
-   "title": "SSM Run Commandが「届かない・終わらない」とき、ステータスは何になるのか？実行タイムアウト・配信タイムアウト・キャンセル・停止中EC2で確かめてみた",
-   "url": "https://dev.classmethod.jp/articles/202612-mitsuguchi-ssm-run-command-kensho/",
-   "publishedAt": "2026-12-11T10:09:00Z",
-   "summary": "AWS SSM Run Command のステータスは `Success` と `Failed` だけじゃないんです。タイムアウトやキャンセルなど、様々なケースを実際に検証して、各"
-  },
-  {
-   "id": "88ef6cc5b05600f2",
-   "blog": "DevelopersIO（クラスメソッド）",
-   "category": "国内企業",
-   "title": "AI エージェントに証明書を配る仕組みを公開鍵基盤の基礎から理解する: AWS Private CA のサービス関連モード #AWSreInvent",
-   "url": "https://dev.classmethod.jp/articles/private-ca-service-affiliated-mode-iam-for-agents/",
-   "publishedAt": "2026-12-11T09:39:51Z",
-   "summary": "AI エージェントに ID 付きの証明書を配る IAM agent and workload identity と、AWS Private CA のサービス関連モードの関係を、証明"
-  },
-  {
-   "id": "67b79d9f42c7ff30",
-   "blog": "DevelopersIO（クラスメソッド）",
-   "category": "国内企業",
-   "title": "AI事業本部にジョインしたりゅーくです！",
-   "url": "https://dev.classmethod.jp/articles/202612-ryuku-joined-classmethod/",
-   "publishedAt": "2026-12-11T09:37:26Z",
-   "summary": "12月からクラスメソッドに生成AIエンジニアとしてジョインしました！デザイン工学を学びながら機械学習やUI/UXに取り組んでいる私が、なぜこの会社を選んだのか、そして最初のインター"
-  },
-  {
    "id": "5412a1e546904bdf",
    "blog": "CyberAgent Developers Blog",
    "category": "国内企業",
@@ -577,15 +640,6 @@
    "url": "https://developers.cyberagent.co.jp/blog/archives/68087/",
    "publishedAt": "2026-12-11T09:34:41Z",
    "summary": "はじめに こんにちは、グループIT推進本部 全社データ技術局の鷹雄です！ この記事は「CyberAg ..."
-  },
-  {
-   "id": "2f349ca72ad6e9dd",
-   "blog": "DevelopersIO（クラスメソッド）",
-   "category": "国内企業",
-   "title": "Amszon ECS Managed Instances とは？Amazon EC2・Amazon ECS on EC2・Amazon ECS on Fargate との違いを比較",
-   "url": "https://dev.classmethod.jp/articles/AWS-ECSManagedInstances-EC2-ECSonEC2-ECSonFargate/",
-   "publishedAt": "2026-12-11T09:09:50Z",
-   "summary": "AWS 学習の中で発見した Amazon ECS Managed Instances というサービスについて、Amazon EC2、ECS on EC2、ECS on Fargat"
   },
   {
    "id": "2268272cd926432a",
@@ -3090,15 +3144,6 @@
    "summary": "こんにちは！ SmartHRのDevRel（Developer Relations）のnattyです。 SmartHRは、2026年12月3日（木）、4日（金）に島根県松江市のくに"
   },
   {
-   "id": "ec49f37c744087bf",
-   "blog": "Sansan Builders Box",
-   "category": "国内企業",
-   "title": "YAPC::Tokyo 2026にGold Sponsorとして協賛します！",
-   "url": "https://buildersbox.corp-sansan.com/entry/2026/11/17/110000",
-   "publishedAt": "2026-11-17T02:00:00Z",
-   "summary": "Sansan株式会社は、「YAPC::Tokyo 2026」にGold Sponsorとして協賛します！ 本記事では、YAPC::Tokyo 2026への協賛の背景と、Sansan"
-  },
-  {
    "id": "c3ccd2a799350d0b",
    "blog": "Android Developers Blog",
    "category": "公式・プラットフォーム",
@@ -3250,105 +3295,6 @@
    "url": "https://engineering.fb.com/2026/11/13/android/cuttlefish-on-mac/",
    "publishedAt": "2026-11-13T17:00:39Z",
    "summary": "How Meta's Reality Labs brought Cuttlefish and its QEMU backend to macOS and Apple silicon"
-  },
-  {
-   "id": "98aa714e6088452a",
-   "blog": "SmartHR Tech Blog",
-   "category": "国内企業",
-   "title": "Kaigi on Rails 2026レポート —— 渋谷でハチ合わせた、わんダフルな2日間",
-   "url": "https://tech.smarthr.jp/entry/2026/11/13/121354",
-   "publishedAt": "2026-11-13T03:13:54Z",
-   "summary": "SmartHRは、2026年10月16日、17日に東京・ベルサール渋谷ガーデンで開催された「Kaigi on Rails 2026」に協賛してブースを出展しました。社員30名が現地"
-  },
-  {
-   "id": "8fff44d4fde61bc3",
-   "blog": "LayerX エンジニアブログ",
-   "category": "国内企業",
-   "title": "YAPC::Tokyo 2026 にスポンサー＆4名が登壇します！",
-   "url": "https://tech.layerx.co.jp/entry/yapc-tokyo-2026-sponsor",
-   "publishedAt": "2026-11-13T02:41:23Z",
-   "summary": "こんにちは、LayerX Tech RP の太田です。 株式会社LayerXは、2026年11月27日（金）から29日（日）に東京ビッグサイトで開催される「YAPC::Tokyo "
-  },
-  {
-   "id": "8df60855e14919ba",
-   "blog": "ZOZO TECH BLOG",
-   "category": "国内企業",
-   "title": "既存の規約違反を凍結し、新しい違反だけを止める ── WEAR Androidに規約テストを後から入れた方法",
-   "url": "https://techblog.zozo.com/entry/wear-android-archtest",
-   "publishedAt": "2026-11-13T02:00:00Z",
-   "summary": "はじめに こんにちは、WEAR開発部Androidブロックの青木です。普段はファッションコーディネートアプリWEARのAndroidアプリ開発を担当しています。 私たちWEAR A"
-  },
-  {
-   "id": "acb84e17af5632d4",
-   "blog": "SmartHR Tech Blog",
-   "category": "国内企業",
-   "title": "PicoRubyKaigi 2026 Assembleレポート —— 展示、登壇、運営",
-   "url": "https://tech.smarthr.jp/entry/2026/11/13/102559",
-   "publishedAt": "2026-11-13T01:25:59Z",
-   "summary": "SmartHRは、2026年10月31日（土）に東京・浅草橋ヒューリックホール＆カンファレンスで開催された「PicoRubyKaigi 2026 Assemble」に協賛してブース"
-  },
-  {
-   "id": "d6ad773237deaca8",
-   "blog": "AWS Architecture Blog",
-   "category": "海外企業",
-   "title": "Modular regression testing framework built on AWS for large-scale systems",
-   "url": "https://aws.amazon.com/blogs/architecture/modular-regression-testing-framework-built-on-aws-for-large-scale-systems/",
-   "publishedAt": "2026-11-12T21:51:43Z",
-   "summary": "Regression testing must catch behavior changes before they reach production, yet synthetic"
-  },
-  {
-   "id": "810e27c17f6db168",
-   "blog": "AWS Architecture Blog",
-   "category": "海外企業",
-   "title": "Scale distributed AI workloads with Ray and Anyscale on Amazon EC2",
-   "url": "https://aws.amazon.com/blogs/architecture/scale-distributed-ai-workloads-with-ray-and-anyscale-on-amazon-ec2/",
-   "publishedAt": "2026-11-12T20:51:20Z",
-   "summary": "Building multimodal AI/ML pipelines on Amazon EC2 means scaling distributed compute, contr"
-  },
-  {
-   "id": "ea6d07d865637e3e",
-   "blog": "AWS Architecture Blog",
-   "category": "海外企業",
-   "title": "Inside an enterprise AI agent: A governed, observable loop architecture",
-   "url": "https://aws.amazon.com/blogs/architecture/inside-an-enterprise-ai-agent-a-governed-observable-loop-architecture/",
-   "publishedAt": "2026-11-12T19:31:28Z",
-   "summary": "This post lays out a five-layer reference architecture for governed, observable enterprise"
-  },
-  {
-   "id": "15f5f3224242fca1",
-   "blog": "Expo Blog",
-   "category": "公式・プラットフォーム",
-   "title": "Introducing Expo Simulators: cloud simulators built for agents",
-   "url": "https://expo.dev/blog/introducing-expo-simulators-cloud-simulators-built-for-agents",
-   "publishedAt": "2026-11-12T16:45:51Z",
-   "summary": "Expo Simulators gives your agents cloud iOS simulators and Android emulators to install bu"
-  },
-  {
-   "id": "7d3037fefd0fc4e9",
-   "blog": "Pinterest Engineering",
-   "category": "海外企業",
-   "title": "How Pinterest Improved Analytics Agent Compliance with Loop Engineering",
-   "url": "https://medium.com/pinterest-engineering/how-pinterest-improved-analytics-agent-compliance-with-loop-engineering-d3c52d0abaa2",
-   "publishedAt": "2026-11-12T16:01:06Z",
-   "summary": "Skyler Zheng | Software Engineer II; Chris Moradi | Staff Data Scientist; Lu Liu | Staff S"
-  },
-  {
-   "id": "5d74f57a5ce7df98",
-   "blog": "Shopify Engineering",
-   "category": "海外企業",
-   "title": "Cyber Chaos Monkey: Staying ahead of security threats with AI agents",
-   "url": "https://shopify.engineering/cyber-chaos-monkey",
-   "publishedAt": "2026-11-12T14:57:16Z",
-   "summary": "How we pair AI agents with our knowledge of Shopify’s systems to safely attack our product"
-  },
-  {
-   "id": "fef2792d5cef1af3",
-   "blog": "Martin Fowler",
-   "category": "海外企業",
-   "title": "Bliki: Generated Glossary",
-   "url": "https://martinfowler.com/bliki/GeneratedGlossary.html",
-   "publishedAt": "2026-11-12T14:15:00Z",
-   "summary": "When we use LLMs in a specialized domain, such as the operations of any reasonably-large o"
   }
  ]
 }
