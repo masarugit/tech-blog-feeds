@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-21T00:25:25Z",
+ "generatedAt": "2026-12-22T02:42:25Z",
  "days": 30,
  "feeds": [
   {
@@ -9,7 +9,7 @@
    "feedUrl": "https://dev.classmethod.jp/feed/",
    "error": "",
    "parsed": 30,
-   "latest": "2026-12-20T22:21:53Z"
+   "latest": "2026-12-22T02:09:17Z"
   },
   {
    "name": "メルカリ Engineering Blog",
@@ -23,11 +23,11 @@
   {
    "name": "LINEヤフー Tech Blog",
    "ok": true,
-   "count": 13,
+   "count": 15,
    "feedUrl": "https://techblog.lycorp.co.jp/ja/feed/index.xml",
    "error": "",
    "parsed": 50,
-   "latest": "2026-12-17T04:30:00Z"
+   "latest": "2026-12-22T02:00:00Z"
   },
   {
    "name": "CyberAgent Developers Blog",
@@ -36,7 +36,7 @@
    "feedUrl": "https://developers.cyberagent.co.jp/blog/feed/",
    "error": "",
    "parsed": 6,
-   "latest": "2026-12-20T23:00:25Z"
+   "latest": "2026-12-22T01:38:37Z"
   },
   {
    "name": "DeNA Engineering",
@@ -59,11 +59,11 @@
   {
    "name": "SmartHR Tech Blog",
    "ok": true,
-   "count": 26,
+   "count": 30,
    "feedUrl": "https://tech.smarthr.jp/feed",
    "error": "",
    "parsed": 30,
-   "latest": "2026-12-18T09:08:26Z"
+   "latest": "2026-12-22T02:02:49Z"
   },
   {
    "name": "クックパッド開発者ブログ",
@@ -77,11 +77,11 @@
   {
    "name": "ZOZO TECH BLOG",
    "ok": true,
-   "count": 5,
+   "count": 6,
    "feedUrl": "https://techblog.zozo.com/feed",
    "error": "",
    "parsed": 30,
-   "latest": "2026-12-18T02:00:00Z"
+   "latest": "2026-12-22T02:00:00Z"
   },
   {
    "name": "マネーフォワード Developers Blog",
@@ -99,7 +99,7 @@
    "feedUrl": "https://developers.freee.co.jp/feed",
    "error": "",
    "parsed": 30,
-   "latest": "2026-12-21T00:00:00Z"
+   "latest": "2026-12-22T01:00:00Z"
   },
   {
    "name": "Sansan Builders Box",
@@ -108,16 +108,16 @@
    "feedUrl": "https://buildersbox.corp-sansan.com/feed",
    "error": "",
    "parsed": 30,
-   "latest": "2026-12-20T02:00:00Z"
+   "latest": "2026-12-22T02:00:00Z"
   },
   {
    "name": "M3 Tech Blog",
    "ok": true,
-   "count": 25,
+   "count": 26,
    "feedUrl": "https://www.m3tech.blog/feed",
    "error": "",
    "parsed": 30,
-   "latest": "2026-12-20T01:00:00Z"
+   "latest": "2026-12-21T14:00:26Z"
   },
   {
    "name": "ペパボテックブログ",
@@ -140,20 +140,20 @@
   {
    "name": "LayerX エンジニアブログ",
    "ok": true,
-   "count": 7,
+   "count": 8,
    "feedUrl": "https://tech.layerx.co.jp/feed",
    "error": "",
    "parsed": 30,
-   "latest": "2026-12-18T01:59:13Z"
+   "latest": "2026-12-21T04:23:11Z"
   },
   {
    "name": "TVer Tech Blog",
    "ok": true,
-   "count": 16,
+   "count": 18,
    "feedUrl": "https://techblog.tver.co.jp/feed",
    "error": "",
    "parsed": 30,
-   "latest": "2026-12-20T01:00:00Z"
+   "latest": "2026-12-22T00:56:23Z"
   },
   {
    "name": "Cloudflare Blog",
@@ -162,16 +162,16 @@
    "feedUrl": "https://blog.cloudflare.com/rss/",
    "error": "",
    "parsed": 20,
-   "latest": "2026-12-18T16:45:08Z"
+   "latest": "2026-12-21T14:00:00Z"
   },
   {
    "name": "Netflix TechBlog",
    "ok": true,
-   "count": 6,
+   "count": 7,
    "feedUrl": "https://netflixtechblog.com/feed",
    "error": "",
    "parsed": 10,
-   "latest": "2026-12-19T11:16:31Z"
+   "latest": "2026-12-21T18:20:37Z"
   },
   {
    "name": "Meta Engineering",
@@ -180,7 +180,7 @@
    "feedUrl": "https://engineering.fb.com/feed/",
    "error": "",
    "parsed": 9,
-   "latest": "2026-12-17T00:30:37Z"
+   "latest": "2026-12-21T17:00:08Z"
   },
   {
    "name": "Stripe Engineering",
@@ -198,7 +198,7 @@
    "feedUrl": "https://github.blog/engineering/feed/",
    "error": "",
    "parsed": 10,
-   "latest": "2026-12-18T16:00:00Z"
+   "latest": "2026-12-21T17:30:16Z"
   },
   {
    "name": "Shopify Engineering",
@@ -286,16 +286,16 @@
    "feedUrl": "https://vercel.com/atom",
    "error": "",
    "parsed": 100,
-   "latest": "2026-12-19T00:00:00Z"
+   "latest": "2026-12-21T22:50:00Z"
   },
   {
    "name": "Martin Fowler",
    "ok": true,
-   "count": 3,
+   "count": 4,
    "feedUrl": "https://martinfowler.com/feed.atom",
    "error": "",
    "parsed": 30,
-   "latest": "2026-12-17T14:36:00Z"
+   "latest": "2026-12-21T20:38:00Z"
   },
   {
    "name": "web.dev",
@@ -309,11 +309,11 @@
   {
    "name": "Chrome for Developers Blog",
    "ok": true,
-   "count": 8,
+   "count": 9,
    "feedUrl": "https://developer.chrome.com/static/blog/feed.xml",
    "error": "",
    "parsed": 10,
-   "latest": "2026-12-16T08:00:00Z"
+   "latest": "2026-12-17T08:00:00Z"
   },
   {
    "name": "WebKit Blog",
@@ -372,6 +372,447 @@
  ],
  "items": [
   {
+   "id": "087c483c7e25b489",
+   "blog": "DevelopersIO（クラスメソッド）",
+   "category": "国内企業",
+   "title": "[アップデート] Kiro Crew v0.16.0 で Bot ごとにソウルを設定できるようになりました",
+   "url": "https://dev.classmethod.jp/articles/kirocrew-v0160-soul/",
+   "publishedAt": "2026-12-22T02:09:17Z",
+   "summary": "ソウル？フォーカス？"
+  },
+  {
+   "id": "e97ef3cacfad68c0",
+   "blog": "SmartHR Tech Blog",
+   "category": "国内企業",
+   "title": "RubyKaigi Effectで作ったもの41選 —— Ruby 4.1リリース記念！",
+   "url": "https://tech.smarthr.jp/entry/2026/12/22/110249",
+   "publishedAt": "2026-12-22T02:02:49Z",
+   "summary": "Ruby 4.1リリース記念企画の2日目 こんにちは！ SmartHRで労務基本機能を開発しているフロントエンドエンジニアのNGT（ながた）です。 RubyKaigiに参加すると、"
+  },
+  {
+   "id": "ba82eed2eee1d934",
+   "blog": "DevelopersIO（クラスメソッド）",
+   "category": "国内企業",
+   "title": "Knowledge Catalogのcontext setに業務定義を書いてClaude CodeにBigQueryのKPIを集計させてみる",
+   "url": "https://dev.classmethod.jp/articles/knowledge-catalog-context-set-okf/",
+   "publishedAt": "2026-12-22T02:00:07Z",
+   "summary": "BigQuery の context set を OKF v0.2 の Markdown で書き、`kcmd push` で公開してから Claude Code からリモート MC"
+  },
+  {
+   "id": "d156c725081c2a72",
+   "blog": "LINEヤフー Tech Blog",
+   "category": "国内企業",
+   "title": "インシデント調査にAIエージェントを導入するまで",
+   "url": "https://techblog.lycorp.co.jp/ja/20261222a",
+   "publishedAt": "2026-12-22T02:00:00Z",
+   "summary": "こんにちは。LINEヤフーのDART Divisionでデジタルフォレンジックとインシデント対応（DFIR）を担当しているバン・ジュウォンとオ・セジュンです。DART（Detect"
+  },
+  {
+   "id": "1fbb0501150b21ff",
+   "blog": "ZOZO TECH BLOG",
+   "category": "国内企業",
+   "title": "「QAが最後の砦」になっているチームへ ── 不具合を上流で見つけるための品質スコアの作り方",
+   "url": "https://techblog.zozo.com/entry/measuring-quality-with-score",
+   "publishedAt": "2026-12-22T02:00:00Z",
+   "summary": "はじめに こんにちは、品質管理2部QA2ブロックの田中です。普段は基幹システムとFAANSのQAを担当しています。FAANSのQAを担当する中で、不具合の多くが作り込んだ工程で見つ"
+  },
+  {
+   "id": "9c337721a1a11799",
+   "blog": "Sansan Builders Box",
+   "category": "国内企業",
+   "title": "AIがlinter CIを通した結果、New Relic APMの計装が欠けた話",
+   "url": "https://buildersbox.corp-sansan.com/entry/2026/12/22/110000",
+   "publishedAt": "2026-12-22T02:00:00Z",
+   "summary": "この記事は、Sansan Advent Calendar 2026、22日目の記事です。 こんにちは、Sansan株式会社の野首侑作です。 本記事では、Claude CodeがPy"
+  },
+  {
+   "id": "98e59b787da3f62c",
+   "blog": "DevelopersIO（クラスメソッド）",
+   "category": "国内企業",
+   "title": "Amazon Connect Customer のボイスメールの閲覧範囲を、エージェント階層で制限してみました",
+   "url": "https://dev.classmethod.jp/articles/amazon-connect-customer-voicemail-access-control/",
+   "publishedAt": "2026-12-22T01:56:09Z",
+   "summary": "Amazon Connect Customer のボイスメール機能において、エージェント階層とセキュリティプロファイルを組み合わせることで、Contact search に表示され"
+  },
+  {
+   "id": "2414be873958dd0f",
+   "blog": "CyberAgent Developers Blog",
+   "category": "国内企業",
+   "title": "ABEMAのインターンでML/DSとして働き、「ビジネスリードエンジニア」への理解が10倍深まった1ヶ月",
+   "url": "https://developers.cyberagent.co.jp/blog/archives/68706/",
+   "publishedAt": "2026-12-22T01:38:37Z",
+   "summary": "はじめに こんにちは！九州工業大学 修士1年の二見和磨です！ 私は2026年11月の1ヶ月間、ABE ..."
+  },
+  {
+   "id": "1467a448b0d905c2",
+   "blog": "DevelopersIO（クラスメソッド）",
+   "category": "国内企業",
+   "title": "2026年8月〜12月のiOS/iPadOSのセキュリティアップデートを調べてみた",
+   "url": "https://dev.classmethod.jp/articles/ios-ipados-security-updates-202612/",
+   "publishedAt": "2026-12-22T01:30:50Z",
+   "summary": "2026年8月〜12月のiOS/iPadOSのリリース20件をAppleのセキュリティリリース一覧から整理した。17件がCVE対応を含み、悪用の可能性が記載されたCVEはCoreG"
+  },
+  {
+   "id": "662cf1db510df2f9",
+   "blog": "DevelopersIO（クラスメソッド）",
+   "category": "国内企業",
+   "title": "Snowflake の INSERT OVERWRITE ... DELETING WHERE で部分洗い替えを試してみた",
+   "url": "https://dev.classmethod.jp/articles/snowflake-insert-overwrite-deleting-where/",
+   "publishedAt": "2026-12-22T01:24:49Z",
+   "summary": "2026年11月に追加された Snowflake の INSERT OVERWRITE ... DELETING WHERE を使い、単体 DML での部分洗い替えを試してみました"
+  },
+  {
+   "id": "8b3538dab6806c0c",
+   "blog": "freee Developers Hub",
+   "category": "国内企業",
+   "title": "全体を早くするために理解に時間をかける",
+   "url": "https://developers.freee.co.jp/entry/freee-qa-advent-calendar2026-day22_",
+   "publishedAt": "2026-12-22T01:00:00Z",
+   "summary": "こんにちは。基盤プロダクトでQAエンジニアをしている笠島です。 freee QA Advent Calendar2026 22日目です。 はじめに 残念ながら、私自身がタイトルにあ"
+  },
+  {
+   "id": "1f1f8b77217171be",
+   "blog": "TVer Tech Blog",
+   "category": "国内企業",
+   "title": "TVerバックエンドAPIのリアーキテクチャ2026",
+   "url": "https://techblog.tver.co.jp/entry/2026/12/22/095623",
+   "publishedAt": "2026-12-22T00:56:23Z",
+   "summary": "TVerバックエンドチームの id:takanamito です。 2025年3月の記事「TVer バックエンド API のリアーキテクチャ」から2年弱経過して、また状況が変わってき"
+  },
+  {
+   "id": "fb4afc27f4ba14b7",
+   "blog": "DevelopersIO（クラスメソッド）",
+   "category": "国内企業",
+   "title": "Amazon Connect Customer にボイスメール（留守番電話）機能が追加されたので、日本語で試してみました",
+   "url": "https://dev.classmethod.jp/articles/amazon-connect-customer-voicemail/",
+   "publishedAt": "2026-12-22T00:36:41Z",
+   "summary": "Amazon Connect Customer に新しく追加されたボイスメール機能を、日本語での会話分析を有効にして検証してみました。設定から動作確認まで、実装に必要な情報をまとめ"
+  },
+  {
+   "id": "6f9589d0dfe224df",
+   "blog": "freee Developers Hub",
+   "category": "国内企業",
+   "title": "続・Leanの定理証明ガードレールで AI エージェントに業務ルールを守らせる",
+   "url": "https://developers.freee.co.jp/entry/lean-formal-verification-ai-agent-guardrails_vol2",
+   "publishedAt": "2026-12-22T00:31:00Z",
+   "summary": "業務ルールが複雑になると、AI エージェントは同じ依頼でも結果がぶれます。業務ルールを Lean に写し、会話ごとの定理を処理系に検めさせる形式検証のガードレールを、τ²-benc"
+  },
+  {
+   "id": "d94bf38236c2a783",
+   "blog": "DevelopersIO（クラスメソッド）",
+   "category": "国内企業",
+   "title": "試作画面をバージョンごとに公開して期限で消す構成を Step Functions と CloudFormation で実装・検証した",
+   "url": "https://dev.classmethod.jp/articles/stepfunctions-cfn-preview-cleanup/",
+   "publishedAt": "2026-12-22T00:29:28Z",
+   "summary": "試作画面をバージョンごとの URL で公開し、期限が切れたら自動で削除する仕組みを Step Functions と CloudFormation で作り、AWS で動かして確かめ"
+  },
+  {
+   "id": "1664c2f87c0ca7a9",
+   "blog": "CyberAgent Developers Blog",
+   "category": "国内企業",
+   "title": "AI活用力を「測る」——CyberZのAIスキル認定「Aグレード制度」の設計と運用",
+   "url": "https://developers.cyberagent.co.jp/blog/archives/68579/",
+   "publishedAt": "2026-12-21T23:00:57Z",
+   "summary": "株式会社CyberZの玉川です。広告代理事業部でプロダクト開発に携わりながら、AI戦略本部の開発責任 ..."
+  },
+  {
+   "id": "9a669b88775b9db8",
+   "blog": "CyberAgent Developers Blog",
+   "category": "国内企業",
+   "title": "AI による動作検証のための Semantics(identifier: ) 導入のすゝめ",
+   "url": "https://developers.cyberagent.co.jp/blog/archives/68491/",
+   "publishedAt": "2026-12-21T23:00:54Z",
+   "summary": "はじめに こんにちは。26 新卒入社でモバイルアプリのエンジニアをしている髙橋です。 この記事は C ..."
+  },
+  {
+   "id": "ab7ab4e3e0fb301a",
+   "blog": "Vercel Blog",
+   "category": "海外企業",
+   "title": "Vercel CI now supports Grok Origin repositories",
+   "url": "https://vercel.com/changelog/vercel-ci-now-supports-grok-origin-repositories",
+   "publishedAt": "2026-12-21T22:50:00Z",
+   "summary": "Vercel CI now supports projects connected to Grok Origin (formerly Cursor Origin) reposito"
+  },
+  {
+   "id": "8b041602f4ab35b7",
+   "blog": "DevelopersIO（クラスメソッド）",
+   "category": "国内企業",
+   "title": "入社して半年が経ったので、ジョインブログに書いた目標を振り返ってみた",
+   "url": "https://dev.classmethod.jp/articles/202612-hayashi-six-months-after-joined/",
+   "publishedAt": "2026-12-21T22:13:51Z",
+   "summary": "クラスメソッドに入社して半年が経ちました。ジョインブログに書いた4つの目標と、この半年で感じたことを振り返ります。"
+  },
+  {
+   "id": "853192fce6026880",
+   "blog": "DevelopersIO（クラスメソッド）",
+   "category": "国内企業",
+   "title": "Claude Code v2.1.354 の主要アップデート - Opus 5.6・Sonnet 5.6 の追加と既定モデルの変更",
+   "url": "https://dev.classmethod.jp/articles/20261222-cc-updates-v2-1-354/",
+   "publishedAt": "2026-12-21T22:07:39Z",
+   "summary": "Claude Code v2.1.354 の主要アップデートを解説。Claude Opus 5.6 と Sonnet 5.6 が追加され、多くのプランで既定になりました。5.6 へ"
+  },
+  {
+   "id": "b9925d4b90c8262b",
+   "blog": "DevelopersIO（クラスメソッド）",
+   "category": "国内企業",
+   "title": "テクサポにAIエージェントを導入して分かった、AI施策を始める前に考えておきたいこと",
+   "url": "https://dev.classmethod.jp/articles/things-to-consider-before-ai-initiatives-tech-support/",
+   "publishedAt": "2026-12-21T22:00:00Z",
+   "summary": "この1年で、テクサポにAI導入を推進する施策としてAIエージェントを構築し導入した体験を得ることができました。そのうまくいった・いかなかったことの両面を振り返りながら、改めて施策を"
+  },
+  {
+   "id": "f5b99cffcfd12692",
+   "blog": "SmartHR Tech Blog",
+   "category": "国内企業",
+   "title": "「YAPC::Tokyo 2026 事後勉強会 —— “Glue”vy & Patchworks」を開催しました",
+   "url": "https://tech.smarthr.jp/entry/2026/12/22/070000",
+   "publishedAt": "2026-12-21T22:00:00Z",
+   "summary": "こんにちは。SmartHRのプロダクトエンジニアのnaitohと、pandamanです。 SmartHRは、2026年12月10日（木）に、「YAPC::Tokyo 2026 事後"
+  },
+  {
+   "id": "042fc0efa166adcf",
+   "blog": "Martin Fowler",
+   "category": "海外企業",
+   "title": "Fragments: December 21",
+   "url": "https://martinfowler.com/fragments/2026-12-21.html",
+   "publishedAt": "2026-12-21T20:38:00Z",
+   "summary": "Here’s a second batch of notes from the Thoughtworks Future of Software Development Retrea"
+  },
+  {
+   "id": "4ca10ffdb1dd9f42",
+   "blog": "Netflix TechBlog",
+   "category": "海外企業",
+   "title": "Building a Real-Time Ads Entity Graph",
+   "url": "https://netflixtechblog.com/building-a-real-time-ads-entity-graph-68e747e53371",
+   "publishedAt": "2026-12-21T18:20:37Z",
+   "summary": "By: Gerard Taylor , George Pesmazoglou , Alejandro Quesada and Nathaniel Navarro Everythin"
+  },
+  {
+   "id": "5dd0dc89b353f61c",
+   "blog": "GitHub Blog（Engineering）",
+   "category": "海外企業",
+   "title": "Highlights from Git 2.98",
+   "url": "https://blog.github.com/open-source/git/highlights-from-git-2-98/",
+   "publishedAt": "2026-12-21T17:30:16Z",
+   "summary": "Git 2.98 speeds up pushes into large repositories and improves performance for repositorie"
+  },
+  {
+   "id": "9c4d70a6cc8f95f3",
+   "blog": "Meta Engineering",
+   "category": "海外企業",
+   "title": "Accelerating Meta’s Migration to Post-Quantum Cryptography",
+   "url": "https://engineering.fb.com/2026/12/21/security/accelerating-metas-migration-to-post-quantum-cryptography/",
+   "publishedAt": "2026-12-21T17:00:08Z",
+   "summary": "We are accelerating our transition from classical-only public-key cryptography to vetted p"
+  },
+  {
+   "id": "8afef16a629d95a5",
+   "blog": "GitHub Blog（Engineering）",
+   "category": "海外企業",
+   "title": "These are the Copilot skills GitHub employees use every day",
+   "url": "https://blog.github.com/ai-and-ml/github-copilot/these-are-the-copilot-skills-github-employees-use-every-day/",
+   "publishedAt": "2026-12-21T16:00:00Z",
+   "summary": "Five GitHub employees share how they work, what they automate, and how you can build a ski"
+  },
+  {
+   "id": "642d6001ad0d02a9",
+   "blog": "DevelopersIO（クラスメソッド）",
+   "category": "国内企業",
+   "title": "Amplify Gen3 の認証メールを日本語化してみた",
+   "url": "https://dev.classmethod.jp/articles/amplify-gen3-email-jp/",
+   "publishedAt": "2026-12-21T15:29:34Z",
+   "summary": "Amplify Gen3の認証メールをデフォルトの英語から日本語に変更する方法を試してみたので、その手順をお伝えします。"
+  },
+  {
+   "id": "cefa39b5677706ee",
+   "blog": "DevelopersIO（クラスメソッド）",
+   "category": "国内企業",
+   "title": "[レポート] Best of AWS re:Invent - DuckDB の内部構造と、AWS 上のデータを DuckDB で直接分析する方法 #AWSreInvent",
+   "url": "https://dev.classmethod.jp/articles/20261203-aws-reinvent-2026-ant332/",
+   "publishedAt": "2026-12-21T14:58:42Z",
+   "summary": "AWS re:Invent 2026 ANT332 のレポートです。DuckDB はメモリ 24 GiB のノート PC でも、ディスクへのスピルで 280 億行を集計できます。A"
+  },
+  {
+   "id": "7ed7949f3ee88646",
+   "blog": "DevelopersIO（クラスメソッド）",
+   "category": "国内企業",
+   "title": "NVIDIA VSSって筋トレなのでは？と思ったので筋トレにたとえてみた",
+   "url": "https://dev.classmethod.jp/articles/hasuto-nvidia-vss-ai-blueprint-workout/",
+   "publishedAt": "2026-12-21T14:25:13Z",
+   "summary": "NVIDIAの映像AI『VSS（Video Search and Summarization）』を、筋トレの定番メニューにたとえて整理しました。VLM・LLM・VIOSなどの部品、"
+  },
+  {
+   "id": "14ac3fbd31d2b5a7",
+   "blog": "DevelopersIO（クラスメソッド）",
+   "category": "国内企業",
+   "title": "Claude Code の Bash の権限ルールは公式ドキュメントと違う仕組みで照合されている",
+   "url": "https://dev.classmethod.jp/articles/claude-code-bash-permission-rule-compound-command/",
+   "publishedAt": "2026-12-21T14:07:37Z",
+   "summary": "Claude Code の Bash の deny / ask ルールが、複合コマンドを分割する前の行全体とも照合されてしまうことを検証しました。後ろに連結したコマンドのオプション"
+  },
+  {
+   "id": "c944a7d404c693d1",
+   "blog": "M3 Tech Blog",
+   "category": "国内企業",
+   "title": "プログラムを検証するLeanを検証したい",
+   "url": "https://www.m3tech.blog/entry/2026/12/21/230026",
+   "publishedAt": "2026-12-21T14:00:26Z",
+   "summary": "こんにちは、General Managerの横本(@yokomotod)です。 この記事はエムスリー Advent Calendar 2026 21日目の記事です。前日は三浦さんに"
+  },
+  {
+   "id": "ad154a1c71f528d7",
+   "blog": "Cloudflare Blog",
+   "category": "海外企業",
+   "title": "Introducing global rate limiting",
+   "url": "https://blog.cloudflare.com/global-rate-limiting/",
+   "publishedAt": "2026-12-21T14:00:00Z",
+   "summary": "Cloudflare's new global rate limiting protects origin servers from highly distributed atta"
+  },
+  {
+   "id": "debdf575313117d7",
+   "blog": "Vercel Blog",
+   "category": "海外企業",
+   "title": "Vercel CI tasks can now access AWS, Google Cloud, and Azure with OIDC",
+   "url": "https://vercel.com/changelog/vercel-ci-tasks-can-now-access-aws-google-cloud-and-azure-with-oidc",
+   "publishedAt": "2026-12-21T13:00:00Z",
+   "summary": "Vercel CI tasks can now access AWS, Google Cloud, and Azure with short-lived OIDC tokens, "
+  },
+  {
+   "id": "3e7439e086f51946",
+   "blog": "DevelopersIO（クラスメソッド）",
+   "category": "国内企業",
+   "title": "【AI駆動開発の土台】 実案件で回すために、土台を整えて爆速開発をする考え方と仕組み",
+   "url": "https://dev.classmethod.jp/articles/ai-driven-dev-foundation-talk/",
+   "publishedAt": "2026-12-21T11:29:47Z",
+   "summary": "AI駆動開発は、プロンプトの工夫よりもアーキテクチャを整えたときに速くなりました。社内勉強会で話した、コードベース・静的解析・検証の整え方と、受託開発での仕様の決め方をまとめます。"
+  },
+  {
+   "id": "f0b691f59fb6e84e",
+   "blog": "CyberAgent Developers Blog",
+   "category": "国内企業",
+   "title": "ABEMAのインターンでML/DSとして働き、「ビジネスリードエンジニア」への理解が10倍深まった1ヶ月",
+   "url": "https://developers.cyberagent.co.jp/blog/archives/68640/",
+   "publishedAt": "2026-12-21T09:21:54Z",
+   "summary": "はじめに こんにちは！九州工業大学 修士1年の二見和磨です！ 私は2026年11月の1ヶ月間、ABE ..."
+  },
+  {
+   "id": "312838e8fec05636",
+   "blog": "CyberAgent Developers Blog",
+   "category": "国内企業",
+   "title": "仕様を知る人がいない、10年以上続くサービスを AI とどう作り直したか",
+   "url": "https://developers.cyberagent.co.jp/blog/archives/68521/",
+   "publishedAt": "2026-12-21T09:17:05Z",
+   "summary": "10年以上続くサービスを、AI をフル活用して1年かけて作り直しました。最初に選んだやり方がうまくい ..."
+  },
+  {
+   "id": "57dd899bfe3078d7",
+   "blog": "Vercel Blog",
+   "category": "海外企業",
+   "title": "Debug request latency with vercel httpstat",
+   "url": "https://vercel.com/changelog/debug-request-latency-with-vercel-httpstat",
+   "publishedAt": "2026-12-21T07:00:00Z",
+   "summary": "You can now check how quickly your deployment responds with the Vercel CLI and curl. With "
+  },
+  {
+   "id": "76fb480aeec6ff7a",
+   "blog": "Vercel Blog",
+   "category": "海外企業",
+   "title": "BotID checks now include reason categories",
+   "url": "https://vercel.com/changelog/botid-checks-now-include-reason-categories",
+   "publishedAt": "2026-12-21T07:00:00Z",
+   "summary": "Vercel BotID now returns reason categories to help you investigate suspected bot traffic a"
+  },
+  {
+   "id": "a9ca5559a872cfa2",
+   "blog": "SmartHR Tech Blog",
+   "category": "国内企業",
+   "title": "SpinelはRustぐらい速い？ —— Rubyは可能性にあふれている",
+   "url": "https://tech.smarthr.jp/entry/2026/12/21/155836",
+   "publishedAt": "2026-12-21T06:58:36Z",
+   "summary": "技術基盤部の @udzura です。普段はSmartHR基本機能で使われているライブラリの改善をしたり、パフォーマンス周りを見ていたりします。 いよいよ、Ruby 4.1が今週12"
+  },
+  {
+   "id": "58dc1ebaea03c633",
+   "blog": "Sansan Builders Box",
+   "category": "国内企業",
+   "title": "EightのSREチームで取り組んだデプロイ方式の移行検証とタスク起動の高速化（インターン成果報告）",
+   "url": "https://buildersbox.corp-sansan.com/entry/2026/12/21/150000",
+   "publishedAt": "2026-12-21T06:00:00Z",
+   "summary": "はじめに こんにちは。技術本部 Eight Engineering Unit Platformグループで約1カ月間インターンをしていた須賀和士です。普段は慶應義塾大学 理工学部 情"
+  },
+  {
+   "id": "e4236b78c506a3ee",
+   "blog": "SmartHR Tech Blog",
+   "category": "国内企業",
+   "title": "テストケースを実装と並行してPRごとに作る —— 人のレビューの役割も変わった",
+   "url": "https://tech.smarthr.jp/entry/2026/12/21/145554",
+   "publishedAt": "2026-12-21T05:55:54Z",
+   "summary": "こんにちは。SmartHRの基本機能を開発しているプロダクトエンジニアのtomiiです。 私たちのチームでは普段、プロジェクトのリリース前に全体の結合テストを行っています。直近のプ"
+  },
+  {
+   "id": "87a6b374b1a3ee0e",
+   "blog": "LayerX エンジニアブログ",
+   "category": "国内企業",
+   "title": "Hono メンテナの yusukebe さん・usualoma さんのスポンサーになりました",
+   "url": "https://tech.layerx.co.jp/entry/hono-sponsorship",
+   "publishedAt": "2026-12-21T04:23:11Z",
+   "summary": "コーポレートエンジニアリング室の @yuya-takeyama です。年末はまた山手線を徒歩で一周したいなと考えています。 Hono へのスポンサーについて コーポレートエンジニア"
+  },
+  {
+   "id": "649f48347573e2b6",
+   "blog": "SmartHR Tech Blog",
+   "category": "国内企業",
+   "title": "RubyWorld Conference 2026レポート —— 登壇とRuby Prize最終ノミネート",
+   "url": "https://tech.smarthr.jp/entry/2026/12/21/130502",
+   "publishedAt": "2026-12-21T04:05:02Z",
+   "summary": "こんにちは！ SmartHRでDevRel（Developer Relations）を担当しているnattyです。 SmartHRは、2026年12月3日（木）、4日（金）に島根県"
+  },
+  {
+   "id": "3c5ccce3575a46ea",
+   "blog": "LINEヤフー Tech Blog",
+   "category": "国内企業",
+   "title": "Yahoo!ニュースの脆弱性対応をAIで自動化する",
+   "url": "https://techblog.lycorp.co.jp/ja/20261221b",
+   "publishedAt": "2026-12-21T03:00:00Z",
+   "summary": "こんにちは、Yahoo!ニュースを担当しているエンジニアの三村です。私が所属するSRE（Site Reliability Engineering）チームは4名体制で、Web版Yah"
+  },
+  {
+   "id": "28d161a8651ce726",
+   "blog": "SmartHR Tech Blog",
+   "category": "国内企業",
+   "title": "SmartHRを「一つのプロダクト」としてつなぐ —— アプリケーションプラットフォームの現在地",
+   "url": "https://tech.smarthr.jp/entry/2026/12/21/110000",
+   "publishedAt": "2026-12-21T02:00:00Z",
+   "summary": "来月1日付の異動を今日登録しました。異動に伴って評価者の変更が必要な場合、人事評価の担当者に「評価者を見直してください」と知らせるのはいつがよいでしょうか。 異動を登録した今日でし"
+  },
+  {
+   "id": "289e149dd6147e95",
+   "blog": "Sansan Builders Box",
+   "category": "国内企業",
+   "title": "生き残っていたMocha・Chai・SinonをVitestに移行しました",
+   "url": "https://buildersbox.corp-sansan.com/entry/eight-mocha-chai-sinon",
+   "publishedAt": "2026-12-21T02:00:00Z",
+   "summary": "※ 本記事はSansan Advent Calendar 2026の21日目の投稿です🎄 こんにちは。 名刺アプリ「Eight」でエンジニアをしている鳥山（@pvcresin）です"
+  },
+  {
+   "id": "6a3a46cb6a045bfa",
+   "blog": "TVer Tech Blog",
+   "category": "国内企業",
+   "title": "【入社エントリ】受託開発からTVerのWebフロントエンドに入社して驚いたこと",
+   "url": "https://techblog.tver.co.jp/entry/2026/12/21/102449",
+   "publishedAt": "2026-12-21T01:24:49Z",
+   "summary": "もう年末が近づいてきて、大掃除をしないとなと思い始めた今日この頃です。 はじめまして。フロントエンド開発部で、Web を担当している速水です。 この記事は TVer Advent "
+  },
+  {
+   "id": "ed1483fff2ddc887",
+   "blog": "freee Developers Hub",
+   "category": "国内企業",
+   "title": "新規案件のQAバグを半減させた「不具合の可視化」と「AIによるqa-reviewワークフロー」の実践録",
+   "url": "https://developers.freee.co.jp/entry/freee-qa-advent-calendar2026-day_21",
+   "publishedAt": "2026-12-21T01:00:00Z",
+   "summary": "はじめに こんにちは！freeeでQAエンジニアをしている菅野ゆりかです。 新規案件や大型機能の立ち上げ期は、複数の開発チームが並行して画面や機能の開発を進めるため、QAフェーズに"
+  },
+  {
    "id": "2cdc8fa8c3721646",
    "blog": "freee Developers Hub",
    "category": "国内企業",
@@ -379,6 +820,69 @@
    "url": "https://developers.freee.co.jp/entry/2026/12/21/090000",
    "publishedAt": "2026-12-21T00:00:00Z",
    "summary": "この記事は、freee Developers Advent Calendar 2026 の21日目の記事です。 こんにちは、freeeでエンジニアをしているshibataiです。今"
+  },
+  {
+   "id": "f378ec670c254f70",
+   "blog": "Vercel Blog",
+   "category": "海外企業",
+   "title": "Vercel Schedules now supports the Container Runtime",
+   "url": "https://vercel.com/changelog/vercel-schedules-now-supports-the-container-runtime",
+   "publishedAt": "2026-12-21T00:00:00Z",
+   "summary": "Vercel Schedules can now run commands directly in a container.You can schedule scripts and"
+  },
+  {
+   "id": "4b289b3ef0b6e579",
+   "blog": "Vercel Blog",
+   "category": "海外企業",
+   "title": "GPT-Live 1.2 now available on AI Gateway",
+   "url": "https://vercel.com/changelog/gpt-live-1-2-now-available-on-ai-gateway",
+   "publishedAt": "2026-12-21T00:00:00Z",
+   "summary": "GPT-Live 1.2 from OpenAI is now available on AI Gateway.GPT-Live 1.2 is a full-duplex voic"
+  },
+  {
+   "id": "3555a41ce4ca143e",
+   "blog": "Vercel Blog",
+   "category": "海外企業",
+   "title": "Chat SDK now supports OpenTelemetry",
+   "url": "https://vercel.com/changelog/chat-sdk-opentelemetry",
+   "publishedAt": "2026-12-21T00:00:00Z",
+   "summary": "Chat SDK now supports opt-in OpenTelemetry traces and metrics to help you investigate slow"
+  },
+  {
+   "id": "6bbdde4b84de2ccf",
+   "blog": "Vercel Blog",
+   "category": "海外企業",
+   "title": "SubQ Savant 1.5 now available on AI Gateway",
+   "url": "https://vercel.com/changelog/subq-savant-1-5-now-available-on-ai-gateway",
+   "publishedAt": "2026-12-21T00:00:00Z",
+   "summary": "SubQ Savant 1.5 from Subquadratic is now available on AI Gateway. It is a long-context rea"
+  },
+  {
+   "id": "88aee5ec99b5fde8",
+   "blog": "Vercel Blog",
+   "category": "海外企業",
+   "title": "Deepgram now available on AI Gateway",
+   "url": "https://vercel.com/changelog/deepgram-now-available-on-ai-gateway",
+   "publishedAt": "2026-12-21T00:00:00Z",
+   "summary": "Deepgram is now available on AI Gateway, adding six audio models across four capabilities:"
+  },
+  {
+   "id": "af0ddf81a3c9ddf7",
+   "blog": "Vercel Blog",
+   "category": "海外企業",
+   "title": "Claude Opus 5.6 and Claude Sonnet 5.6 now available on AI Gateway",
+   "url": "https://vercel.com/changelog/claude-opus-5-6-and-claude-sonnet-5-6-now-available-on-ai-gateway",
+   "publishedAt": "2026-12-21T00:00:00Z",
+   "summary": "Claude Opus 5.6 and Claude Sonnet 5.6 from Anthropic are now available on AI Gateway at th"
+  },
+  {
+   "id": "784d6476e9bedea6",
+   "blog": "Vercel Blog",
+   "category": "海外企業",
+   "title": "Vercel Schedules SDK is now available in Python",
+   "url": "https://vercel.com/changelog/vercel-schedules-sdk-is-now-available-in-python",
+   "publishedAt": "2026-12-21T00:00:00Z",
+   "summary": "Vercel Schedules SDK is now available in Python in public beta, allowing you to define sta"
   },
   {
    "id": "79d98363a12cb544",
@@ -390,96 +894,6 @@
    "summary": "はじめに この記事は CyberAgent 26th Fresh Engineer’s ..."
   },
   {
-   "id": "f06280f305769e75",
-   "blog": "DevelopersIO（クラスメソッド）",
-   "category": "国内企業",
-   "title": "[アップデート] Azure HorizonDB が Terraform（azurerm）に対応しました",
-   "url": "https://dev.classmethod.jp/articles/azure-horizondb-terraform/",
-   "publishedAt": "2026-12-20T22:21:53Z",
-   "summary": "昨今話題の HorizonDB"
-  },
-  {
-   "id": "7607c834a7dbc6c9",
-   "blog": "DevelopersIO（クラスメソッド）",
-   "category": "国内企業",
-   "title": "[レポート]AI agents for PostgreSQL replication and partitioning に参加してきた #DAT404 #AWSreInvent",
-   "url": "https://dev.classmethod.jp/articles/reinvent2026-report-dat404/",
-   "publishedAt": "2026-12-20T14:47:59Z",
-   "summary": "AWS re:Invent 2026の「DAT404: AI agents for PostgreSQL replication and partitioning」に参加し、AI "
-  },
-  {
-   "id": "4df1fcdbdafaa6b3",
-   "blog": "DevelopersIO（クラスメソッド）",
-   "category": "国内企業",
-   "title": "Homebrew の cask で入れた Ollama と OpenCode のバージョンを固定できるか試してみた",
-   "url": "https://dev.classmethod.jp/articles/ollama-opencode-cask-version-pin/",
-   "publishedAt": "2026-12-20T14:16:26Z",
-   "summary": "「アプリの自動更新はオフにする」「brew も pin する」「両方」やらなくっちゃあならないってのが「バージョン固定」のつらいところだな。"
-  },
-  {
-   "id": "35449c54d1d16c9c",
-   "blog": "DevelopersIO（クラスメソッド）",
-   "category": "国内企業",
-   "title": "NVIDIA DGX Spark で KV キャッシュに何トークン入るかを見積もってから vLLM で確かめてみた",
-   "url": "https://dev.classmethod.jp/articles/reona-dgx-spark-kv-cache-estimate/",
-   "publishedAt": "2026-12-20T13:17:57Z",
-   "summary": "ローカルで LLM を動かすとき、KV キャッシュに何トークン入るかを設定ファイルから計算で見積もり、実際に NVIDIA DGX Spark で動かして検証してみました。見積もり"
-  },
-  {
-   "id": "3bf68caeb100f396",
-   "blog": "DevelopersIO（クラスメソッド）",
-   "category": "国内企業",
-   "title": "NVIDIA-Labs Open Computer Agent（NOCA）の Lite モードで Claude Code に 3 台の VM を同時に操作させてみた",
-   "url": "https://dev.classmethod.jp/articles/reona-noca-lite-claude-code-three-vms/",
-   "publishedAt": "2026-12-20T13:12:43Z",
-   "summary": "NVIDIA-Labs Open Computer Agent（NOCA）の Lite モードを使い、Claude Code のサブエージェント 3 つで Linux の VM 3"
-  },
-  {
-   "id": "08657577221a7687",
-   "blog": "DevelopersIO（クラスメソッド）",
-   "category": "国内企業",
-   "title": "Jev 1.16 のバウンディングボックス（box）は 1.14 からどれだけ良くなったのか調べてみた",
-   "url": "https://dev.classmethod.jp/articles/jev-1-16-box/",
-   "publishedAt": "2026-12-20T11:49:29Z",
-   "summary": "Jev の ver1.14 と ver1.16 に同じ書類と44問の質問を送り、指定した項目の位置を枠で返す box 型の精度を比べました。枠の中心が正解の枠に入った問題は25問か"
-  },
-  {
-   "id": "67d1b5a65e576894",
-   "blog": "DevelopersIO（クラスメソッド）",
-   "category": "国内企業",
-   "title": "AWS IoT Greengrass V2でJetsonに異常検知モデルを配布し、オフラインでも推論できるか試してみた",
-   "url": "https://dev.classmethod.jp/articles/aws-iot-greengrass-v2-jetson-edge-inference/",
-   "publishedAt": "2026-12-20T09:55:20Z",
-   "summary": "AWS IoT Greengrass V2を使ってJetsonにセンサーデータ異常検知モデルを配布し、オフライン推論を実装しました。エッジデバイスの学習からモデル更新まで、実装の全"
-  },
-  {
-   "id": "a40eeaf677f3bf04",
-   "blog": "DevelopersIO（クラスメソッド）",
-   "category": "国内企業",
-   "title": "ブラウザはHTMLをどうやって画面に出すのか、Chromeの静止ページでレンダリングの流れとスレッドを覗いてみた",
-   "url": "https://dev.classmethod.jp/articles/hasuto-chrome-static-page-rendering-pipeline/",
-   "publishedAt": "2026-12-20T08:44:57Z",
-   "summary": "Chromeで静止ページが画面に出るまでを、RenderingNGの解説で整理し、トレースで確かめました。ラスタと描画はGPUプロセスで動いていた一方、文書でCompositor "
-  },
-  {
-   "id": "27ad7783e7926e6a",
-   "blog": "DevelopersIO（クラスメソッド）",
-   "category": "国内企業",
-   "title": "会話から「経験」と「教訓」を抽出する！AgentCore Memory の Episodic ストラテジーの挙動を確認してみた",
-   "url": "https://dev.classmethod.jp/articles/agentcore-memory-episodic-strategy-behavior/",
-   "publishedAt": "2026-12-20T08:39:20Z",
-   "summary": "Episodic ストラテジーで会話からエピソードとリフレクションがどのように生成されるのか、実際の検証を通じて確認してみました。"
-  },
-  {
-   "id": "235eceb398a97b4e",
-   "blog": "DevelopersIO（クラスメソッド）",
-   "category": "国内企業",
-   "title": "Codex の GitHub レビューは Web 検索できるのか確かめてみた",
-   "url": "https://dev.classmethod.jp/articles/codex-github-review-web-search/",
-   "publishedAt": "2026-12-20T06:07:51Z",
-   "summary": "Codex が GitHub のレビューで Web を参照できるか、古い記事を「最新記事」として載せた PR で確かめました。Codex が URL 付きで回答した当日の新着記事3"
-  },
-  {
    "id": "356bc5a048bad351",
    "blog": "freee Developers Hub",
    "category": "国内企業",
@@ -487,24 +901,6 @@
    "url": "https://developers.freee.co.jp/entry/new-grad-tiger-team",
    "publishedAt": "2026-12-20T04:00:00Z",
    "summary": "はじめに この記事は freee Developers Advent Calendar 2026 の20日目の記事です。昨日は ohdaiさんの記事 でした。 こんにちは、chok"
-  },
-  {
-   "id": "eb299d39a3ddc8c2",
-   "blog": "DevelopersIO（クラスメソッド）",
-   "category": "国内企業",
-   "title": "AI Agentの前に業務フローの整理をしよう",
-   "url": "https://dev.classmethod.jp/articles/workflow-before-ai-agent/",
-   "publishedAt": "2026-12-20T03:04:07Z",
-   "summary": "個人は加速、変わるか現場？ ツールを選ぶ、その前に順番。 暗黙知を解き、手順を変換。 地味な整理が、AIの基盤。"
-  },
-  {
-   "id": "f366082cc2b3f6c5",
-   "blog": "DevelopersIO（クラスメソッド）",
-   "category": "国内企業",
-   "title": "Rust のリリースビルドではオーバーフローするダメージ計算を Rattle ではビルドエラーで検出できた",
-   "url": "https://dev.classmethod.jp/articles/rattle-vs-rust-dungeon-damage-overflow/",
-   "publishedAt": "2026-12-20T02:04:51Z",
-   "summary": "Anthropic が公開した検証つきのプログラミング言語 Rattle と Rust で同じ戦闘ゲームをビルドし、ダメージ計算の不具合を検出できるタイミングを比べてみました。Ru"
   },
   {
    "id": "963c24b942dad530",
@@ -525,15 +921,6 @@
    "summary": "この記事は、Sansan Advent Calendar 2026、20日目の記事です。 はじめに こんにちは。経理AXサービス「Bill One」でプロダクトデザイナーをしていま"
   },
   {
-   "id": "81fea1e4f896fb7e",
-   "blog": "DevelopersIO（クラスメソッド）",
-   "category": "国内企業",
-   "title": "[アップデート] Azure App Service と Azure Functions がポスト量子暗号の TLS 鍵交換に対応しました",
-   "url": "https://dev.classmethod.jp/articles/azure-appservice-tls-x25519mlkem768/",
-   "publishedAt": "2026-12-20T01:59:42Z",
-   "summary": "11月に実装されたやつが例の共同声明後に改めてアナウンスされた感じ"
-  },
-  {
    "id": "a2f23c844573eff3",
    "blog": "M3 Tech Blog",
    "category": "国内企業",
@@ -550,24 +937,6 @@
    "url": "https://techblog.tver.co.jp/entry/ide/ctv2026",
    "publishedAt": "2026-12-20T01:00:00Z",
    "summary": "TVerとテレビデバイスの近況ついてご紹介しています。"
-  },
-  {
-   "id": "f46f75720603f602",
-   "blog": "DevelopersIO（クラスメソッド）",
-   "category": "国内企業",
-   "title": "VPC エンドポイント 2 つで、プライベートサブネットの EC2 インスタンスに Session Manager で接続してみた",
-   "url": "https://dev.classmethod.jp/articles/ssm-connect-ec2-without-internet/",
-   "publishedAt": "2026-12-19T22:00:11Z",
-   "summary": "インターネットゲートウェイもパブリック IPv4 アドレスもない EC2 インスタンスに、VPC エンドポイントを使って Systems Manager Session Manag"
-  },
-  {
-   "id": "7a89cae635a5a4f7",
-   "blog": "DevelopersIO（クラスメソッド）",
-   "category": "国内企業",
-   "title": "SnowflakeのAI機能を安心して使うために、コストの確認方法と使いすぎを防ぐ設定を整理してみた",
-   "url": "https://dev.classmethod.jp/articles/snowflake-how-to-check-ai-cost/",
-   "publishedAt": "2026-12-19T21:00:08Z",
-   "summary": "Snowflakeの AI機能が増える一方で、コスト管理に不安を感じる方も多いのではないでしょうか。本記事では、AI Functions、Cortex Search、Cortex "
   },
   {
    "id": "96cd26fedd19a9d8",
@@ -705,15 +1074,6 @@
    "summary": "はじめに こんにちは！2026年3月からSansan株式会社に内定者インターンとして参加している福畠です。大学院では自然言語処理を専門に研究を行っています。 本記事では、Sansa"
   },
   {
-   "id": "cdd64bc88e33ca16",
-   "blog": "CyberAgent Developers Blog",
-   "category": "国内企業",
-   "title": "「@server ちょっと調べてもらえますか？」〜 Slack・Devin・Linear で社内問い合わせ対応を自動化する 〜",
-   "url": "https://developers.cyberagent.co.jp/blog/archives/68577/",
-   "publishedAt": "2026-12-18T03:39:45Z",
-   "summary": "こんにちは。株式会社 WinTicket でエンジニアをしている谷中（@azoookid）です。 こ ..."
-  },
-  {
    "id": "3fc8c4b1981edb88",
    "blog": "SmartHR Tech Blog",
    "category": "国内企業",
@@ -786,15 +1146,6 @@
    "summary": "Hello! I'm Aira, a QA Engineer working on PLG Expansion. This is day 18 of freee QA Advent"
   },
   {
-   "id": "3262462ad06951ec",
-   "blog": "CyberAgent Developers Blog",
-   "category": "国内企業",
-   "title": "複数の処理がつながるゲームロジックを、イベント駆動で設計した話",
-   "url": "https://developers.cyberagent.co.jp/blog/archives/68119/",
-   "publishedAt": "2026-12-18T00:00:26Z",
-   "summary": "はじめに こんにちは。株式会社アプリボットでバックエンドエンジニアをしている kenty です。 ソ ..."
-  },
-  {
    "id": "4a90cb3052fd73b9",
    "blog": "Stripe Engineering",
    "category": "海外企業",
@@ -855,7 +1206,7 @@
    "title": "Gemini Helium now available on AI Gateway",
    "url": "https://vercel.com/changelog/gemini-helium-now-available-on-ai-gateway",
    "publishedAt": "2026-12-18T00:00:00Z",
-   "summary": "Gemini Helium from Google (google/gemini-helium) is now available on AI Gateway. It succee"
+   "summary": "Gemini Helium from Google is now available on AI Gateway. It succeeds Gemini Hydrogen as a"
   },
   {
    "id": "56319a81fb3b7950",
@@ -874,15 +1225,6 @@
    "url": "https://blog.github.com/ai-and-ml/how-github-copilot-fusion-picks-a-model-and-other-questions-from-github-copilot-day/",
    "publishedAt": "2026-12-17T23:34:10Z",
    "summary": "Get answers to your top questions from GitHub Copilot Day, from how Copilot Fusion picks m"
-  },
-  {
-   "id": "ce038469cb34b6c0",
-   "blog": "CyberAgent Developers Blog",
-   "category": "国内企業",
-   "title": "大阪ではたらく新卒研究職の1年目",
-   "url": "https://developers.cyberagent.co.jp/blog/archives/68441/",
-   "publishedAt": "2026-12-17T23:00:04Z",
-   "summary": "この記事は CyberAgent 26th Fresh Engineer’s Advent Cale ..."
   },
   {
    "id": "1db84d55847b924d",
@@ -993,6 +1335,15 @@
    "summary": "この記事はエムスリー Advent Calendar 2026 17日目の記事です。 エンジニアリンググループ、WHITEJACK チームの松本です。 エムスリーのエンジニアリング"
   },
   {
+   "id": "40f611fa8a8abfd9",
+   "blog": "Chrome for Developers Blog",
+   "category": "公式・プラットフォーム",
+   "title": "Polyfill view transitions with view-transitions-mock",
+   "url": "https://developer.chrome.com/blog/view-transitions-mock?hl=en",
+   "publishedAt": "2026-12-17T08:00:00Z",
+   "summary": "Introducing view-transitions-mock, a non-visual polyfill for Same-Document and Element-Sco"
+  },
+  {
    "id": "a40817289112b67c",
    "blog": "Sansan Builders Box",
    "category": "国内企業",
@@ -1036,15 +1387,6 @@
    "url": "https://tech.layerx.co.jp/entry/pmconf2026-sponsor",
    "publishedAt": "2026-12-17T02:04:42Z",
    "summary": "こんにちは、すべての経済活動を、デジタル化したいCTO室の @serima です。 LayerXは、本日12月17日（木）から開催される「プロダクトマネージャーカンファレンス 20"
-  },
-  {
-   "id": "9a45e17eb708df0d",
-   "blog": "CyberAgent Developers Blog",
-   "category": "国内企業",
-   "title": "スクラムをAI開発文脈で整理してみたら、AI開発時代こそスクラムイベント行うべきかも",
-   "url": "https://developers.cyberagent.co.jp/blog/archives/68418/",
-   "publishedAt": "2026-12-17T02:02:14Z",
-   "summary": "どうもお疲れ様です。AI事業本部協業リテールメディアの須ヶ﨑です。今回はCyberAgent Dev ..."
   },
   {
    "id": "5caf4350086ae738",
@@ -1116,7 +1458,7 @@
    "title": "Muse Realtime Voice 1.0 now available on AI Gateway",
    "url": "https://vercel.com/changelog/muse-realtime-voice-1-0-now-available-on-ai-gateway",
    "publishedAt": "2026-12-17T00:00:00Z",
-   "summary": "Muse Realtime Voice 1.0 from Meta (meta/muse-realtime-voice-1.0) is now available on AI Ga"
+   "summary": "Muse Realtime Voice 1.0 from Meta is now available on AI Gateway. The speech-to-speech mod"
   },
   {
    "id": "45232f0082978f39",
@@ -1144,15 +1486,6 @@
    "url": "https://developer.android.com/blog/posts/time-based-garbage-collection-triggering",
    "publishedAt": "2026-12-17T00:00:00Z",
    "summary": "Android is fundamentally changing the way garbage collection is triggered in apps managed "
-  },
-  {
-   "id": "65400981782921dd",
-   "blog": "CyberAgent Developers Blog",
-   "category": "国内企業",
-   "title": "新卒 ML エンジニアが ABEMA のレコメンド改善で整理した「A/B テストに進むまでの判断」",
-   "url": "https://developers.cyberagent.co.jp/blog/archives/68422/",
-   "publishedAt": "2026-12-16T23:00:20Z",
-   "summary": "はじめに こんにちは！26新卒 ML エンジニアの 伊東将吾 です！現在は ABEMA のレコメンド ..."
   },
   {
    "id": "5bfdbac4bfe4a657",
@@ -1272,15 +1605,6 @@
    "summary": "キャリアは、選択の積み重ねでできています。 どんな経験を経て、なぜSansanを選び、いまどんな挑戦に向き合っているのか。「Sansan 3 Stories」では、これまでの歩みと"
   },
   {
-   "id": "c47503815ce9ebf6",
-   "blog": "Vercel Blog",
-   "category": "海外企業",
-   "title": "Patching the Linux kernel for 99% faster build cache initialization",
-   "url": "https://vercel.com/blog/patching-the-linux-kernel-for-99-faster-build-cache-initialization",
-   "publishedAt": "2026-12-16T03:02:00Z",
-   "summary": "We are obsessed with speed at Vercel. That means running fast apps and agent workloads, bu"
-  },
-  {
    "id": "8df44466321d1c0d",
    "blog": "LINEヤフー Tech Blog",
    "category": "国内企業",
@@ -1344,51 +1668,6 @@
    "summary": "この記事は TVer Advent Calendar 2026 16 日目の記事です。 昨日は @hide さんの「iPhone Duo でも使いやすさを保つための、TVer iO"
   },
   {
-   "id": "c8903ce4010957fc",
-   "blog": "Vercel Blog",
-   "category": "海外企業",
-   "title": "Muse Image 2.0 and Muse Video 2.0 now available on AI Gateway",
-   "url": "https://vercel.com/changelog/muse-image-2-0-and-muse-video-2-0-now-available-on-ai-gateway",
-   "publishedAt": "2026-12-16T00:00:00Z",
-   "summary": "Muse Image 2.0 and Muse Video 2.0 from Meta are now available on AI Gateway.Muse Image 2.0"
-  },
-  {
-   "id": "afd190ff90adb362",
-   "blog": "Vercel Blog",
-   "category": "海外企業",
-   "title": "Gemini Live 1 and Gemini Live Duplex 1 now available on AI Gateway",
-   "url": "https://vercel.com/changelog/gemini-live-1-and-gemini-live-duplex-1-now-available-on-ai-gateway",
-   "publishedAt": "2026-12-16T00:00:00Z",
-   "summary": "Gemini Live 1 and Gemini Live Duplex 1 from Google are now available on AI Gateway. Both a"
-  },
-  {
-   "id": "e22276804bde9afd",
-   "blog": "Vercel Blog",
-   "category": "海外企業",
-   "title": "ECDSA P-384 is now the default for TLS certificates on Vercel",
-   "url": "https://vercel.com/changelog/ecdsa-p-384-is-now-the-default-for-tls-certificates-on-vercel",
-   "publishedAt": "2026-12-16T00:00:00Z",
-   "summary": "We now use ECDSA P-384 signing keys by default when issuing and renewing TLS certificates "
-  },
-  {
-   "id": "e33e645da064e046",
-   "blog": "Vercel Blog",
-   "category": "海外企業",
-   "title": "TypeSafe AI's Jev 1.16 50% off on AI Gateway",
-   "url": "https://vercel.com/changelog/typesafe-ais-jev-1-16-now-available-on-ai-gateway",
-   "publishedAt": "2026-12-16T00:00:00Z",
-   "summary": "Jev 1.16 from TypeSafe AI is now available on AI Gateway, with improved image and long-con"
-  },
-  {
-   "id": "e64035a94353facd",
-   "blog": "Vercel Blog",
-   "category": "海外企業",
-   "title": "You can now sign in to Vercel with your Claude account",
-   "url": "https://vercel.com/changelog/sign-in-with-claude-is-now-available-on-vercel",
-   "publishedAt": "2026-12-16T00:00:00Z",
-   "summary": "You can now sign in to Vercel with your Claude account. To sign in, add the Vercel plugin "
-  },
-  {
    "id": "09a4a55e54dce0b4",
    "blog": "Android Developers Blog",
    "category": "公式・プラットフォーム",
@@ -1407,24 +1686,6 @@
    "summary": "freeeが約100個のKubernetesクラスタを環境ごとの共有基盤へと刷新した道程を紹介。KarpenterやIstio ambient modeの採用によるコスト削減、ルー"
   },
   {
-   "id": "c1ff95167495ed1c",
-   "blog": "Vercel Blog",
-   "category": "海外企業",
-   "title": "How we make Vercel Flags fast",
-   "url": "https://vercel.com/blog/how-we-make-vercel-flags-fast",
-   "publishedAt": "2026-12-15T22:05:00Z",
-   "summary": "Over 25 billion flag evaluations run on Vercel Flags every day. Each one happens in your a"
-  },
-  {
-   "id": "c6ae51779140c947",
-   "blog": "Vercel Blog",
-   "category": "海外企業",
-   "title": "DeepSeek V4.1 Flash 1214 is now available in Token Pass",
-   "url": "https://vercel.com/changelog/deepseek-v4-1-flash-1214-is-now-available-in-token-pass",
-   "publishedAt": "2026-12-15T19:09:00Z",
-   "summary": "DeepSeek V4.1 Flash 1214 is now available as a featured model in Vercel Token Pass, with p"
-  },
-  {
    "id": "3319a62a2a3ac348",
    "blog": "Netflix TechBlog",
    "category": "海外企業",
@@ -1441,15 +1702,6 @@
    "url": "https://netflixtechblog.com/how-netflix-sees-inside-genai-requests-09a835d6335a",
    "publishedAt": "2026-12-15T18:05:43Z",
    "summary": "By Dharamendra Kumar , Luis Pollo and David Leen . Introduction At Netflix, understanding "
-  },
-  {
-   "id": "4a5a9904fd84f6f3",
-   "blog": "Vercel Blog",
-   "category": "海外企業",
-   "title": "Vercel now supports Git repositories hosted on Entire",
-   "url": "https://vercel.com/changelog/vercel-now-supports-git-repositories-hosted-on-entire",
-   "publishedAt": "2026-12-15T18:00:00Z",
-   "summary": "You can now connect repositories from Entire to Vercel.Once connected, your project deploy"
   },
   {
    "id": "7e2cde7b84da4efd",
@@ -1497,15 +1749,6 @@
    "summary": "Last week, we held another Thoughtworks Future of Software Development Retreat event, this"
   },
   {
-   "id": "5d406b7d43205967",
-   "blog": "Vercel Blog",
-   "category": "海外企業",
-   "title": "Making the web agent-native with WebMCP",
-   "url": "https://vercel.com/blog/making-the-web-agent-native-with-webmcp",
-   "publishedAt": "2026-12-15T13:00:00Z",
-   "summary": "WebMCP is a proposed browser API that lets a web page expose its features as tools that AI"
-  },
-  {
    "id": "19690f51ab0dbdbf",
    "blog": "M3 Tech Blog",
    "category": "国内企業",
@@ -1513,15 +1756,6 @@
    "url": "https://www.m3tech.blog/entry/ecg-with-ai",
    "publishedAt": "2026-12-15T09:46:43Z",
    "summary": "こんにちは、メディカルマーケティングオートメーションチームの山本（@hiro_o918）です。この記事はエムスリー Advent Calendar 2026 15日目の記事です。 "
-  },
-  {
-   "id": "96349dc15c5778f5",
-   "blog": "Chrome for Developers Blog",
-   "category": "公式・プラットフォーム",
-   "title": "Debug Chrome extensions end to end with Puppeteer and Chrome DevTools for agents",
-   "url": "https://developer.chrome.com/blog/debug-extensions-puppeteer-devtools-agents?hl=en",
-   "publishedAt": "2026-12-15T08:00:00Z",
-   "summary": "Use the latest Puppeteer and Chrome DevTools for agents capabilities to trigger extension "
   },
   {
    "id": "8041646f764e7b81",
@@ -1533,13 +1767,13 @@
    "summary": "64-bit atomic min and max, unsafe features in chrome://gpu, force WebGPU adapter flag, Web"
   },
   {
-   "id": "72e4388c5481676a",
-   "blog": "Vercel Blog",
-   "category": "海外企業",
-   "title": "Workflow SDK adds concurrency controls",
-   "url": "https://vercel.com/changelog/workflow-sdk-adds-concurrency-controls",
-   "publishedAt": "2026-12-15T07:00:00Z",
-   "summary": "The Workflow SDK now lets you limit how many workflow runs access a shared resource at onc"
+   "id": "96349dc15c5778f5",
+   "blog": "Chrome for Developers Blog",
+   "category": "公式・プラットフォーム",
+   "title": "Debug Chrome extensions end to end with Puppeteer and Chrome DevTools for agents",
+   "url": "https://developer.chrome.com/blog/debug-extensions-puppeteer-devtools-agents?hl=en",
+   "publishedAt": "2026-12-15T08:00:00Z",
+   "summary": "Use the latest Puppeteer and Chrome DevTools for agents capabilities to trigger extension "
   },
   {
    "id": "b9853cb297c314bd",
@@ -2370,15 +2604,6 @@
    "summary": "Over the years, we have heard from many development teams that one of their biggest challe"
   },
   {
-   "id": "ffd970e4e2c8061f",
-   "blog": "GitHub Blog（Engineering）",
-   "category": "海外企業",
-   "title": "Secure your repository in two minutes with gh secure",
-   "url": "https://blog.github.com/security/secure-your-repository-in-two-minutes-gh-secure/",
-   "publishedAt": "2026-12-08T20:06:26Z",
-   "summary": "Meet gh secure, a free command line extension that turns on the core security settings for"
-  },
-  {
    "id": "3795c3227e91c594",
    "blog": "Cloudflare Blog",
    "category": "海外企業",
@@ -2406,15 +2631,6 @@
    "summary": "How we took a fleet of AI agents from 20 passing specs to 80 billion requests a day."
   },
   {
-   "id": "42a6eb20b8cf8237",
-   "blog": "Chrome for Developers Blog",
-   "category": "公式・プラットフォーム",
-   "title": "CSS Wrapped 2026",
-   "url": "https://developer.chrome.com/blog/css-wrapped-2026?hl=en",
-   "publishedAt": "2026-12-08T08:00:00Z",
-   "summary": "CSS Wrapped 2026 is here! From CSS components and animations, to new ways of streaming and"
-  },
-  {
    "id": "7ee663eef43bd572",
    "blog": "Chrome for Developers Blog",
    "category": "公式・プラットフォーム",
@@ -2422,6 +2638,15 @@
    "url": "https://developer.chrome.com/blog/devtools-agents-context-comments?hl=en",
    "publishedAt": "2026-12-08T08:00:00Z",
    "summary": "Comment on elements and network requests in Chrome DevTools, send your feedback to your co"
+  },
+  {
+   "id": "42a6eb20b8cf8237",
+   "blog": "Chrome for Developers Blog",
+   "category": "公式・プラットフォーム",
+   "title": "CSS Wrapped 2026",
+   "url": "https://developer.chrome.com/blog/css-wrapped-2026?hl=en",
+   "publishedAt": "2026-12-08T08:00:00Z",
+   "summary": "CSS Wrapped 2026 is here! From CSS components and animations, to new ways of streaming and"
   },
   {
    "id": "da6a99a62e0673b1",
@@ -2568,15 +2793,6 @@
    "summary": "We’re introducing the Ads Serving Efficiency Agent (ASEA), a top-level orchestration agent"
   },
   {
-   "id": "f5cfad3b81c399e7",
-   "blog": "GitHub Blog（Engineering）",
-   "category": "海外企業",
-   "title": "Copilot Fusion: #1 among coding agents, at one-third the cost",
-   "url": "https://blog.github.com/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost/",
-   "publishedAt": "2026-12-07T16:54:29Z",
-   "summary": "Copilot Fusion chooses the models, workflow, and reasoning effort for every turn of an age"
-  },
-  {
    "id": "210f2671c91d540f",
    "blog": "AWS Architecture Blog",
    "category": "海外企業",
@@ -2649,24 +2865,6 @@
    "summary": "本記事はSansan Advent Calendar 2026、7日目の記事です。 はじめに こんにちは、技術本部 Data Intelligence Engineering Un"
   },
   {
-   "id": "4cc7212749576a82",
-   "blog": "freee Developers Hub",
-   "category": "国内企業",
-   "title": "時代とともに変わるナレッジ管理",
-   "url": "https://developers.freee.co.jp/entry/freee-qa-advent-calendar2026-day7",
-   "publishedAt": "2026-12-07T01:00:00Z",
-   "summary": "こんにちは、支出管理プロダクトで QA エンジニアをしている sawa です。 freee QA Advent Calendar 2026 7日目です。 「この作業はAさんに聞かな"
-  },
-  {
-   "id": "2ef3bac09b5b9209",
-   "blog": "freee Developers Hub",
-   "category": "国内企業",
-   "title": "freee工数管理のプロジェクト横断レポートの仕組みを見直して、ピーク時のジョブ数を80%削減した話",
-   "url": "https://developers.freee.co.jp/entry/async-job-optimization",
-   "publishedAt": "2026-12-07T01:00:00Z",
-   "summary": "この記事はfreee Developers Advent Calendar 2026の7日目の記事です。 こんにちは、freee工数管理でエンジニアをやっている新卒のokichan"
-  },
-  {
    "id": "9d45ea6c946aaaa5",
    "blog": "TVer Tech Blog",
    "category": "国内企業",
@@ -2701,15 +2899,6 @@
    "url": "https://martinfowler.com/fragments/2026-12-05.html",
    "publishedAt": "2026-12-06T01:10:00Z",
    "summary": "I’ve been on vacation for most of the last couple of weeks, enjoying exploring the gardens"
-  },
-  {
-   "id": "86b73143092382bf",
-   "blog": "freee Developers Hub",
-   "category": "国内企業",
-   "title": "「知る」から「使いこなす」へ。AI勉強会とAI合宿を通じて、チームのAIとの向き合い方が変わった1年",
-   "url": "https://developers.freee.co.jp/entry/freee-qa-advent-calendar2026-day6",
-   "publishedAt": "2026-12-06T01:00:00Z",
-   "summary": "こんにちは。freee会計でQAエンジニアをしているakasakaです。 この記事は freee QA Advent Calendar 2026 の6日目の記事です。 この1年でA"
   },
   {
    "id": "6c9f4982d258d7a0",
@@ -2919,15 +3108,6 @@
    "summary": "はじめに「私たちのサービス、今どんな状態？」AIエージェントにこのような質問をしたことはありませんか。一見もっともらしいものの、実際には活用しにくい回答が返ってきたのではないでしょ"
   },
   {
-   "id": "864db1b40dfbe591",
-   "blog": "Sansan Builders Box",
-   "category": "国内企業",
-   "title": "ビジネスデータの研究開発の現在とこれから",
-   "url": "https://buildersbox.corp-sansan.com/entry/2026/12/03/110000",
-   "publishedAt": "2026-12-03T02:00:00Z",
-   "summary": "本記事はSansan Advent Calendar 2026、3日目の記事です。 こんにちは、技術本部 研究開発部の保坂です。今年の6月から研究開発部の部長を務めています。 部長"
-  },
-  {
    "id": "fcc78ed19b223b03",
    "blog": "M3 Tech Blog",
    "category": "国内企業",
@@ -2991,15 +3171,6 @@
    "summary": "Transparent access to platform code empowers developers, device makers, and the broader An"
   },
   {
-   "id": "55a8351a2561bb09",
-   "blog": "Meta Engineering",
-   "category": "海外企業",
-   "title": "Using AI to Expand the Cryptanalytic Frontiers of AEGIS-128L",
-   "url": "https://engineering.fb.com/2026/12/02/security/using-ai-to-expand-the-cryptanalytic-frontiers-of-aegis-128l/",
-   "publishedAt": "2026-12-02T18:00:15Z",
-   "summary": "We used AI to take a sharper measure of the safety margin of AEGIS-128L, a fast industry-s"
-  },
-  {
    "id": "a54de4b24f293232",
    "blog": "Shopify Engineering",
    "category": "海外企業",
@@ -3054,15 +3225,6 @@
    "summary": "こんにちは。プロダクト基盤開発本部のydahです。 最近はめっきり寒くなってきたので、重い腰を上げて衣替えをなんとか終わらせました。 と思っていたら、もう今年も終わりなので、そろそ"
   },
   {
-   "id": "3421dfd3771e7b1d",
-   "blog": "Sansan Builders Box",
-   "category": "国内企業",
-   "title": "2026年12月技術イベント予定",
-   "url": "https://buildersbox.corp-sansan.com/entry/2026/12/02/160000",
-   "publishedAt": "2026-12-02T07:00:00Z",
-   "summary": "Sansan株式会社では、技術イベントや勉強会の主催・登壇・協賛を行っています。 各イベントの詳細については、以下のリンクからご確認ください。 ※開催状況により、すでに受付を終了し"
-  },
-  {
    "id": "ba70cb8d7eb5d748",
    "blog": "SmartHR Tech Blog",
    "category": "国内企業",
@@ -3070,15 +3232,6 @@
    "url": "https://tech.smarthr.jp/entry/2026/12/02/150000",
    "publishedAt": "2026-12-02T06:00:00Z",
    "summary": "こんにちは。SmartHR プロダクト基盤開発本部の@ydahです。 2026年11月14日（土）に、福井県立恐竜博物館で開催された「北陸Ruby会議02」に参加し、「gem in"
-  },
-  {
-   "id": "15975a2c3616000a",
-   "blog": "Sansan Builders Box",
-   "category": "国内企業",
-   "title": "500件の声と向き合い、AIサーチを育てる-PdM・デザイナー・エンジニア、協働開発の舞台裏-",
-   "url": "https://buildersbox.corp-sansan.com/entry/2026/12/02/140000",
-   "publishedAt": "2026-12-02T05:00:00Z",
-   "summary": "商談に向かう前、相手企業の事業や最近の動向を調べる。自社の誰かが過去に名刺を交換していないか、どんな商談をしてきたかも確認する。必要な情報が社内外に散らばっていると、それだけで時間"
   },
   {
    "id": "60bff36bcdb0ce05",
@@ -3405,15 +3558,6 @@
    "summary": "みなさん、こんにちは！今年の4月に新卒として入社したkazuです。ここ1週間で一気に冷え込んできましたがみなさん体調いかがでしょうか？自分は短かった秋が恋しいです。 LayerXは"
   },
   {
-   "id": "1209c26c47c1465f",
-   "blog": "SmartHR Tech Blog",
-   "category": "国内企業",
-   "title": "YAPC::Tokyo 2026の「踊り場」にSmartHRから2名がオーナーとして参加し、「Perl Hackers Hub」と「Parser蠱毒」を実施します！",
-   "url": "https://tech.smarthr.jp/entry/2026/11/24/160000",
-   "publishedAt": "2026-11-24T07:00:00Z",
-   "summary": "こんにちは！ SmartHRのプロダクト基盤開発本部でプロダクトエンジニアをしている@ydahです。 2026年11月28日（土）・29日（日）に東京ビッグサイトで開催されるYAP"
-  },
-  {
    "id": "3414f54cc12eab4b",
    "blog": "M3 Tech Blog",
    "category": "国内企業",
@@ -3441,15 +3585,6 @@
    "summary": "はじめに こんにちは、「ZOZOMO」のブランド実店舗の在庫確認・在庫取り置き機能の開発を担当しているZOZOMO部OMOブロックの木目沢です。 生成AIを開発や運用に使う場面が増"
   },
   {
-   "id": "e86c05e0ac0ab387",
-   "blog": "SmartHR Tech Blog",
-   "category": "国内企業",
-   "title": "「開発者コミュニティとの関係発展モデル」を公開します",
-   "url": "https://tech.smarthr.jp/entry/2026/11/24/101808",
-   "publishedAt": "2026-11-24T01:18:08Z",
-   "summary": "こんにちは、DevRel（Developer Relations）ユニットのinaoです。 2023年8月にSmartHRにDevRelユニットが誕生して3年と少しが経ちました。 "
-  },
-  {
    "id": "9334ef484072b661",
    "blog": "Discord Engineering",
    "category": "海外企業",
@@ -3457,15 +3592,6 @@
    "url": "https://discord.com/blog/black-friday-2026",
    "publishedAt": "2026-11-24T00:00:00Z",
    "summary": "Black Friday deals are spreading across Discord: 10,000 Orbs with Nitro, exclusive decos w"
-  },
-  {
-   "id": "9a0373ef5acf9e7a",
-   "blog": "Cloudflare Blog",
-   "category": "海外企業",
-   "title": "Probing DNS at Cloudflare",
-   "url": "https://blog.cloudflare.com/probing-dns-at-cloudflare/",
-   "publishedAt": "2026-11-23T14:00:00Z",
-   "summary": "At Cloudflare we’ve built tools to enable teams to extend our internal testing framework a"
   },
   {
    "id": "6634544d4953027c",
