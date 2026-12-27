@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-26T01:14:34Z",
+ "generatedAt": "2026-12-27T00:52:38Z",
  "days": 30,
  "feeds": [
   {
@@ -9,7 +9,7 @@
    "feedUrl": "https://dev.classmethod.jp/feed/",
    "error": "",
    "parsed": 30,
-   "latest": "2026-12-25T23:42:01Z"
+   "latest": "2026-12-26T18:40:18Z"
   },
   {
    "name": "メルカリ Engineering Blog",
@@ -41,7 +41,7 @@
   {
    "name": "DeNA Engineering",
    "ok": true,
-   "count": 8,
+   "count": 7,
    "feedUrl": "https://engineering.dena.com/blog/index.xml",
    "error": "",
    "parsed": 30,
@@ -50,7 +50,7 @@
   {
    "name": "Cybozu Inside Out",
    "ok": true,
-   "count": 6,
+   "count": 5,
    "feedUrl": "https://blog.cybozu.io/feed",
    "error": "",
    "parsed": 30,
@@ -113,7 +113,7 @@
   {
    "name": "M3 Tech Blog",
    "ok": true,
-   "count": 28,
+   "count": 27,
    "feedUrl": "https://www.m3tech.blog/feed",
    "error": "",
    "parsed": 30,
@@ -131,7 +131,7 @@
   {
    "name": "はてな開発者ブログ",
    "ok": true,
-   "count": 6,
+   "count": 4,
    "feedUrl": "https://developer.hatenastaff.com/feed",
    "error": "",
    "parsed": 30,
@@ -345,7 +345,7 @@
   {
    "name": "Expo Blog",
    "ok": true,
-   "count": 8,
+   "count": 7,
    "feedUrl": "https://expo.dev/blog/rss.xml",
    "error": "",
    "parsed": 50,
@@ -371,6 +371,96 @@
   }
  ],
  "items": [
+  {
+   "id": "ff64b7d5113cc7c1",
+   "blog": "DevelopersIO（クラスメソッド）",
+   "category": "国内企業",
+   "title": "Aurora DSQLは普通のPostgreSQLと何が違う？同じSQLを流して比べてみた",
+   "url": "https://dev.classmethod.jp/articles/aurora-dsql-vs-postgresql/",
+   "publishedAt": "2026-12-26T18:40:18Z",
+   "summary": "Aurora DSQLを普通のPostgreSQLと比べながら、分散DB特有の仕組みや制限について実験を通じて掘り下げました。同時実行制御の違いやDDLの扱い、3,000行の制限、"
+  },
+  {
+   "id": "0661ee216b62ec4b",
+   "blog": "DevelopersIO（クラスメソッド）",
+   "category": "国内企業",
+   "title": "Cognito ユーザープールの WAF を Count から Block に切り替えて、要求が止まる様子を見てみた",
+   "url": "https://dev.classmethod.jp/articles/cognito-waf-block-mode/",
+   "publishedAt": "2026-12-26T15:14:24Z",
+   "summary": "Cognito ユーザープールに付けた AWS WAF のレートベースルールを、Count から Block に切り替えて、要求がどう止まるのかを試しました。変更セットでの差分の確"
+  },
+  {
+   "id": "30195d13462e3225",
+   "blog": "DevelopersIO（クラスメソッド）",
+   "category": "国内企業",
+   "title": "OpenCode デスクトップ版に定期実行の設定ができるオートメーション機能が追加されたので試してみた",
+   "url": "https://dev.classmethod.jp/articles/opencode-desktop-automations/",
+   "publishedAt": "2026-12-26T15:00:57Z",
+   "summary": "OpenCode デスクトップ版のオートメーション機能を、毎朝の売上レポート作成を例に試してみました。"
+  },
+  {
+   "id": "cdbc977c3ff3db18",
+   "blog": "DevelopersIO（クラスメソッド）",
+   "category": "国内企業",
+   "title": "[レポート] AWS Amplify Gen3 - ゼロから作り直された新しい のデプロイ・バックエンド・料金等を解説 #AWSreInvent",
+   "url": "https://dev.classmethod.jp/articles/20261219-aws-reinvent-2026-dvt344/",
+   "publishedAt": "2026-12-26T14:58:38Z",
+   "summary": "AWS Amplify Gen 3をre:Invent 2026のセッションから解説。1コマンドでWebアプリを公開でき、PostgreSQL・認証・Data APIも一体で使えま"
+  },
+  {
+   "id": "fea3e93a1ac973ff",
+   "blog": "DevelopersIO（クラスメソッド）",
+   "category": "国内企業",
+   "title": "Cognito ユーザープールに AWS WAF を Count モードで入れて、まず観察してみた",
+   "url": "https://dev.classmethod.jp/articles/cognito-waf-count-mode/",
+   "publishedAt": "2026-12-26T14:30:32Z",
+   "summary": "Amazon Cognito のユーザープールに AWS WAF を付けるときに、Count モードで要求を観察してから Block に切り替える流れを CloudFormatio"
+  },
+  {
+   "id": "ffa8d8d68c84265c",
+   "blog": "DevelopersIO（クラスメソッド）",
+   "category": "国内企業",
+   "title": "本番のAdminロールを、承認されたときだけ期限つきで使える仕組みをSSM Automationで作ってみた",
+   "url": "https://dev.classmethod.jp/articles/hasuto-temporary-admin-role-ssm-automation/",
+   "publishedAt": "2026-12-26T14:03:31Z",
+   "summary": "本番のAdminロールを普段はだれも使えない状態にし、承認したときだけ期限つきで使えるようにしてみました。IAM ロールの信頼ポリシーに aws:CurrentTime で期限を付"
+  },
+  {
+   "id": "86f9147f6fc1c27c",
+   "blog": "DevelopersIO（クラスメソッド）",
+   "category": "国内企業",
+   "title": "Azure DevOps の組織を作って Azure Repos の画面をひと通り見てみた",
+   "url": "https://dev.classmethod.jp/articles/azure-devops-azure-repos-tour/",
+   "publishedAt": "2026-12-26T13:14:05Z",
+   "summary": "Azure DevOps の組織とプロジェクトを作り、Azure Repos のリポジトリを用意するまでの手順をまとめました。Files や Pull requests などの R"
+  },
+  {
+   "id": "5d84f8f3507f0507",
+   "blog": "DevelopersIO（クラスメソッド）",
+   "category": "国内企業",
+   "title": "[新機能]Snowflake の tokenization policy で書き込み時にデータをトークン化してみた",
+   "url": "https://dev.classmethod.jp/articles/snowflake-tokenization-policy-on-write/",
+   "publishedAt": "2026-12-26T11:11:27Z",
+   "summary": "Snowflakeのtokenization policyが一般提供になりました。本記事では、UDFとexternal functionでトークン化の関数を用意し、ポリシーを列に適"
+  },
+  {
+   "id": "15e1aa1598de1032",
+   "blog": "DevelopersIO（クラスメソッド）",
+   "category": "国内企業",
+   "title": "Claude Desktop の接続先を Amazon Bedrock から Anthropic の契約に切り替えるにはどう設定変更したらいいのか確認してみた",
+   "url": "https://dev.classmethod.jp/articles/claude-desktop-bedrock-to-claudeai/",
+   "publishedAt": "2026-12-26T06:19:24Z",
+   "summary": "Claude Desktop を Bedrock から Anthropic の契約に切り替えは、サインインし直すだけで済みましたというお話です。"
+  },
+  {
+   "id": "50efebf64237b23f",
+   "blog": "DevelopersIO（クラスメソッド）",
+   "category": "国内企業",
+   "title": "Claude Sonnet 5.5から5.6に切り替えると構造化出力の挙動がどう変わるのか、Amazon Bedrockで確認してみた",
+   "url": "https://dev.classmethod.jp/articles/claude-sonnet-5-6-vs-5-5-structured-outputs-bedrock/",
+   "publishedAt": "2026-12-26T05:12:43Z",
+   "summary": "Amazon BedrockでClaude Sonnet 5.5と5.6に同じスキーマを送り、構造化出力の応答を比べました。5.6ではnullableが400エラーになり、入力にな"
+  },
   {
    "id": "6883aadd0559f2cc",
    "blog": "DevelopersIO（クラスメソッド）",
@@ -417,42 +507,6 @@
    "summary": "Amazon Bedrock Gatewayとsmart routingをre:Invent 2026のセッションから解説。誰がどのモデルをいくら使うかをコード変更なしで管理し、簡"
   },
   {
-   "id": "9319f7ceb008ae19",
-   "blog": "DevelopersIO（クラスメソッド）",
-   "category": "国内企業",
-   "title": "Databricks Unity Catalog のアクセス制御(権限・row filter / column mask・ABAC)を Free Edition で試してみた",
-   "url": "https://dev.classmethod.jp/articles/databricks-unity-catalog-access-control-free-edition/",
-   "publishedAt": "2026-12-25T14:27:05Z",
-   "summary": "Unity Catalog のアクセス制御について、権限付与から ABAC policy までを実際に手を動かして確認してみました。"
-  },
-  {
-   "id": "c93d149258689d4c",
-   "blog": "DevelopersIO（クラスメソッド）",
-   "category": "国内企業",
-   "title": "HCSEC-2026-64 で HashiCorp に何が起きたのか、Terraform と HCP Terraform の利用者向けにまとめてみた",
-   "url": "https://dev.classmethod.jp/articles/hcsec-2026-64-terraform-hash-pinning/",
-   "publishedAt": "2026-12-25T09:20:02Z",
-   "summary": "HashiCorp のセキュリティ情報 HCSEC-2026-64 について、2026 年 12 月 25 日時点で分かっていることと、Terraform と HCP Terraf"
-  },
-  {
-   "id": "997f5fd5ad2accb2",
-   "blog": "DevelopersIO（クラスメソッド）",
-   "category": "国内企業",
-   "title": "IIS のアプリから FSx for Windows File Server を使うときは、ドライブの割り当てではなく UNC パスを使おう",
-   "url": "https://dev.classmethod.jp/articles/fsx-windows-unc-path/",
-   "publishedAt": "2026-12-25T08:09:25Z",
-   "summary": "EC2上のIISアプリから割り当てたドライブが見えない――その理由と解決策を、実際の検証を通じて紹介します。FSx に接続する際には UNC パスを使いましょう。"
-  },
-  {
-   "id": "ca15922beb44cc0a",
-   "blog": "DevelopersIO（クラスメソッド）",
-   "category": "国内企業",
-   "title": "FSx for Windows File Server をシンボリックリンクで D ドライブ配下に見せてみた",
-   "url": "https://dev.classmethod.jp/articles/fsx-windows-symbolic-link/",
-   "publishedAt": "2026-12-25T08:07:28Z",
-   "summary": "FSx の共有をローカルドライブのパスで使いたいとき、シンボリックリンクを使ってアクセスできるか試してみました。IIS アプリから D ドライブのパスで FSx に書き込めるのか、"
-  },
-  {
    "id": "c1db1bc741539c47",
    "blog": "SmartHR Tech Blog",
    "category": "国内企業",
@@ -460,15 +514,6 @@
    "url": "https://tech.smarthr.jp/entry/2026/12/25/165138",
    "publishedAt": "2026-12-25T07:51:38Z",
    "summary": "こんにちは！ 元アジャイルコーチで、最近はSmartHRのAI開発部でAI機能を開発しているkouryouです。 昨今、ソフトウェアにAI機能を組み込むケースが増えてきました。いざ"
-  },
-  {
-   "id": "f4fbf01edc42623a",
-   "blog": "DevelopersIO（クラスメソッド）",
-   "category": "国内企業",
-   "title": "Audiがロボットどうしの待ち時間をなくすために進めるCtrl-Rと、Physical AI Production Designerのセッションに参加してきました #AWSreInvent",
-   "url": "https://dev.classmethod.jp/articles/audi-aws-reinvent-2026-session/",
-   "publishedAt": "2026-12-25T07:11:17Z",
-   "summary": "AWS re:Invent 2026でAudiが発表した「Ctrl-R」プロジェクトについてのセッションレポートです。計算機を設備から分離し、デジタルツインと現場のループを閉じるこ"
   },
   {
    "id": "a31197e7b4e6852e",
@@ -480,24 +525,6 @@
    "summary": "はじめまして！ SmartHR新卒1期生のiomashです！ 現在はプロダクトエンジニアとして、キャリア台帳の開発チームに所属しています。 2026年10月、キャリア台帳で使ってい"
   },
   {
-   "id": "d852cb4b25ce9610",
-   "blog": "DevelopersIO（クラスメソッド）",
-   "category": "国内企業",
-   "title": "初めての顧客案件からの学びと課題のまとめ",
-   "url": "https://dev.classmethod.jp/articles/usagi_1stjob/",
-   "publishedAt": "2026-12-25T06:07:04Z",
-   "summary": "初めての社外案件で2ヶ月間、工場向けアプリのデザインに携わりました。短期プロジェクトの中で学んだ、現場での聞き取りの大切さ、チーム内コミュニケーション、既存資産の扱い方などについて"
-  },
-  {
-   "id": "e7798ee6727b7214",
-   "blog": "DevelopersIO（クラスメソッド）",
-   "category": "国内企業",
-   "title": "iOSアプリ開発者による2026年のふりかえり",
-   "url": "https://dev.classmethod.jp/articles/ios-app-development-2026-review/",
-   "publishedAt": "2026-12-25T05:42:57Z",
-   "summary": "iOSアプリ開発者として2026年を振り返った。Liquid Glassや画面リサイズへの対応、CocoaPods / Carthageの縮退、自作ツールKuraの公開に加え、Mu"
-  },
-  {
    "id": "6a5a503cb9bdd40c",
    "blog": "はてな開発者ブログ",
    "category": "国内企業",
@@ -505,24 +532,6 @@
    "url": "https://developer.hatenastaff.com/entry/2026/12/25/142254",
    "publishedAt": "2026-12-25T05:22:54Z",
    "summary": "株式会社はてなでは、2028年入社の方向けの新卒採用募集を開始しております。 新卒採用 エンジニア・デザイナー・SREの求人 - 採用情報 - 株式会社はてな 応募を迷っている学生"
-  },
-  {
-   "id": "65e7292328704137",
-   "blog": "DevelopersIO（クラスメソッド）",
-   "category": "国内企業",
-   "title": "Snyk API & Web（DAST）のターゲットを削除する前に、控えておきたい4つのこと",
-   "url": "https://dev.classmethod.jp/articles/snyk-api-web-delete-reregister-target/",
-   "publishedAt": "2026-12-25T05:17:21Z",
-   "summary": "Snyk API & Webで、Targetを削除して同じURLで登録し直すと何が残るのかを実際に試してみました。クレジット節約のための運用を検討している方は、ぜひ参考にしてくださ"
-  },
-  {
-   "id": "31ed734a21beabc1",
-   "blog": "DevelopersIO（クラスメソッド）",
-   "category": "国内企業",
-   "title": "LLMは公開情報から企業固有のリスクを予測できるか",
-   "url": "https://dev.classmethod.jp/articles/shuntaka-llm-company-risk-from-public-info/",
-   "publishedAt": "2026-12-25T03:45:50Z",
-   "summary": "DRAM の値上がりを題材に、LLM が公開情報から会社ごとの調達リスクをどこまで予測できるかを試しました。官公庁の貿易統計だけを渡して、架空の3社への影響を Claude で予測"
   },
   {
    "id": "9adb8501ef583343",
@@ -550,15 +559,6 @@
    "url": "https://buildersbox.corp-sansan.com/entry/2026/12/25/110000",
    "publishedAt": "2026-12-25T02:00:00Z",
    "summary": "この記事は、Sansan Advent Calendar 2026、25日目の記事です。 技術本部CTO室Data Analyticsグループの小松です。 Data Analyti"
-  },
-  {
-   "id": "899d78a82f8d785d",
-   "blog": "DevelopersIO（クラスメソッド）",
-   "category": "国内企業",
-   "title": "個人的2026年のAWS運用のAgent活用を振り返ってみる（Claude・Ops Agent）",
-   "url": "https://dev.classmethod.jp/articles/claude-ops-improvement-2026-year-in-review/",
-   "publishedAt": "2026-12-25T01:39:20Z",
-   "summary": "2026年にClaudeと試したAWS運用の業務改善を、月ごとの構成図と所感で振り返ります。"
   },
   {
    "id": "eb08bdb7504607fe",
@@ -3664,60 +3664,6 @@
    "url": "https://www.m3tech.blog/entry/2026/11/27/170000",
    "publishedAt": "2026-11-27T08:00:00Z",
    "summary": "こんにちは。エムスリーエンジニアリンググループの青木です。 今回は Unit3 テックブログリレー 4 日目の記事です。 この記事では、検証用のスマートフォンで検証環境を確認すると"
-  },
-  {
-   "id": "1cf4c8da5282629a",
-   "blog": "Expo Blog",
-   "category": "公式・プラットフォーム",
-   "title": "Can you confidently ship to production from your phone?",
-   "url": "https://expo.dev/blog/ship-to-production-from-your-phone",
-   "publishedAt": "2026-11-26T20:30:00Z",
-   "summary": "Describe a bug in a chat on your phone, check the fix on a cloud iPhone, and ship it as an"
-  },
-  {
-   "id": "f92d5a94ca94811d",
-   "blog": "DeNA Engineering",
-   "category": "国内企業",
-   "title": "Bedrock と Lambda で毎朝の SRE 日次レポートを AI に任せた",
-   "url": "https://engineering.dena.com/blog/2026/11/ai-sre-daily-report/",
-   "publishedAt": "2026-11-26T15:00:00Z",
-   "summary": "こんにちは。Pococha の SRE を担当している多保です。 私たちのチームでは、毎朝 9 時に AI が前日の POCO PARK の状態を調べて、Slack に日次レポート"
-  },
-  {
-   "id": "bb73e1d28bf80fb6",
-   "blog": "はてな開発者ブログ",
-   "category": "国内企業",
-   "title": "YAPC::Tokyo 2026 を盛り上げていきましょう！",
-   "url": "https://developer.hatenastaff.com/entry/2026/11/26/224222",
-   "publishedAt": "2026-11-26T13:42:22Z",
-   "summary": "今週末は YAPC::Tokyo 2026 ですね。id:onk です。 はてなからも 例年登壇/参加している YAPC::Japan ですが、今回のはてなスタッフの取り組みをご紹"
-  },
-  {
-   "id": "538e33e545c74f8f",
-   "blog": "はてな開発者ブログ",
-   "category": "国内企業",
-   "title": "はてなのポッドキャスト Backyard Hatena #58 - Go・Android・六法（id:SlashNephy） #byhatena",
-   "url": "https://developer.hatenastaff.com/entry/2026/11/26/160000",
-   "publishedAt": "2026-11-26T07:00:00Z",
-   "summary": "はてな「技術グループ」によるポッドキャスト「Backyard Hatena」を更新。今回のゲストは、サービスプラットフォームチームの id:SlashNephyです。サービスプラッ"
-  },
-  {
-   "id": "4cf27d92865b2872",
-   "blog": "Cybozu Inside Out",
-   "category": "国内企業",
-   "title": "JSConf JP 2026でサイボウズのエンジニアと話せるブースを出展しました",
-   "url": "https://blog.cybozu.io/entry/2026/11/26/130000",
-   "publishedAt": "2026-11-26T04:00:00Z",
-   "summary": "こんにちは、フロントエンドエンジニアのmehm8128です。 2026年11月22日（日）に行われたJSConf JP 2026にて、サイボウズはプレミアムスポンサーとして協賛しま"
-  },
-  {
-   "id": "563f1d8e05c8f867",
-   "blog": "M3 Tech Blog",
-   "category": "国内企業",
-   "title": "nginx proxy_pass がDNS変更に追従しない仕組みをソースコードから読む",
-   "url": "https://www.m3tech.blog/entry/2026/11/26/112230",
-   "publishedAt": "2026-11-26T02:22:30Z",
-   "summary": "こんにちは。 Unit3 / Unit4を兼務している金澤です。 Unit3では、主に医学書の電子書籍サービスや、医師の開業サポートなどのサービスを担当しています。 今回は Uni"
   }
  ]
 }
