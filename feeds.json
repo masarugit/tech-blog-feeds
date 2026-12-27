@@ -40,4 +40,5 @@
   {"name": "Expo Blog", "category": "公式・プラットフォーム", "site": "https://expo.dev/blog", "feed": "https://expo.dev/blog/rss.xml"},
   {"name": "Android Developers Blog", "category": "公式・プラットフォーム", "site": "https://android-developers.googleblog.com/", "feed": "https://android-developers.googleblog.com/feeds/posts/default"},
   {"name": "Swift.org Blog", "category": "公式・プラットフォーム", "site": "https://www.swift.org/blog/", "feed": "https://www.swift.org/atom.xml"}
+  {"name": "NRIネットコムBlog", "category": "国内企業", "site": "https://tech.nri-net.com/", "feed": "https://tech.nri-net.com/feed"}
 ]
