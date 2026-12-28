@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-27T00:52:38Z",
+ "generatedAt": "2026-12-28T01:14:02Z",
  "days": 30,
  "feeds": [
   {
@@ -9,7 +9,7 @@
    "feedUrl": "https://dev.classmethod.jp/feed/",
    "error": "",
    "parsed": 30,
-   "latest": "2026-12-26T18:40:18Z"
+   "latest": "2026-12-28T00:43:04Z"
   },
   {
    "name": "メルカリ Engineering Blog",
@@ -113,7 +113,7 @@
   {
    "name": "M3 Tech Blog",
    "ok": true,
-   "count": 27,
+   "count": 26,
    "feedUrl": "https://www.m3tech.blog/feed",
    "error": "",
    "parsed": 30,
@@ -255,7 +255,7 @@
   {
    "name": "Spotify Engineering",
    "ok": true,
-   "count": 1,
+   "count": 0,
    "feedUrl": "https://engineering.atspotify.com/feed/",
    "error": "",
    "parsed": 5,
@@ -286,7 +286,7 @@
    "feedUrl": "https://vercel.com/atom",
    "error": "",
    "parsed": 100,
-   "latest": "2026-12-25T00:00:00Z"
+   "latest": "2026-12-26T23:44:00Z"
   },
   {
    "name": "Martin Fowler",
@@ -368,9 +368,108 @@
    "error": "",
    "parsed": 20,
    "latest": "2026-12-18T13:30:00Z"
+  },
+  {
+   "name": "NRIネットコムBlog",
+   "ok": true,
+   "count": 30,
+   "feedUrl": "https://tech.nri-net.com/feed",
+   "error": "",
+   "parsed": 30,
+   "latest": "2026-12-25T00:00:00Z"
   }
  ],
  "items": [
+  {
+   "id": "f83037f966138b6e",
+   "blog": "DevelopersIO（クラスメソッド）",
+   "category": "国内企業",
+   "title": "Amazon Inspector による ECR の連続スキャンが有効な場合のモニタリングの挙動について教えてください",
+   "url": "https://dev.classmethod.jp/articles/tsnote-inspector-what-is-the-monitoring-behavior-when-continuous-scanning-of-ecr-is-enabled/",
+   "publishedAt": "2026-12-28T00:43:04Z",
+   "summary": ""
+  },
+  {
+   "id": "d6ced84a41f8c02e",
+   "blog": "DevelopersIO（クラスメソッド）",
+   "category": "国内企業",
+   "title": "[新機能]Snowflake の Cortex Agents で agent router を使って質問を複数の Agent に振り分けてみた",
+   "url": "https://dev.classmethod.jp/articles/snowflake-cortex-agents-agent-router/",
+   "publishedAt": "2026-12-27T14:08:05Z",
+   "summary": "Cortex Agents の新機能「agent router」がプレビューになったので、売上と問い合わせの複数の Agent を振り分けながら試してみました。"
+  },
+  {
+   "id": "c9e508b690c89c53",
+   "blog": "DevelopersIO（クラスメソッド）",
+   "category": "国内企業",
+   "title": "[レポート] AWS Quick で社内のあらゆるデータソースに 1 つの AI アシスタントから接続する — PGA Tour の活用事例 #AWSreInvent",
+   "url": "https://dev.classmethod.jp/articles/20261227-aws-reinvent-2026-biz217/",
+   "publishedAt": "2026-12-27T13:44:53Z",
+   "summary": "AWS Quick は、データを移行せずに社内の複数システムへ接続し、既存の権限のまま 1 つの AI アシスタントから質問や操作ができるサービスです。AWS re:Invent "
+  },
+  {
+   "id": "ad2042925f3ec43a",
+   "blog": "DevelopersIO（クラスメソッド）",
+   "category": "国内企業",
+   "title": "Cloudflare WorkersのgRPC対応を試す：workers.devで受けられる範囲と、双方向ストリーミングを全二重で呼ぶ条件",
+   "url": "https://dev.classmethod.jp/articles/cloudflare-workers-grpc-streaming/",
+   "publishedAt": "2026-12-27T11:28:36Z",
+   "summary": "Cloudflare Workersが4種類のgRPCメソッドに対応し、双方向ストリーミングもWorkerだけで扱えます。Workers Freeのアカウントで、workers.d"
+  },
+  {
+   "id": "22e131cb0176e395",
+   "blog": "DevelopersIO（クラスメソッド）",
+   "category": "国内企業",
+   "title": "[アップデート] Kiro Crew v0.17.0 で kirocrew usage にサブエージェントのモデル別集計が加わり、調査やコーディングなど用途ごとにモデルを設定できるようになりました",
+   "url": "https://dev.classmethod.jp/articles/kirorew-0170-usagebykind/",
+   "publishedAt": "2026-12-27T10:35:41Z",
+   "summary": "そもそもサブエージェントタスクに用途を設定できるようになっていた"
+  },
+  {
+   "id": "eb8e38e2185457ee",
+   "blog": "DevelopersIO（クラスメソッド）",
+   "category": "国内企業",
+   "title": "【AI駆動開発の土台】 手元のPCをボトルネックにしない、AIがクラウドで動作確認までできるリポジトリの整え方",
+   "url": "https://dev.classmethod.jp/articles/ai-driven-dev-cloud-repository/",
+   "publishedAt": "2026-12-27T10:23:24Z",
+   "summary": "手元のPCでClaude Codeを動かしていると、PCがボトルネックになりがちです。クラウド環境に移行するための下準備として、AIが自分でアプリを動かして確認できるリポジトリの作"
+  },
+  {
+   "id": "96cf9112c3b14da0",
+   "blog": "DevelopersIO（クラスメソッド）",
+   "category": "国内企業",
+   "title": "Pipecat Evalsで、日本語の音声ボットの会話テストを自動化する",
+   "url": "https://dev.classmethod.jp/articles/pipecat-evals-voice-bot-conversation-test/",
+   "publishedAt": "2026-12-27T05:20:59Z",
+   "summary": "Pipecat Evals で、日本語の電話予約ボットの会話テストを YAML に書いて動かしました。登録する前に「承りました」と答える失敗を直し、10回ずつの合格率で確かめます。"
+  },
+  {
+   "id": "b5fd18902fd8d435",
+   "blog": "DevelopersIO（クラスメソッド）",
+   "category": "国内企業",
+   "title": "踏み台サーバを使わず Lambda 関数で「確認してから反映」する Aurora へのデータ投入方法を試してみた",
+   "url": "https://dev.classmethod.jp/articles/aurora-data-load-lambda-dry-run-without-bastion/",
+   "publishedAt": "2026-12-27T03:28:00Z",
+   "summary": "踏み台サーバを使用せずに Lambda 関数を介して Aurora にデータ投入する方法を検証しました。確認用で結果を見てから反映していく方法です。"
+  },
+  {
+   "id": "c2ec1d3601855123",
+   "blog": "DevelopersIO（クラスメソッド）",
+   "category": "国内企業",
+   "title": "筋肉エンジニア × LT道場のコラボLT会を開催しました #LT道場",
+   "url": "https://dev.classmethod.jp/articles/hasuto-lt-dojo-kinniku-engineer-collab/",
+   "publishedAt": "2026-12-27T01:14:31Z",
+   "summary": "社内LT会「LT道場」と、社外コミュニティ「筋肉エンジニアの会」の合同LT会を開きました。合トレでの会話からコラボが決まった経緯と、握力でClaude Codeを承認するデバイスや"
+  },
+  {
+   "id": "55a7ed20c48d9422",
+   "blog": "Vercel Blog",
+   "category": "海外企業",
+   "title": "Auto Routing is now available on AI Gateway",
+   "url": "https://vercel.com/changelog/auto-routing-now-available-on-ai-gateway",
+   "publishedAt": "2026-12-26T23:44:00Z",
+   "summary": "Auto Routing is now available in public beta on AI Gateway. Auto Routing routes across a c"
+  },
   {
    "id": "ff64b7d5113cc7c1",
    "blog": "DevelopersIO（クラスメソッド）",
@@ -424,87 +523,6 @@
    "url": "https://dev.classmethod.jp/articles/hasuto-temporary-admin-role-ssm-automation/",
    "publishedAt": "2026-12-26T14:03:31Z",
    "summary": "本番のAdminロールを普段はだれも使えない状態にし、承認したときだけ期限つきで使えるようにしてみました。IAM ロールの信頼ポリシーに aws:CurrentTime で期限を付"
-  },
-  {
-   "id": "86f9147f6fc1c27c",
-   "blog": "DevelopersIO（クラスメソッド）",
-   "category": "国内企業",
-   "title": "Azure DevOps の組織を作って Azure Repos の画面をひと通り見てみた",
-   "url": "https://dev.classmethod.jp/articles/azure-devops-azure-repos-tour/",
-   "publishedAt": "2026-12-26T13:14:05Z",
-   "summary": "Azure DevOps の組織とプロジェクトを作り、Azure Repos のリポジトリを用意するまでの手順をまとめました。Files や Pull requests などの R"
-  },
-  {
-   "id": "5d84f8f3507f0507",
-   "blog": "DevelopersIO（クラスメソッド）",
-   "category": "国内企業",
-   "title": "[新機能]Snowflake の tokenization policy で書き込み時にデータをトークン化してみた",
-   "url": "https://dev.classmethod.jp/articles/snowflake-tokenization-policy-on-write/",
-   "publishedAt": "2026-12-26T11:11:27Z",
-   "summary": "Snowflakeのtokenization policyが一般提供になりました。本記事では、UDFとexternal functionでトークン化の関数を用意し、ポリシーを列に適"
-  },
-  {
-   "id": "15e1aa1598de1032",
-   "blog": "DevelopersIO（クラスメソッド）",
-   "category": "国内企業",
-   "title": "Claude Desktop の接続先を Amazon Bedrock から Anthropic の契約に切り替えるにはどう設定変更したらいいのか確認してみた",
-   "url": "https://dev.classmethod.jp/articles/claude-desktop-bedrock-to-claudeai/",
-   "publishedAt": "2026-12-26T06:19:24Z",
-   "summary": "Claude Desktop を Bedrock から Anthropic の契約に切り替えは、サインインし直すだけで済みましたというお話です。"
-  },
-  {
-   "id": "50efebf64237b23f",
-   "blog": "DevelopersIO（クラスメソッド）",
-   "category": "国内企業",
-   "title": "Claude Sonnet 5.5から5.6に切り替えると構造化出力の挙動がどう変わるのか、Amazon Bedrockで確認してみた",
-   "url": "https://dev.classmethod.jp/articles/claude-sonnet-5-6-vs-5-5-structured-outputs-bedrock/",
-   "publishedAt": "2026-12-26T05:12:43Z",
-   "summary": "Amazon BedrockでClaude Sonnet 5.5と5.6に同じスキーマを送り、構造化出力の応答を比べました。5.6ではnullableが400エラーになり、入力にな"
-  },
-  {
-   "id": "6883aadd0559f2cc",
-   "blog": "DevelopersIO（クラスメソッド）",
-   "category": "国内企業",
-   "title": "WSL containerでClickHouseを動かしてSQLで集計してみた",
-   "url": "https://dev.classmethod.jp/articles/try-clickhouse-with-wsl-container/",
-   "publishedAt": "2026-12-25T23:42:01Z",
-   "summary": "WSL containerを使い、Docker DesktopなしでPowerShellからClickHouseを起動してみました。コンテナーの起動からSQL集計、データ永続化まで"
-  },
-  {
-   "id": "279fe6f53fa73e9f",
-   "blog": "DevelopersIO（クラスメソッド）",
-   "category": "国内企業",
-   "title": "[アップデート] Amazon Aurora PostgreSQL 18.7 がリリースされたので、Babelfish 6.3 のアップデート内容を確認してみた",
-   "url": "https://dev.classmethod.jp/articles/aurora-postgresql-18-7-babelfish-6-3/",
-   "publishedAt": "2026-12-25T23:03:18Z",
-   "summary": "Bebelfish 6.3"
-  },
-  {
-   "id": "bc124ec3ac230b66",
-   "blog": "DevelopersIO（クラスメソッド）",
-   "category": "国内企業",
-   "title": "WSL containerでWindowsからnginxを起動してみた",
-   "url": "https://dev.classmethod.jp/articles/try-wsl-container-with-nginx/",
-   "publishedAt": "2026-12-25T22:56:11Z",
-   "summary": "WSLに組み込まれた`wslc.exe`を使ってLinuxコンテナーをビルド・実行・管理できるWSL containerが2026年9月にGA提供されました。Docker Desk"
-  },
-  {
-   "id": "ac399bcad5019a98",
-   "blog": "DevelopersIO（クラスメソッド）",
-   "category": "国内企業",
-   "title": "OllamaとLiveKit Agentsで、日本語で話せる音声エージェントをMacで動かす",
-   "url": "https://dev.classmethod.jp/articles/ollama-livekit-agents-japanese-voice/",
-   "publishedAt": "2026-12-25T16:41:56Z",
-   "summary": "Ollamaで動かすGemma 4とLiveKit Agentsで、日本語で話せる音声エージェントをMacで動かしました。LiveKit Cloudへの登録は不要で、音声認識と音声"
-  },
-  {
-   "id": "f2390cc43c9ae38a",
-   "blog": "DevelopersIO（クラスメソッド）",
-   "category": "国内企業",
-   "title": "[レポート] Amazon Bedrock Gateway と smart routing で生成 AI の利用者・モデル・コストを管理する #AWSreInvent",
-   "url": "https://dev.classmethod.jp/articles/20261225-aws-reinvent-2026-aim2218/",
-   "publishedAt": "2026-12-25T14:53:59Z",
-   "summary": "Amazon Bedrock Gatewayとsmart routingをre:Invent 2026のセッションから解説。誰がどのモデルをいくら使うかをコード変更なしで管理し、簡"
   },
   {
    "id": "c1db1bc741539c47",
@@ -604,6 +622,15 @@
    "url": "https://vercel.com/changelog/kimi-k3-2-flash-now-available-on-ai-gateway",
    "publishedAt": "2026-12-25T00:00:00Z",
    "summary": "Kimi K3.2 Flash from Moonshot AI is now available on AI Gateway. It is Moonshot's first Fl"
+  },
+  {
+   "id": "e453fea709f32a3b",
+   "blog": "NRIネットコムBlog",
+   "category": "国内企業",
+   "title": "Cloud Loggingのログベースアラート、メールはどこまで整形できる？ Cloud MonitoringとCloud Run functionsの使い分け",
+   "url": "https://tech.nri-net.com/entry/how_far_can_format_log_alert_emails",
+   "publishedAt": "2026-12-25T00:00:00Z",
+   "summary": "本記事は 【Advent Calendar 2026】 25日目の記事です。 🌟🎄 24日目 ▶▶ Merry Christmas!! 🎅🎁 はじめに 想定している読者 前提：既存"
   },
   {
    "id": "34a161b2d21ad09d",
@@ -784,6 +811,15 @@
    "url": "https://developers.freee.co.jp/entry/what-to-do-for-load-testing",
    "publishedAt": "2026-12-24T00:00:00Z",
    "summary": "この記事は freee Developers Advent Calendar 2026 の 24 日目の記事です。 はじめまして。権限管理基盤チームでエンジニアをしている sei "
+  },
+  {
+   "id": "54a7f71c2a7c0118",
+   "blog": "NRIネットコムBlog",
+   "category": "国内企業",
+   "title": "「私がリーダーで大丈夫？」ひよっこエンジニアのインフラリーダー奮闘記",
+   "url": "https://tech.nri-net.com/entry/novice_engineers_struggles_as_infrastructure_lead",
+   "publishedAt": "2026-12-24T00:00:00Z",
+   "summary": "本記事は 【Advent Calendar 2026】 24日目の記事です。 🌟🎄 23日目 ▶▶ 本記事 ▶▶ 25日目 🎅🎁 目次 目次 はじめに ぶち当たった壁と、ひよっこな"
   },
   {
    "id": "a127a14499c331a3",
@@ -1002,6 +1038,15 @@
    "summary": "Vercel Daemons can now run in custom environments, letting you run the same background wor"
   },
   {
+   "id": "d75b4471cc4bd02e",
+   "blog": "NRIネットコムBlog",
+   "category": "国内企業",
+   "title": "AWS Ops Agent 超入門編！権限設定の考え方",
+   "url": "https://tech.nri-net.com/entry/approach_configuring_permissions_ops_agent",
+   "publishedAt": "2026-12-23T00:00:00Z",
+   "summary": "本記事は 【Advent Calendar 2026】 23日目の記事です。 🌟🎄 22日目 ▶▶ 本記事 ▶▶ 24日目 🎅🎁 はじめに Ops Agentの概要 自動作成される"
+  },
+  {
    "id": "3a81b00f0315bec6",
    "blog": "Vercel Blog",
    "category": "海外企業",
@@ -1198,6 +1243,15 @@
    "url": "https://vercel.com/changelog/seedance-2-6-flash-now-available-on-ai-gateway",
    "publishedAt": "2026-12-22T00:00:00Z",
    "summary": "Seedance 2.6 Flash from ByteDance is now available on AI Gateway. It is the lower-cost edi"
+  },
+  {
+   "id": "5655aa792ab59085",
+   "blog": "NRIネットコムBlog",
+   "category": "国内企業",
+   "title": "OpenTelemetryでAWS Ops Agentは遅延箇所をどこまで絞り込めるか",
+   "url": "https://tech.nri-net.com/entry/ops_agent_using_opentelemetry_down_location_latency",
+   "publishedAt": "2026-12-22T00:00:00Z",
+   "summary": "本記事は 【Advent Calendar 2026】 22日目の記事です。 🌟🎄 21日目 ▶▶ 本記事 ▶▶ 23日目 🎅🎁 はじめに オブザーバビリティについて AWS Op"
   },
   {
    "id": "ab7ab4e3e0fb301a",
@@ -1470,6 +1524,15 @@
    "summary": "Vercel Schedules SDK is now available in Python in public beta, allowing you to define sta"
   },
   {
+   "id": "761243b85be12601",
+   "blog": "NRIネットコムBlog",
+   "category": "国内企業",
+   "title": "Lambda Event Source Mappingを体系的に理解したい",
+   "url": "https://tech.nri-net.com/entry/understand_lambda_event_source_mapping",
+   "publishedAt": "2026-12-21T00:00:00Z",
+   "summary": "本記事は 【Advent Calendar 2026】 21日目の記事です。 🌟🎄 20日目 ▶▶ 本記事 ▶▶ 22日目 🎅🎁 1. はじめに こんにちは！柴原です。 さて、今回"
+  },
+  {
    "id": "356bc5a048bad351",
    "blog": "freee Developers Hub",
    "category": "国内企業",
@@ -1513,6 +1576,15 @@
    "url": "https://techblog.tver.co.jp/entry/ide/ctv2026",
    "publishedAt": "2026-12-20T01:00:00Z",
    "summary": "TVerとテレビデバイスの近況ついてご紹介しています。"
+  },
+  {
+   "id": "526bada841b2a46a",
+   "blog": "NRIネットコムBlog",
+   "category": "国内企業",
+   "title": "BigQuery データ エージェントの「会話分析のモニタリング」について",
+   "url": "https://tech.nri-net.com/entry/on_the_monitoring_of_conversation_analysis",
+   "publishedAt": "2026-12-20T00:00:00Z",
+   "summary": "本記事は 【Advent Calendar 2026】 20日目の記事です。 🌟🎄 19日目 ▶▶ 本記事 ▶▶ 21日目 🎅🎁 はじめに 会話分析のモニタリングについて 設定方法"
   },
   {
    "id": "96cd26fedd19a9d8",
@@ -1567,6 +1639,15 @@
    "url": "https://vercel.com/changelog/muse-glimmer-1-5-now-available-on-ai-gateway",
    "publishedAt": "2026-12-19T00:00:00Z",
    "summary": "Muse Glimmer 1.5 from Meta is now available on AI Gateway. It is a 30B dense open-weight m"
+  },
+  {
+   "id": "2d2ce6ecd32dbdb3",
+   "blog": "NRIネットコムBlog",
+   "category": "国内企業",
+   "title": "私が「小さく発信」を続ける理由",
+   "url": "https://tech.nri-net.com/entry/why_keep_sharing_small_ways",
+   "publishedAt": "2026-12-19T00:00:00Z",
+   "summary": "本記事は 【Advent Calendar 2026】 19日目の記事です。 🌟🎄 18日目 ▶▶ 本記事 ▶▶ 20日目 🎅🎁 はじめに こんにちは。システムエンジニアの檀上です"
   },
   {
    "id": "2d6f47ff4939d7d0",
@@ -1740,13 +1821,13 @@
    "summary": "Kling 4.5 Preview from Kling AI is now available on AI Gateway. It is an early release of "
   },
   {
-   "id": "d06f6567051a8ceb",
-   "blog": "Vercel Blog",
-   "category": "海外企業",
-   "title": "Run Android in Vercel Sandbox",
-   "url": "https://vercel.com/changelog/run-android-in-vercel-sandbox",
+   "id": "f76978384c97b710",
+   "blog": "NRIネットコムBlog",
+   "category": "国内企業",
+   "title": "AIエージェント導入で失敗しないための3つのポイント｜メルマガ業務を例に",
+   "url": "https://tech.nri-net.com/entry/3points_avoiding_failure_implementing_aiagents",
    "publishedAt": "2026-12-18T00:00:00Z",
-   "summary": "You can now run Android 16 in Vercel Sandbox with a public image from Vercel Labs. Android"
+   "summary": "本記事は 【Advent Calendar 2026】 18日目の記事です。 🌟🎄 17日目 ▶▶ 本記事 ▶▶ 19日目 🎅🎁 こんにちは。NRIネットコムでデジタルマーケティン"
   },
   {
    "id": "9330d18bd9e4ded1",
@@ -1974,6 +2055,15 @@
    "summary": "Android is fundamentally changing the way garbage collection is triggered in apps managed "
   },
   {
+   "id": "038371e3316768ef",
+   "blog": "NRIネットコムBlog",
+   "category": "国内企業",
+   "title": "Safariが勝手にダークモードにする時代へ。デザイナーのためのダークモード実装ガイド【Figma & CSS対応法】",
+   "url": "https://tech.nri-net.com/entry/designers_guide_to_implementing_dark_mode",
+   "publishedAt": "2026-12-17T00:00:00Z",
+   "summary": "本記事は 【Advent Calendar 2026】 17日目の記事です。 🌟🎄 16日目 ▶▶ 本記事 ▶▶ 18日目 🎅🎁 こんにちは、UI/UXデザイナーの東影です。 20"
+  },
+  {
    "id": "380f5c872223a0cd",
    "blog": "GitHub Blog（Engineering）",
    "category": "海外企業",
@@ -2127,6 +2217,15 @@
    "summary": "Thank you for making 2026 our best year yet. Together, we continued to deliver delightful "
   },
   {
+   "id": "e99cc23186f1fcfb",
+   "blog": "NRIネットコムBlog",
+   "category": "国内企業",
+   "title": "AI時代にエンジニアになった私が、ぶつかった壁3選",
+   "url": "https://tech.nri-net.com/entry/3_challenges_faced_as_engineer_ai_era",
+   "publishedAt": "2026-12-16T00:00:00Z",
+   "summary": "本記事は 【Advent Calendar 2026】 16日目の記事です。 🌟🎄 15日目 ▶▶ 本記事 ▶▶ 17日目 🎅🎁 こんにちは。システムエンジニア2年生の私は最近まで"
+  },
+  {
    "id": "af4ce0c57e8b342d",
    "blog": "freee Developers Hub",
    "category": "国内企業",
@@ -2224,6 +2323,15 @@
    "url": "https://developer.chrome.com/blog/debug-extensions-puppeteer-devtools-agents?hl=en",
    "publishedAt": "2026-12-15T08:00:00Z",
    "summary": "Use the latest Puppeteer and Chrome DevTools for agents capabilities to trigger extension "
+  },
+  {
+   "id": "3b863931237e0d2b",
+   "blog": "NRIネットコムBlog",
+   "category": "国内企業",
+   "title": "re:Invent 2026 で聞いた「エージェントの時間を最大に」を Claude Code で試してみた",
+   "url": "https://tech.nri-net.com/entry/maximize-agent-time",
+   "publishedAt": "2026-12-15T07:17:39Z",
+   "summary": "本記事は、Japan AWS Ambassadors Advent Calendar 2026 の15日目の記事です。 こんにちは！志水です。最近、娘がやたらと「せんたっき行きたい"
   },
   {
    "id": "b9853cb297c314bd",
@@ -2332,6 +2440,15 @@
    "url": "https://developer.android.com/blog/posts/androidx-biometric-libraries-jetpack-compose-android",
    "publishedAt": "2026-12-15T00:00:00Z",
    "summary": "Today, we are thrilled to announce the release of the refreshed AndroidX Biometric (versio"
+  },
+  {
+   "id": "69e47a4f454d499b",
+   "blog": "NRIネットコムBlog",
+   "category": "国内企業",
+   "title": "少人数勉強会をやって気づいた4つのメリット",
+   "url": "https://tech.nri-net.com/entry/4benefits_discover_hosting_group_sessions",
+   "publishedAt": "2026-12-15T00:00:00Z",
+   "summary": "本記事は 【Advent Calendar 2026】 15日目の記事です。 🌟🎄 14日目 ▶▶ 本記事 ▶▶ 16日目 🎅🎁 こんにちは。 中途で入社して3年半くらいの清水です"
   },
   {
    "id": "010c14d477c9869c",
@@ -2505,6 +2622,15 @@
    "summary": "Check out the finer details of the more technical fixes recently implemented in Discord."
   },
   {
+   "id": "24da1241dbb9947d",
+   "blog": "NRIネットコムBlog",
+   "category": "国内企業",
+   "title": "新人がデザイン研修で実感した、「目的意識」と「相手意識」の大切さ",
+   "url": "https://tech.nri-net.com/entry/importance_clear_purpose_considering_other_person",
+   "publishedAt": "2026-12-14T00:00:00Z",
+   "summary": "本記事は 【Advent Calendar 2026】 14日目の記事です。 🌟🎄 13日目 ▶▶ 本記事 ▶▶ 15日目 🎅🎁 はじめに 1. 目的（ゴール）意識の大切さ 研修課"
+  },
+  {
    "id": "bf7a05c1a78283c0",
    "blog": "マネーフォワード Developers Blog",
    "category": "国内企業",
@@ -2550,6 +2676,15 @@
    "summary": "こんにちは、freee で経費精算の開発をしているエンジニアの mituba です。この記事は freee Developers Advent Calendar 2026 の 13"
   },
   {
+   "id": "d87348e13f38c6d9",
+   "blog": "NRIネットコムBlog",
+   "category": "国内企業",
+   "title": "一人ではつくれない。第九と仕事の「共創」の話",
+   "url": "https://tech.nri-net.com/entry/co_creation_between_ninth_and_work",
+   "publishedAt": "2026-12-13T00:00:00Z",
+   "summary": "本記事は 【Advent Calendar 2026】 13日目の記事です。 🌟🎄 12日目 ▶▶ 本記事 ▶▶ 14日目 🎅🎁 はじめに みなさん、こんにちは。其田です。 現在は"
+  },
+  {
    "id": "3b15709e2d99d2ae",
    "blog": "M3 Tech Blog",
    "category": "国内企業",
@@ -2593,6 +2728,15 @@
    "url": "https://techblog.tver.co.jp/entry/ios-rearchitecture-2026",
    "publishedAt": "2026-12-12T00:00:00Z",
    "summary": "この記事は TVer Advent Calendar 2026 の 12 日目の記事です。 TVer で iOS アプリを開発しているはるふ（@_ha1f）です。 TVer では、"
+  },
+  {
+   "id": "97463d50469479b9",
+   "blog": "NRIネットコムBlog",
+   "category": "国内企業",
+   "title": "コンテナ運用に必要なセキュリティ対策についてまとめてみた",
+   "url": "https://tech.nri-net.com/entry/overview_security_measures_container_operations",
+   "publishedAt": "2026-12-12T00:00:00Z",
+   "summary": "本記事は 【Advent Calendar 2026】 12日目の記事です。 🌟🎄 11日目 ▶▶ 本記事 ▶▶ 13日目 🎅🎁 はじめに さきにまとめ 1. 信頼できるコンテナイ"
   },
   {
    "id": "d082605ea3a2a4bc",
@@ -2658,6 +2802,15 @@
    "summary": "See how Chrome DevTools for agents (MCP and CLI), agent context comments, and rebuilt AI a"
   },
   {
+   "id": "60ddf1e46a16ac85",
+   "blog": "NRIネットコムBlog",
+   "category": "国内企業",
+   "title": "AIによって奪われるのは仕事ではなく、摩擦耐性かもしれない話",
+   "url": "https://tech.nri-net.com/entry/perhaps_ai_take_away_tolerance_friction",
+   "publishedAt": "2026-12-11T06:07:28Z",
+   "summary": "先日、テレビで留守番電話が苦手な若い人が増えているという話を見ました。留守電を苦手と感じるのは、単に電話をする機会が減ったからなのでしょうか？ その背景についてAIと色々と壁打ちを"
+  },
+  {
    "id": "5819237c65fc032a",
    "blog": "Sansan Builders Box",
    "category": "国内企業",
@@ -2710,6 +2863,15 @@
    "url": "https://developers.freee.co.jp/entry/incident-drill-with-ai",
    "publishedAt": "2026-12-11T00:00:00Z",
    "summary": "AI で原因探しは速くなりましたが、障害対応には人が判断するところが残ります。チームで小さな障害訓練をやりました。準備はほぼ AI に任せ、当日は起票、分担、残ったデータの扱いまで"
+  },
+  {
+   "id": "ad46dbafabcfadc7",
+   "blog": "NRIネットコムBlog",
+   "category": "国内企業",
+   "title": "入社２年目が数百人規模のイベント運営でやってよかったこと",
+   "url": "https://tech.nri-net.com/entry/things_that_worked_well_event_management",
+   "publishedAt": "2026-12-11T00:00:00Z",
+   "summary": "本記事は 【Advent Calendar 2026】 11日目の記事です。 🌟🎄 10日目 ▶▶ 本記事 ▶▶ 12日目 🎅🎁 自己紹介 イベントについて 私の立ち位置 ブログで"
   },
   {
    "id": "aeb5fddf8cef77de",
@@ -2847,6 +3009,15 @@
    "summary": "こんにちは。SmartHRでプロダクトエンジニアをしているbmf_sanです。プロダクト基盤開発本部の認証・認可基盤ユニットで、チーフ（ユニットの戦略と実行に責任を持ち、メンバーの"
   },
   {
+   "id": "63fa202eeb92f0cb",
+   "blog": "NRIネットコムBlog",
+   "category": "国内企業",
+   "title": "AWSマンスリーアップデートピックアップ！！ 2026年12月分 ～NRIネットコム TECH AND DESIGN STUDY #119～",
+   "url": "https://tech.nri-net.com/entry/tech_and_design_study_119",
+   "publishedAt": "2026-12-10T01:10:46Z",
+   "summary": "こんにちは、ブログ運営担当の遠藤です。 1/14（木）12:00～13:00 当社主催の勉強会「NRIネットコム TECH AND DESIGN STUDY #119」が開催されま"
+  },
+  {
    "id": "cd4a5540246a7235",
    "blog": "TVer Tech Blog",
    "category": "国内企業",
@@ -2881,6 +3052,15 @@
    "url": "https://developer.android.com/blog/posts/start-building-audio-experiences-for-intelligent-eyewear-today",
    "publishedAt": "2026-12-10T00:00:00Z",
    "summary": "Android XR unlocks an exciting way to build helpful audio experiences using the Android to"
+  },
+  {
+   "id": "aaa51cf29468d3ac",
+   "blog": "NRIネットコムBlog",
+   "category": "国内企業",
+   "title": "AKIA、ASIA、AIDA、AROAとは？ IAM識別子の違いとAROAを使った検証方法",
+   "url": "https://tech.nri-net.com/entry/identifier_mismatches_aroa_verification_methods",
+   "publishedAt": "2026-12-10T00:00:00Z",
+   "summary": "本記事は 【Advent Calendar 2026】 10日目の記事です。 🌟🎄 9日目 ▶▶ 本記事 ▶▶ 11日目 🎅🎁 はじめに AWSで使われるIDを見てみる AKIA "
   },
   {
    "id": "ae43f9af0771ca59",
@@ -2973,6 +3153,15 @@
    "summary": "こんにちは。SmartHRの入社改善チームでプロダクトエンジニアをしている竹田（Sin_san）です。2026年9月に入社し、従業員の入社手続きを支える機能の開発に携わっています。"
   },
   {
+   "id": "2c15e70f52eba4f5",
+   "blog": "NRIネットコムBlog",
+   "category": "国内企業",
+   "title": "育児エンジニアは、どう価値を見出していくのか？-「6児の親」と「エンジニア」として考える生存戦略- ～NRIネットコム TECH AND DESIGN STUDY #118～",
+   "url": "https://tech.nri-net.com/entry/tech_and_design_study_118",
+   "publishedAt": "2026-12-09T02:14:46Z",
+   "summary": "こんにちは、ブログ運営担当の遠藤です。 12/22（火）12:00～12:30 当社主催の勉強会「NRIネットコム TECH AND DESIGN STUDY #118」が開催され"
+  },
+  {
    "id": "ad7c41977e660a2d",
    "blog": "Sansan Builders Box",
    "category": "国内企業",
@@ -3007,6 +3196,15 @@
    "url": "https://developer.android.com/blog/posts/migrate-views-ui-to-jetpack-compose",
    "publishedAt": "2026-12-09T00:00:00Z",
    "summary": "Jetpack Compose is how Android UI gets built today. More than 72% of the top 1,000 apps us"
+  },
+  {
+   "id": "36cd00ead7e8f09e",
+   "blog": "NRIネットコムBlog",
+   "category": "国内企業",
+   "title": "【PM実践】限られたリソースでチームの自律を支援する伴走アプローチ",
+   "url": "https://tech.nri-net.com/entry/guiding_and_supporting_team_autonomy",
+   "publishedAt": "2026-12-09T00:00:00Z",
+   "summary": "本記事は 【Advent Calendar 2026】 9日目の記事です。 🌟🎄 8日目 ▶▶ 本記事 ▶▶ 10日目 🎅🎁 こんにちは、玉邑です。 今回は、進行に不確実性が高まっ"
   },
   {
    "id": "3795c3227e91c594",
@@ -3052,6 +3250,15 @@
    "url": "https://developer.chrome.com/blog/css-wrapped-2026?hl=en",
    "publishedAt": "2026-12-08T08:00:00Z",
    "summary": "CSS Wrapped 2026 is here! From CSS components and animations, to new ways of streaming and"
+  },
+  {
+   "id": "b7c2f0d41964f3a9",
+   "blog": "NRIネットコムBlog",
+   "category": "国内企業",
+   "title": "私の「今年の漢字」は『脆』──生成AI時代に見えてきたもの",
+   "url": "https://tech.nri-net.com/entry/what_has_come_into_view_era_generative_ai",
+   "publishedAt": "2026-12-08T06:30:01Z",
+   "summary": "はじめに みなさん、こんにちは。林です。 早いもので今年も年末が近づき、「今年の漢字」が話題になる時期になりました。私自身も一年の振り返りとして「自分にとっての今年の漢字は何だろう"
   },
   {
    "id": "da6a99a62e0673b1",
@@ -3142,6 +3349,15 @@
    "url": "https://developer.android.com/blog/posts/fast-calibrated-on-device-decisions-ml-kit-decisions-api",
    "publishedAt": "2026-12-08T00:00:00Z",
    "summary": "Today, we're launching the ML Kit Decisions API (Alpha). Built on Gemini Nano 4 (built on "
+  },
+  {
+   "id": "a76296caa4725f85",
+   "blog": "NRIネットコムBlog",
+   "category": "国内企業",
+   "title": "提案書をClaudeで作ってみないか？",
+   "url": "https://tech.nri-net.com/entry/why_nottry_creating_proposal_using_claude",
+   "publishedAt": "2026-12-08T00:00:00Z",
+   "summary": "本記事は 【Advent Calendar 2026】 8日目の記事です。 🌟🎄 7日目 ▶▶ 本記事 ▶▶ 9日目 🎅🎁 はじめに いったい何に使ったのか？ 提案書の作成 どうや"
   },
   {
    "id": "946be32e360c7526",
@@ -3270,6 +3486,15 @@
    "summary": "Before ProfilingManager, identifying subtle memory leaks caused by third-party frameworks "
   },
   {
+   "id": "a2a73ce8b27a06da",
+   "blog": "NRIネットコムBlog",
+   "category": "国内企業",
+   "title": "兼務メンバーのチケットに現れない負荷と向き合ってみた",
+   "url": "https://tech.nri-net.com/entry/addressed_workload_members_with_dual_roles",
+   "publishedAt": "2026-12-07T00:00:00Z",
+   "summary": "本記事は 【Advent Calendar 2026】 7日目の記事です。 🌟🎄 6日目 ▶▶ 本記事 ▶▶ 8日目 🎅🎁 はじめに こんにちは、小山です。 世間もすなるアドベント"
+  },
+  {
    "id": "d9b28b7bbebd9ffc",
    "blog": "Martin Fowler",
    "category": "海外企業",
@@ -3297,6 +3522,15 @@
    "summary": "はじめに TVer でエンジニアをしている永井です。この記事は TVer アドベントカレンダー 2026 の 6 日目の記事です。 5 日目の記事は entaku さんによる「モバ"
   },
   {
+   "id": "3fae9e410a1a32c0",
+   "blog": "NRIネットコムBlog",
+   "category": "国内企業",
+   "title": "インフラもアプリもやって気づいた、結局ずっと役に立っているスキル",
+   "url": "https://tech.nri-net.com/entry/skills_that_have_remained_useful_along",
+   "publishedAt": "2026-12-06T00:00:00Z",
+   "summary": "本記事は 【Advent Calendar 2026】 6日目の記事です。 🌟🎄 5日目 ▶▶ 本記事 ▶▶ 7日目 🎅🎁 はじめに 1．ログを読む力 AIがログを読んでくれる時代"
+  },
+  {
    "id": "d90b880f741cb1dc",
    "blog": "TVer Tech Blog",
    "category": "国内企業",
@@ -3313,6 +3547,15 @@
    "url": "https://www.m3tech.blog/entry/2026/12/05/153000",
    "publishedAt": "2026-12-05T06:30:00Z",
    "summary": "本記事はエムスリーAdvent Calendar 2026 5日目の記事です エムスリーエンジニアリングG コンシューマーチームの松原(@ma2ge)です。 Rails のアップグ"
+  },
+  {
+   "id": "dbd848633b9965de",
+   "blog": "NRIネットコムBlog",
+   "category": "国内企業",
+   "title": "AccessDeniedに出会ったら、ポリシーより先にエラー文を読む － 拒否したポリシーを突き止める読み方",
+   "url": "https://tech.nri-net.com/entry/aws_iam_access_denied_reference",
+   "publishedAt": "2026-12-05T00:00:00Z",
+   "summary": "本記事は 【Advent Calendar 2026】 5日目の記事です。 🌟🎄 4日目 ▶▶ 本記事 ▶▶ 6日目 🎅🎁 小西秀和です。 「ポリシーでAllowを書いたのにAcc"
   },
   {
    "id": "f055535c881db7b3",
@@ -3360,6 +3603,15 @@
    "summary": "SmartHRでプロダクトエンジニアをしている@udzuraです。 2026年10月16日（金）・17日（土）に、ベルサール渋谷ガーデンでKaigi on Rails 2026が開"
   },
   {
+   "id": "33074021b62729d9",
+   "blog": "NRIネットコムBlog",
+   "category": "国内企業",
+   "title": "AIエージェントは「お願い」ではなく「統制」で動かす re:Invent 2026キーノートから見えたこと",
+   "url": "https://tech.nri-net.com/entry/attended_aws_reinvent_2026",
+   "publishedAt": "2026-12-04T06:26:50Z",
+   "summary": "こんにちは、佐々木です。今年もラスベガスで開催されたAWS re:Invent 2026（11/30〜12/4）に参加してきました。数えてみると8回目の参加です。 今年は月曜夜のD"
+  },
+  {
    "id": "e3b537ba2b99e855",
    "blog": "SmartHR Tech Blog",
    "category": "国内企業",
@@ -3396,6 +3648,15 @@
    "summary": "Today we're releasing the first beta of Android 18, continuing our work to build a platfor"
   },
   {
+   "id": "85a7ef74f2ada735",
+   "blog": "NRIネットコムBlog",
+   "category": "国内企業",
+   "title": "kiro + sample-aws-pricing-calculator-mcp で簡単に AWS 費用を見積もる",
+   "url": "https://tech.nri-net.com/entry/easily_estimate_aws_costs_using",
+   "publishedAt": "2026-12-04T00:00:00Z",
+   "summary": "本記事は 【Advent Calendar 2026】 4日目の記事です。 🌟🎄 3日目 ▶▶ 本記事 ▶▶ 5日目 🎅🎁 はじめに こんにちは、北野です。近年は生成 AI の進化"
+  },
+  {
    "id": "1baa6cff1e2a75bd",
    "blog": "M3 Tech Blog",
    "category": "国内企業",
@@ -3421,6 +3682,15 @@
    "url": "https://moneyforward-dev.jp/entry/2026/12/03/uiturn_project",
    "publishedAt": "2026-12-03T15:00:00Z",
    "summary": "こんにちは、マネーフォワード採用チームです。 マネーフォワードでは、「国内の各開発拠点へUIターンされる方を応援したい、地方拠点拠点を盛り上げてくれる方のサポートをしたい！」という"
+  },
+  {
+   "id": "930bdaec343e7ac8",
+   "blog": "NRIネットコムBlog",
+   "category": "国内企業",
+   "title": "NRIネットコムBlog 11月アクセス数ランキング!!",
+   "url": "https://tech.nri-net.com/entry/access_ranking_2026_11",
+   "publishedAt": "2026-12-03T03:06:57Z",
+   "summary": "こんにちは、ブログ運営担当の池部です。 11月のブログアクセス数ランキングをご紹介します！！ （2026年11月1日~11月30日計測） 11月アクセス数TOP10 第1位 カバレ"
   },
   {
    "id": "194a054b799f5bb1",
@@ -3475,6 +3745,15 @@
    "url": "https://developer.android.com/blog/posts/android-17-qpr-2-is-live-in-aosp",
    "publishedAt": "2026-12-03T00:00:00Z",
    "summary": "Transparent access to platform code empowers developers, device makers, and the broader An"
+  },
+  {
+   "id": "4ff95ced94294834",
+   "blog": "NRIネットコムBlog",
+   "category": "国内企業",
+   "title": "AWS IAMの新常識！ Role Managerは最小権限を実現できるのか？",
+   "url": "https://tech.nri-net.com/entry/can_role_manager_achieve_principle_least_privilege",
+   "publishedAt": "2026-12-03T00:00:00Z",
+   "summary": "本記事は 【Advent Calendar 2026】 3日目の記事です。 🌟🎄 2日目 ▶▶ 本記事 ▶▶ 4日目 🎅🎁 こんにちは。山田翔也です。 今回は2026年8月12日に"
   },
   {
    "id": "a54de4b24f293232",
@@ -3646,24 +3925,6 @@
    "url": "https://blog.cybozu.io/entry/state-of-survey-interview",
    "publishedAt": "2026-11-30T03:00:00Z",
    "summary": "State of JS, HTML, CSS などを運営されている Sacha Greif さんにインタビューを行いました。長年の運営から、Web 技術の潮流を読み解きます。"
-  },
-  {
-   "id": "3dae5460a491db95",
-   "blog": "Spotify Engineering",
-   "category": "海外企業",
-   "title": "September 29 Outage Incident Report: What we learnt",
-   "url": "https://engineering.atspotify.com/2026/11/september-29-outage-incident-report-what-we-learnt/",
-   "publishedAt": "2026-11-27T14:00:11Z",
-   "summary": "On September 29, Spotify experienced an outage that disrupted users’ access to the platfor"
-  },
-  {
-   "id": "d27a4d812e8bd994",
-   "blog": "M3 Tech Blog",
-   "category": "国内企業",
-   "title": "検証端末の利用申請から動作確認まで、Slackワークフローでセルフサービス化した",
-   "url": "https://www.m3tech.blog/entry/2026/11/27/170000",
-   "publishedAt": "2026-11-27T08:00:00Z",
-   "summary": "こんにちは。エムスリーエンジニアリンググループの青木です。 今回は Unit3 テックブログリレー 4 日目の記事です。 この記事では、検証用のスマートフォンで検証環境を確認すると"
   }
  ]
 }
