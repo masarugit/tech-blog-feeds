@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-29T03:43:41Z",
+ "generatedAt": "2026-12-30T01:53:15Z",
  "days": 30,
  "feeds": [
   {
@@ -9,7 +9,7 @@
    "feedUrl": "https://dev.classmethod.jp/feed/",
    "error": "",
    "parsed": 30,
-   "latest": "2026-12-29T02:25:13Z"
+   "latest": "2026-12-30T00:49:28Z"
   },
   {
    "name": "メルカリ Engineering Blog",
@@ -140,11 +140,11 @@
   {
    "name": "LayerX エンジニアブログ",
    "ok": true,
-   "count": 11,
+   "count": 13,
    "feedUrl": "https://tech.layerx.co.jp/feed",
    "error": "",
    "parsed": 30,
-   "latest": "2026-12-29T03:09:12Z"
+   "latest": "2026-12-29T08:37:46Z"
   },
   {
    "name": "TVer Tech Blog",
@@ -198,7 +198,7 @@
    "feedUrl": "https://github.blog/engineering/feed/",
    "error": "",
    "parsed": 10,
-   "latest": "2026-12-28T16:00:00Z"
+   "latest": "2026-12-29T16:00:00Z"
   },
   {
    "name": "Shopify Engineering",
@@ -354,11 +354,11 @@
   {
    "name": "Android Developers Blog",
    "ok": true,
-   "count": 14,
+   "count": 15,
    "feedUrl": "https://android-developers.googleblog.com/feeds/posts/default",
    "error": "",
    "parsed": 20,
-   "latest": "2026-12-17T00:00:00Z"
+   "latest": "2026-12-29T16:14:07Z"
   },
   {
    "name": "Swift.org Blog",
@@ -381,6 +381,177 @@
  ],
  "items": [
   {
+   "id": "279159bf04e49847",
+   "blog": "DevelopersIO（クラスメソッド）",
+   "category": "国内企業",
+   "title": "[レポート] Amazon Bedrock AgentCore で AI エージェントを本番運用するベストプラクティスと Nasdaq の事例 #AWSreInvent",
+   "url": "https://dev.classmethod.jp/articles/20261230-aws-reinvent-2026-aim212/",
+   "publishedAt": "2026-12-30T00:49:28Z",
+   "summary": "AI エージェントを本番で動かすときに必要な、共通基盤、権限の制限、ツールの管理、コンテキストの渡し方、評価の 5 項目を Amazon Bedrock AgentCore の機能"
+  },
+  {
+   "id": "07a8d0403defc8d8",
+   "blog": "DevelopersIO（クラスメソッド）",
+   "category": "国内企業",
+   "title": "Strands Factoryを試してみた",
+   "url": "https://dev.classmethod.jp/articles/strands-factory-issue-to-pr/",
+   "publishedAt": "2026-12-30T00:30:46Z",
+   "summary": "Strands FactoryをデプロイしてIssue対応からPR作成まで試してみました！"
+  },
+  {
+   "id": "757276f86b532841",
+   "blog": "DevelopersIO（クラスメソッド）",
+   "category": "国内企業",
+   "title": "AgentCore Evaluationsのオンライン評価で自作エージェントの回答を評価してみた",
+   "url": "https://dev.classmethod.jp/articles/agentcore-evaluations-online-evaluation/",
+   "publishedAt": "2026-12-30T00:28:13Z",
+   "summary": "Amazon Bedrock AgentCore Evaluationsのオンライン評価で、社内規程に答えるAIエージェントの回答を採点しました。組み込みの評価器6つを使い、会話の"
+  },
+  {
+   "id": "f24295b729301bb3",
+   "blog": "DevelopersIO（クラスメソッド）",
+   "category": "国内企業",
+   "title": "[アップデート] Amazon Cognito のマネージドログインのスタイルを複数のアプリクライアントで共有できるようになりました",
+   "url": "https://dev.classmethod.jp/articles/cognito-shared-branding/",
+   "publishedAt": "2026-12-29T22:26:56Z",
+   "summary": "マネージドログインのスタイル"
+  },
+  {
+   "id": "301adf017b9dffe0",
+   "blog": "DevelopersIO（クラスメソッド）",
+   "category": "国内企業",
+   "title": "【SSM Automation】マルチアカウント実行と各アカウントでの直接実行、どちらを採用するべきか",
+   "url": "https://dev.classmethod.jp/articles/ssm-automation-multi-account-execution-comparison/",
+   "publishedAt": "2026-12-29T18:14:27Z",
+   "summary": "SSMドキュメント（Automationランブック）を1つのアカウントで管理し、各アカウントへ共有して実行する方法として、中央アカウントからのマルチアカウント実行と、各アカウントで"
+  },
+  {
+   "id": "c62d133d3e837bb5",
+   "blog": "Android Developers Blog",
+   "category": "公式・プラットフォーム",
+   "title": "Securing Android's network connections for the quantum era",
+   "url": "https://developer.android.com/blog/posts/securing-androids-network-connections-for-the-quantum-era",
+   "publishedAt": "2026-12-29T16:14:07Z",
+   "summary": "We are upgrading Android’s network stack to be quantum-resistant to help protect users aga"
+  },
+  {
+   "id": "7abb80c76cef2525",
+   "blog": "GitHub Blog（Engineering）",
+   "category": "海外企業",
+   "title": "Niels Provos on bcrypt, honeypots, AI agents, and imagining how things go wrong",
+   "url": "https://blog.github.com/security/niels-provos-on-bcrypt-honeypots-ai-agents-and-imagining-how-things-go-wrong/",
+   "publishedAt": "2026-12-29T16:00:00Z",
+   "summary": "The co-creator of bcrypt talks about writing crypto code in Canada, the alleged birth of t"
+  },
+  {
+   "id": "7269da43245a30e3",
+   "blog": "DevelopersIO（クラスメソッド）",
+   "category": "国内企業",
+   "title": "ローカルのkindでAWS Controllers for Kubernetes (ACK)を動かしてみる",
+   "url": "https://dev.classmethod.jp/articles/ack-local-kind-oidc/",
+   "publishedAt": "2026-12-29T15:39:13Z",
+   "summary": "ローカルのkindでAWS Controllers for Kubernetes (ACK)を動かし、S3バケットを作成、更新、削除してみました。AWSの認証にはOIDC連携を使い"
+  },
+  {
+   "id": "88b887fb9445d501",
+   "blog": "DevelopersIO（クラスメソッド）",
+   "category": "国内企業",
+   "title": "NVIDIA NeMo Switchyard は v0.1.0 から v0.5.0 でどう変わったのか整理してみた",
+   "url": "https://dev.classmethod.jp/articles/nemo-switchyard-v010-to-v050-evolution/",
+   "publishedAt": "2026-12-29T13:02:40Z",
+   "summary": "NVIDIA NeMo Switchyard の v0.1.0 から v0.5.0 までを、版ごとの主役と位置づけの変化で整理しました。プロキシから組み込みライブラリへの移行、v0"
+  },
+  {
+   "id": "438af0a8c2d8a9fe",
+   "blog": "DevelopersIO（クラスメソッド）",
+   "category": "国内企業",
+   "title": "MCPサーバーをApple containerで動かしてリソースを節約できるか試してみた",
+   "url": "https://dev.classmethod.jp/articles/apple-container-mcp-server-resource-usage/",
+   "publishedAt": "2026-12-29T12:57:41Z",
+   "summary": "MCPサーバーのためだけにColimaのVMを常駐させておくのがもったいないと感じたので、Apple containerに置き換えるとリソースを節約できるのか試してみました。メモリ"
+  },
+  {
+   "id": "b86e940ea3aae20b",
+   "blog": "DevelopersIO（クラスメソッド）",
+   "category": "国内企業",
+   "title": "Amazon Bedrock AgentCore GatewayからMicrosoft Fabricに繋いでみた",
+   "url": "https://dev.classmethod.jp/articles/agentcore-gateway-microsoft-fabric/",
+   "publishedAt": "2026-12-29T12:11:29Z",
+   "summary": "Amazon Bedrock AgentCore GatewayからMicrosoft Fabricに接続してみました！"
+  },
+  {
+   "id": "aeb4d0c03de1baba",
+   "blog": "DevelopersIO（クラスメソッド）",
+   "category": "国内企業",
+   "title": "SSM Session Managerのセッションログをマルチアカウントで集約してみる",
+   "url": "https://dev.classmethod.jp/articles/ssm-session-manager-logs-multi-account/",
+   "publishedAt": "2026-12-29T11:47:57Z",
+   "summary": "AWS Organizations環境で、各アカウントのSession Managerのセッションログを1つのアカウントへ集約する方法を紹介します。S3とCloudWatch Lo"
+  },
+  {
+   "id": "a057bf5259450701",
+   "blog": "DevelopersIO（クラスメソッド）",
+   "category": "国内企業",
+   "title": "Zendeskコンタクトセンターで、着信時にAWSのデータベースを参照してチケットフォームを切り替えてみた",
+   "url": "https://dev.classmethod.jp/articles/subaru-zendesk-contactcenter-lambda-dynamodb/",
+   "publishedAt": "2026-12-29T11:23:14Z",
+   "summary": "着信時にAmazon Connect CustomerのフローからLambdaでDynamoDBのデータを参照し、その結果に応じてZendeskコンタクトセンターのチケットフォーム"
+  },
+  {
+   "id": "eaf78eb3a18af90b",
+   "blog": "DevelopersIO（クラスメソッド）",
+   "category": "国内企業",
+   "title": "[登壇レポート] BigData-JAWS 勉強会 #36 で「S3 Tablesに直接書き込めるPutRows APIが追加されたのでLambdaからデータを送ってみた」という内容で登壇してきました #bdjaws #jawsug",
+   "url": "https://dev.classmethod.jp/articles/s3-tables-putrows-lambda/",
+   "publishedAt": "2026-12-29T11:17:31Z",
+   "summary": "S3 Tables に新しく追加された PutRows API を Lambda から試してみました。重複排除やコミット時間などは注意が必要です。"
+  },
+  {
+   "id": "b802706f011a660c",
+   "blog": "DevelopersIO（クラスメソッド）",
+   "category": "国内企業",
+   "title": "GuardDuty のサンプル検出を 1 種類だけ指定したら 5 件できたので、検出タイプごとに数えてみた",
+   "url": "https://dev.classmethod.jp/articles/guardduty-sample-findings-count/",
+   "publishedAt": "2026-12-29T10:09:05Z",
+   "summary": "GuardDuty のサンプル検出を作成する際、検出タイプを 1 種類指定しても実際には複数件の検出結果が生成されることがあります。検出タイプごとに何件作成されるのか、そして同じ検"
+  },
+  {
+   "id": "fb445fd5c4cb4895",
+   "blog": "DevelopersIO（クラスメソッド）",
+   "category": "国内企業",
+   "title": "【Security Hub修復手順】[ELB.10] Classic Load Balancer は、複数のアベイラビリティーゾーンにまたがっている必要があります",
+   "url": "https://dev.classmethod.jp/articles/securityhub-fsbp-remediation-elb-10/",
+   "publishedAt": "2026-12-29T10:06:58Z",
+   "summary": "AWS Security Hubの検出項目「ELB.10」に対応するため、Classic Load Balancerを複数のアベイラビリティーゾーンにまたがる設定に修復する手順をご"
+  },
+  {
+   "id": "812a856acc07c15d",
+   "blog": "DevelopersIO（クラスメソッド）",
+   "category": "国内企業",
+   "title": "Okta の Authentication policies で Authentication method chain を使って3要素認証してみる",
+   "url": "https://dev.classmethod.jp/articles/okta-authentication-method-chain-three-factor-authentication/",
+   "publishedAt": "2026-12-29T09:26:59Z",
+   "summary": "OktaのAuthentication method chainを使い、Google Authenticator、Okta Verify、パスワードをすべて必須にして、知識・所有・"
+  },
+  {
+   "id": "332fdde12f6151b9",
+   "blog": "LayerX エンジニアブログ",
+   "category": "国内企業",
+   "title": "AWS re:Invent 2026 のキーノート会場で新モデルの評価を回してきた",
+   "url": "https://tech.layerx.co.jp/entry/aws-reinvent-2026-report",
+   "publishedAt": "2026-12-29T08:37:46Z",
+   "summary": "バクラク事業部 Platform Engineering 部 SRE グループの uehara です。 2026年11月30日から12月4日までラスベガスで開催された「AWS re"
+  },
+  {
+   "id": "9d16328c187d9b78",
+   "blog": "LayerX エンジニアブログ",
+   "category": "国内企業",
+   "title": "GoLab 2026 登壇記：Mutation Testing in Go with gomu と現地で学んだこと",
+   "url": "https://tech.layerx.co.jp/entry/golab-2026",
+   "publishedAt": "2026-12-29T04:31:24Z",
+   "summary": "こんにちは。バクラク事業部 の sivchari です。 2026 年 11 月 1 日から 3 日にかけて、イタリアのボローニャで GoLab 2026 が開催されました。僕は「"
+  },
+  {
    "id": "c3019e66a37f0ddc",
    "blog": "LayerX エンジニアブログ",
    "category": "国内企業",
@@ -390,15 +561,6 @@
    "summary": "こんにちは。バクラク事業部で、バクラク勤怠のモバイルアプリを作っている tsuyogoro です。 AI エージェントがコードを書くのが当たり前になった 2026 年に、モバイルア"
   },
   {
-   "id": "7164610bc0437743",
-   "blog": "DevelopersIO（クラスメソッド）",
-   "category": "国内企業",
-   "title": "Google Cloud の terraform plan 用の権限を絞ってみた（GitHub Actions + Workload Identity 連携）",
-   "url": "https://dev.classmethod.jp/articles/gcp-terraform-plan-least-privilege-github-actions/",
-   "publishedAt": "2026-12-29T02:25:13Z",
-   "summary": ""
-  },
-  {
    "id": "253722333d5153d3",
    "blog": "ZOZO TECH BLOG",
    "category": "国内企業",
@@ -406,33 +568,6 @@
    "url": "https://techblog.zozo.com/entry/compose-viewable-impression",
    "publishedAt": "2026-12-29T02:00:00Z",
    "summary": "はじめに こんにちは、ZOZOTOWN開発本部 ディスカバリー開発部 Android2ブロックの高橋です。普段はZOZOTOWNのAndroidアプリ開発を担当しています。 ZOZ"
-  },
-  {
-   "id": "6227f09b137ec500",
-   "blog": "DevelopersIO（クラスメソッド）",
-   "category": "国内企業",
-   "title": "【Snowflake】App RuntimeでSnowflakeのロール階層と権限を見るWebアプリを作ってみた",
-   "url": "https://dev.classmethod.jp/articles/snowflake-app-runtime-role-viewer/",
-   "publishedAt": "2026-12-29T00:00:26Z",
-   "summary": "Snowflakeのロール管理が複雑になってきた方へ。ロールの階層・権限・ユーザーへの付与をまとめて見られるビューアを、App Runtimeで構築してSnowflake内で動かし"
-  },
-  {
-   "id": "2476c5e02a13eda0",
-   "blog": "DevelopersIO（クラスメソッド）",
-   "category": "国内企業",
-   "title": "[アップデート] AWS Organizations 管理アカウントのルートユーザーを保護機能が追加され、ルートユーザー以外でのメールアドレス変更操作 ＆ マルチパーティー承認チームでの承認フローを導入できるようになりました",
-   "url": "https://dev.classmethod.jp/articles/multi-party-approval-primary-email/",
-   "publishedAt": "2026-12-28T21:30:12Z",
-   "summary": "多分このあたりとルートアクセス管理機能で、Organizationsのルートを保護するのが良いのかな"
-  },
-  {
-   "id": "0367ebc05a2b9bb9",
-   "blog": "DevelopersIO（クラスメソッド）",
-   "category": "国内企業",
-   "title": "[レポート] AWS Quick でチームとエージェントが共同作業 ― Quick Docs、Flows、マルチエージェント #AWSreInvent",
-   "url": "https://dev.classmethod.jp/articles/20261229-aws-reinvent-2026-biz222/",
-   "publishedAt": "2026-12-28T17:02:40Z",
-   "summary": "AWS Quick なら、文書の作成から定型業務の自動化まで、チームと AI エージェントが 1 か所で進められます。re:Invent 2026 で紹介された Quick Doc"
   },
   {
    "id": "1725e19b80de4c91",
@@ -460,105 +595,6 @@
    "url": "https://blog.github.com/engineering/architecture-optimization/re-architecting-githubs-dns-building-a-simpler-more-resilient-stack/",
    "publishedAt": "2026-12-28T16:00:00Z",
    "summary": "When an internal DNS lookup failed at GitHub, identifying the root cause wasn't always str"
-  },
-  {
-   "id": "16cd85a9e0f5ad32",
-   "blog": "DevelopersIO（クラスメソッド）",
-   "category": "国内企業",
-   "title": "AgentCore harnessでデータ取り込みの失敗調査を自動化してみた",
-   "url": "https://dev.classmethod.jp/articles/agentcore-harness-data-pipeline-failure-triage/",
-   "publishedAt": "2026-12-28T13:54:05Z",
-   "summary": "データパイプラインの障害を自動調査するAI agentを構築してみました。Amazon Bedrock AgentCore harnessを使い、売上データを読ませずに、実行履歴や"
-  },
-  {
-   "id": "3845fca6e1c42d81",
-   "blog": "DevelopersIO（クラスメソッド）",
-   "category": "国内企業",
-   "title": "Zendeskコンタクトセンターで、着信した電話番号ごとにチケットのドロップダウンを自動選択してみた",
-   "url": "https://dev.classmethod.jp/articles/subaru-zendesk-contactcenter-contact-attribute/",
-   "publishedAt": "2026-12-28T12:53:59Z",
-   "summary": "着信した電話番号ごとに、Zendeskコンタクトセンターのチケットのドロップダウンフィールドを自動で選択してみました。Amazon Connect Customerのフローで設定し"
-  },
-  {
-   "id": "e880e512f864a4e4",
-   "blog": "DevelopersIO（クラスメソッド）",
-   "category": "国内企業",
-   "title": "[アップデート] AWS IAM Identity Center が複数の外部 ID プロバイダーをサポートしたので、Entra ID に加えて Okta を連携してみた",
-   "url": "https://dev.classmethod.jp/articles/202612-update-iam-identity-center-multiple-idps/",
-   "publishedAt": "2026-12-28T09:57:57Z",
-   "summary": "AWS IAM Identity Center が複数の外部 ID プロバイダーをサポートしました。Entra ID を連携済みの環境に Okta を追加し、サインインの挙動を確認"
-  },
-  {
-   "id": "5e0bc857bba55a0d",
-   "blog": "DevelopersIO（クラスメソッド）",
-   "category": "国内企業",
-   "title": "入社約1年を振り返ってみた",
-   "url": "https://dev.classmethod.jp/articles/gotanda-first-year-retrospective/",
-   "publishedAt": "2026-12-28T09:08:59Z",
-   "summary": "入社約1年の振り返りとして、広島での登壇について、書かせていただきました。"
-  },
-  {
-   "id": "c9ef29c797c54dbe",
-   "blog": "DevelopersIO（クラスメソッド）",
-   "category": "国内企業",
-   "title": "Claude Code の承認疲れを、筋肉の疲労に変えてみた",
-   "url": "https://dev.classmethod.jp/articles/hasuto-claude-code-approval-fatigue-hand-grip/",
-   "publishedAt": "2026-12-28T09:02:14Z",
-   "summary": "Claude Code の承認が続くと、脳が疲れますよね。それなら、その疲れを筋肉に回せば、筋トレもできて一石二鳥では？ そう閃いて、ハンドグリップを握らないとコマンドが通らない装"
-  },
-  {
-   "id": "ccfc6ee6bee86991",
-   "blog": "DevelopersIO（クラスメソッド）",
-   "category": "国内企業",
-   "title": "Claude 3D Buildsでダブルエナジードリンクヘッドセットを作ってみた",
-   "url": "https://dev.classmethod.jp/articles/claude-3d-builds-double-energy-drink-headset/",
-   "publishedAt": "2026-12-28T08:30:16Z",
-   "summary": "Claude 3D Buildsと3Dプリンターで、エナジードリンクを2本同時に飲めるヘッドセットを作りました。モデルの作成から印刷、組み立てまでの流れと、実際に使ってわかった改善"
-  },
-  {
-   "id": "62f5b317c55bda92",
-   "blog": "DevelopersIO（クラスメソッド）",
-   "category": "国内企業",
-   "title": "Claude Enterprise でアーティファクトの「組織全体での共有」をオフにしても、チャットとプロジェクトは共有できるのか検証してみた",
-   "url": "https://dev.classmethod.jp/articles/claude-enterprise-artifacts-org-sharing-off/",
-   "publishedAt": "2026-12-28T08:02:35Z",
-   "summary": "Claude Enterprise でアーティファクトの「組織全体での共有」をオフにすると、チャットやプロジェクトも共有できなくなるのか検証しました。制限されるのはアーティファクト"
-  },
-  {
-   "id": "9ce23bbfa707c4d8",
-   "blog": "DevelopersIO（クラスメソッド）",
-   "category": "国内企業",
-   "title": "【小ネタ】AgentCore GatewayからLambda関数URLを呼び出したときに発生した413エラーの原因はヘッダーサイズだった",
-   "url": "https://dev.classmethod.jp/articles/agentcore-gateway-header-size/",
-   "publishedAt": "2026-12-28T07:50:19Z",
-   "summary": "AgentCore GatewayからLambda関数URLを呼び出すと413エラーになり、その原因はヘッダーサイズでした！"
-  },
-  {
-   "id": "be99b416306b471e",
-   "blog": "DevelopersIO（クラスメソッド）",
-   "category": "国内企業",
-   "title": "【資料公開】AI Builders Day 2026で「AIエージェントを作るつもりがMCP Serverを作っていた件」というタイトルで登壇しました！",
-   "url": "https://dev.classmethod.jp/articles/ai-builders-day-2026-mcp-server/",
-   "publishedAt": "2026-12-28T07:49:42Z",
-   "summary": "AI Builders Day 2026の登壇で使用した資料を共有します！"
-  },
-  {
-   "id": "346d1d53285f2299",
-   "blog": "DevelopersIO（クラスメソッド）",
-   "category": "国内企業",
-   "title": "【Security Hub修復手順】[FSx.1] FSx for OpenZFS ファイルシステムでは、タグをバックアップとボリュームにコピーするように設定する必要があります",
-   "url": "https://dev.classmethod.jp/articles/securityhub-fsbp-remediation-fsx-1/",
-   "publishedAt": "2026-12-28T06:37:02Z",
-   "summary": "AWS SecurityHub 基礎セキュリティのベストプラクティスコントロール修復手順をご紹介します"
-  },
-  {
-   "id": "d96cefc6f9548ff6",
-   "blog": "DevelopersIO（クラスメソッド）",
-   "category": "国内企業",
-   "title": "Argo CDがプライベートリポジトリを読めなくなったので、Deploy Keyで直してみた",
-   "url": "https://dev.classmethod.jp/articles/argocd-private-repository-deploy-key/",
-   "publishedAt": "2026-12-28T06:35:31Z",
-   "summary": "リポジトリをプライベートにしたらArgo CDが読めなくなり、Deploy KeyとSealed Secretsで直しました。その手順と、直したのに画面でエラーが出るときの対処法を"
   },
   {
    "id": "234d24c37dd070ed",
@@ -3061,15 +3097,6 @@
    "url": "https://buildersbox.corp-sansan.com/entry/2026/12/10/110000",
    "publishedAt": "2026-12-10T02:00:00Z",
    "summary": "こんにちは、研究開発部の國本です。 この記事は、Sansan Advent Calendar 2026、10日目の記事です。 はじめに 研究開発部ではOCRや画像認識などのMLサー"
-  },
-  {
-   "id": "6ed02e26c3d444d3",
-   "blog": "GitHub Blog（Engineering）",
-   "category": "海外企業",
-   "title": "GitHub availability report: November 2026",
-   "url": "https://blog.github.com/news-insights/company-news/github-availability-report-november-2026/",
-   "publishedAt": "2026-12-10T01:36:41Z",
-   "summary": "In November, we experienced five incidents that resulted in degraded performance across Gi"
   },
   {
    "id": "547cd0b12ec651ee",
