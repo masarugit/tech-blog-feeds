@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-30T01:53:15Z",
+ "generatedAt": "2026-12-31T01:44:08Z",
  "days": 30,
  "feeds": [
   {
@@ -9,7 +9,7 @@
    "feedUrl": "https://dev.classmethod.jp/feed/",
    "error": "",
    "parsed": 30,
-   "latest": "2026-12-30T00:49:28Z"
+   "latest": "2026-12-31T00:13:09Z"
   },
   {
    "name": "メルカリ Engineering Blog",
@@ -50,7 +50,7 @@
   {
    "name": "Cybozu Inside Out",
    "ok": true,
-   "count": 5,
+   "count": 4,
    "feedUrl": "https://blog.cybozu.io/feed",
    "error": "",
    "parsed": 30,
@@ -149,7 +149,7 @@
   {
    "name": "TVer Tech Blog",
    "ok": true,
-   "count": 20,
+   "count": 19,
    "feedUrl": "https://techblog.tver.co.jp/feed",
    "error": "",
    "parsed": 30,
@@ -167,7 +167,7 @@
   {
    "name": "Netflix TechBlog",
    "ok": true,
-   "count": 8,
+   "count": 7,
    "feedUrl": "https://netflixtechblog.com/feed",
    "error": "",
    "parsed": 10,
@@ -198,7 +198,7 @@
    "feedUrl": "https://github.blog/engineering/feed/",
    "error": "",
    "parsed": 10,
-   "latest": "2026-12-29T16:00:00Z"
+   "latest": "2026-12-30T16:00:00Z"
   },
   {
    "name": "Shopify Engineering",
@@ -273,11 +273,11 @@
   {
    "name": "AWS Architecture Blog",
    "ok": true,
-   "count": 7,
+   "count": 10,
    "feedUrl": "https://aws.amazon.com/blogs/architecture/feed/",
    "error": "",
    "parsed": 20,
-   "latest": "2026-12-23T21:49:43Z"
+   "latest": "2026-12-30T18:16:58Z"
   },
   {
    "name": "Vercel Blog",
@@ -345,7 +345,7 @@
   {
    "name": "Expo Blog",
    "ok": true,
-   "count": 7,
+   "count": 6,
    "feedUrl": "https://expo.dev/blog/rss.xml",
    "error": "",
    "parsed": 50,
@@ -380,6 +380,141 @@
   }
  ],
  "items": [
+  {
+   "id": "efa4f4ebd9280cf8",
+   "blog": "DevelopersIO（クラスメソッド）",
+   "category": "国内企業",
+   "title": "[アップデート] Amazon Cognito の AdminResetUserPassword に MessageAction が追加され、リセットのメッセージを送らない指定ができるようになりました",
+   "url": "https://dev.classmethod.jp/articles/cognito-adminresetuserpassword-messageaction/",
+   "publishedAt": "2026-12-31T00:13:09Z",
+   "summary": "システムの仕様でサイレントリセットみたいなことをしたい要件に対応できるように"
+  },
+  {
+   "id": "63deb0de85910c47",
+   "blog": "DevelopersIO（クラスメソッド）",
+   "category": "国内企業",
+   "title": "ホワイトジグソーパズルを、ピースの形だけを手がかりに、四隅から順にプログラムで解いてみました（Claude Opus 4.8 で実況）",
+   "url": "https://dev.classmethod.jp/articles/white-jigsaw-puzzle-shape-only-solver/",
+   "publishedAt": "2026-12-31T00:08:52Z",
+   "summary": "色情報が一切ないピースの形だけで白いパズルを解くプログラムを作てみました。輪郭の細かさとピースサイズがいかに重要かを実験を通じて検証しています。"
+  },
+  {
+   "id": "4bf3e927f2b99578",
+   "blog": "DevelopersIO（クラスメソッド）",
+   "category": "国内企業",
+   "title": "AgentCore Evaluationsのオンデマンド評価で自作エージェントの誤答を評価してみた",
+   "url": "https://dev.classmethod.jp/articles/agentcore-evaluations-on-demand-evaluation/",
+   "publishedAt": "2026-12-31T00:00:14Z",
+   "summary": "Amazon Bedrock AgentCore Evaluationsのオンデマンド評価で、社内規程に答えるAIエージェントの正しい回答と誤答を採点しました。正解を渡さない場合と"
+  },
+  {
+   "id": "f2534df6119e5f88",
+   "blog": "AWS Architecture Blog",
+   "category": "海外企業",
+   "title": "Best practices for Well-Architected optimization with AWS Ops Agent – Part 3",
+   "url": "https://aws.amazon.com/blogs/architecture/best-practices-for-well-architected-optimization-with-aws-ops-agent-part-3/",
+   "publishedAt": "2026-12-30T18:16:58Z",
+   "summary": "In the final post of the series, put your Well-Architected optimization recommendations to"
+  },
+  {
+   "id": "51e9819f5e35f63b",
+   "blog": "AWS Architecture Blog",
+   "category": "海外企業",
+   "title": "Best practices for Well-Architected optimization with AWS Ops Agent – Part 2",
+   "url": "https://aws.amazon.com/blogs/architecture/best-practices-for-well-architected-optimization-with-aws-ops-agent-part-2/",
+   "publishedAt": "2026-12-30T18:16:43Z",
+   "summary": "Part 2 of the series goes deeper into tuning Well-Architected optimization in AWS Ops Agen"
+  },
+  {
+   "id": "1d7a4bf6768893fa",
+   "blog": "AWS Architecture Blog",
+   "category": "海外企業",
+   "title": "Best practices for Well-Architected optimization with AWS Ops Agent – Part 1",
+   "url": "https://aws.amazon.com/blogs/architecture/best-practices-for-well-architected-optimization-with-aws-ops-agent-part-1/",
+   "publishedAt": "2026-12-30T18:16:26Z",
+   "summary": "Well-Architected optimization, from AWS Support and integrated with AWS Ops Agent, continu"
+  },
+  {
+   "id": "d23eeee10321aa4a",
+   "blog": "DevelopersIO（クラスメソッド）",
+   "category": "国内企業",
+   "title": "AWS Systems Manager統合コンソールで他アカウントのノード詳細を表示するために必要な権限を調べてみた",
+   "url": "https://dev.classmethod.jp/articles/ssm-unified-console-cross-account-node-permissions/",
+   "publishedAt": "2026-12-30T17:09:03Z",
+   "summary": "AWS Systems Managerの統合コンソールで他アカウントのノード詳細を表示するには、ReadOnlyAccessに加えてssm:ExecuteAPIとiam:PassR"
+  },
+  {
+   "id": "5c2a5ed70382a20f",
+   "blog": "GitHub Blog（Engineering）",
+   "category": "海外企業",
+   "title": "Coding agents, automation, and Git under the hood: Top blog posts of 2026",
+   "url": "https://blog.github.com/ai-and-ml/generative-ai/coding-agents-automation-and-git-under-the-hood-top-blog-posts-of-2026/",
+   "publishedAt": "2026-12-30T16:00:00Z",
+   "summary": "Revisit the stories GitHub Blog readers turned to for building with agents and automating "
+  },
+  {
+   "id": "4ae43fe7e1fbece5",
+   "blog": "DevelopersIO（クラスメソッド）",
+   "category": "国内企業",
+   "title": "Claude Codeのコネクタで書き込み先を事前に宣言させるフックを作ってみた",
+   "url": "https://dev.classmethod.jp/articles/claude-code-write-intent-hook/",
+   "publishedAt": "2026-12-30T15:18:55Z",
+   "summary": "コネクタの書き込みを承認が必要な設定にしても、Claude Codeの確認画面では書き込み先が分かりません。書き込む前にClaudeに書き込み先を宣言させ、フックで照合してmacO"
+  },
+  {
+   "id": "63e9e4893631ef0d",
+   "blog": "DevelopersIO（クラスメソッド）",
+   "category": "国内企業",
+   "title": "Security Hub CSPMでIAM Access Analyzerの検出結果を絞るならリソースIDを使おう",
+   "url": "https://dev.classmethod.jp/articles/iam-access-analyzer-security-hub-cspm-filter-resource-account/",
+   "publishedAt": "2026-12-30T11:51:18Z",
+   "summary": "組織レベルのIAM Access Analyzerの検出結果は、Security Hub CSPMでリソースのあるアカウントのIDを指定しても表示されません。その理由と、リソースI"
+  },
+  {
+   "id": "88e966bcac13a5ca",
+   "blog": "DevelopersIO（クラスメソッド）",
+   "category": "国内企業",
+   "title": "[アップデート] AWSアカウントに支払いしきい値 (Payment Threshold) が追加されました",
+   "url": "https://dev.classmethod.jp/articles/aws-account-payment-threshold/",
+   "publishedAt": "2026-12-30T09:58:20Z",
+   "summary": "みなさんの期待とは異なる機能なのでご注意ください"
+  },
+  {
+   "id": "44435dff59fdbfe1",
+   "blog": "DevelopersIO（クラスメソッド）",
+   "category": "国内企業",
+   "title": "[アップデート] EC2のAllowed AMIsでAWS Organizationsの組織やOUを指定できるようになりました",
+   "url": "https://dev.classmethod.jp/articles/ec2-allowed-amis-organization-path/",
+   "publishedAt": "2026-12-30T07:49:15Z",
+   "summary": "EC2のAllowed AMIsで、許可するAMIの提供元にAWS Organizationsの組織やOUを指定できるようになりました。必要な設定の流れと制御できる範囲を整理し、組"
+  },
+  {
+   "id": "2f01f4c1a7124223",
+   "blog": "DevelopersIO（クラスメソッド）",
+   "category": "国内企業",
+   "title": "ReadOnlyAccessの更新で増えたアクションをIsDataPlaneで分類し、Denyを見直す",
+   "url": "https://dev.classmethod.jp/articles/iam-readonlyaccess-version-diff-isdataplane/",
+   "publishedAt": "2026-12-30T05:26:59Z",
+   "summary": "ReadOnlyAccessでs3:GetObjectなどを拒否しても、PartiQLやS3 Tablesなど別のアクションで認可される操作ではデータを取得できます。該当するアクシ"
+  },
+  {
+   "id": "15de455f33a08698",
+   "blog": "DevelopersIO（クラスメソッド）",
+   "category": "国内企業",
+   "title": "スライド作成SkillをStrands AgentsとAgentCore Code Interpreterで動かしてみた",
+   "url": "https://dev.classmethod.jp/articles/strands-agents-slide-skill-code-interpreter/",
+   "publishedAt": "2026-12-30T04:33:26Z",
+   "summary": "スライド作成SkillをStrands Agents（AgentCore Runtime + Code Interpreter）で動かしてスライドを作ってみました！"
+  },
+  {
+   "id": "a9705a701f307951",
+   "blog": "DevelopersIO（クラスメソッド）",
+   "category": "国内企業",
+   "title": "自宅k3sのPostgreSQLを毎日GCSにバックアップして、リストアまで確かめてみた",
+   "url": "https://dev.classmethod.jp/articles/k3s-postgresql-backup-gcs-restore/",
+   "publishedAt": "2026-12-30T01:58:57Z",
+   "summary": "自宅のラズパイが突然止まり、家計簿のDBがSSD1台にしかないと気づきました。そこで、k3sのCronJobでPostgreSQLを毎日Google Cloudにバックアップしまし"
+  },
   {
    "id": "279159bf04e49847",
    "blog": "DevelopersIO（クラスメソッド）",
@@ -417,15 +552,6 @@
    "summary": "マネージドログインのスタイル"
   },
   {
-   "id": "301adf017b9dffe0",
-   "blog": "DevelopersIO（クラスメソッド）",
-   "category": "国内企業",
-   "title": "【SSM Automation】マルチアカウント実行と各アカウントでの直接実行、どちらを採用するべきか",
-   "url": "https://dev.classmethod.jp/articles/ssm-automation-multi-account-execution-comparison/",
-   "publishedAt": "2026-12-29T18:14:27Z",
-   "summary": "SSMドキュメント（Automationランブック）を1つのアカウントで管理し、各アカウントへ共有して実行する方法として、中央アカウントからのマルチアカウント実行と、各アカウントで"
-  },
-  {
    "id": "c62d133d3e837bb5",
    "blog": "Android Developers Blog",
    "category": "公式・プラットフォーム",
@@ -442,96 +568,6 @@
    "url": "https://blog.github.com/security/niels-provos-on-bcrypt-honeypots-ai-agents-and-imagining-how-things-go-wrong/",
    "publishedAt": "2026-12-29T16:00:00Z",
    "summary": "The co-creator of bcrypt talks about writing crypto code in Canada, the alleged birth of t"
-  },
-  {
-   "id": "7269da43245a30e3",
-   "blog": "DevelopersIO（クラスメソッド）",
-   "category": "国内企業",
-   "title": "ローカルのkindでAWS Controllers for Kubernetes (ACK)を動かしてみる",
-   "url": "https://dev.classmethod.jp/articles/ack-local-kind-oidc/",
-   "publishedAt": "2026-12-29T15:39:13Z",
-   "summary": "ローカルのkindでAWS Controllers for Kubernetes (ACK)を動かし、S3バケットを作成、更新、削除してみました。AWSの認証にはOIDC連携を使い"
-  },
-  {
-   "id": "88b887fb9445d501",
-   "blog": "DevelopersIO（クラスメソッド）",
-   "category": "国内企業",
-   "title": "NVIDIA NeMo Switchyard は v0.1.0 から v0.5.0 でどう変わったのか整理してみた",
-   "url": "https://dev.classmethod.jp/articles/nemo-switchyard-v010-to-v050-evolution/",
-   "publishedAt": "2026-12-29T13:02:40Z",
-   "summary": "NVIDIA NeMo Switchyard の v0.1.0 から v0.5.0 までを、版ごとの主役と位置づけの変化で整理しました。プロキシから組み込みライブラリへの移行、v0"
-  },
-  {
-   "id": "438af0a8c2d8a9fe",
-   "blog": "DevelopersIO（クラスメソッド）",
-   "category": "国内企業",
-   "title": "MCPサーバーをApple containerで動かしてリソースを節約できるか試してみた",
-   "url": "https://dev.classmethod.jp/articles/apple-container-mcp-server-resource-usage/",
-   "publishedAt": "2026-12-29T12:57:41Z",
-   "summary": "MCPサーバーのためだけにColimaのVMを常駐させておくのがもったいないと感じたので、Apple containerに置き換えるとリソースを節約できるのか試してみました。メモリ"
-  },
-  {
-   "id": "b86e940ea3aae20b",
-   "blog": "DevelopersIO（クラスメソッド）",
-   "category": "国内企業",
-   "title": "Amazon Bedrock AgentCore GatewayからMicrosoft Fabricに繋いでみた",
-   "url": "https://dev.classmethod.jp/articles/agentcore-gateway-microsoft-fabric/",
-   "publishedAt": "2026-12-29T12:11:29Z",
-   "summary": "Amazon Bedrock AgentCore GatewayからMicrosoft Fabricに接続してみました！"
-  },
-  {
-   "id": "aeb4d0c03de1baba",
-   "blog": "DevelopersIO（クラスメソッド）",
-   "category": "国内企業",
-   "title": "SSM Session Managerのセッションログをマルチアカウントで集約してみる",
-   "url": "https://dev.classmethod.jp/articles/ssm-session-manager-logs-multi-account/",
-   "publishedAt": "2026-12-29T11:47:57Z",
-   "summary": "AWS Organizations環境で、各アカウントのSession Managerのセッションログを1つのアカウントへ集約する方法を紹介します。S3とCloudWatch Lo"
-  },
-  {
-   "id": "a057bf5259450701",
-   "blog": "DevelopersIO（クラスメソッド）",
-   "category": "国内企業",
-   "title": "Zendeskコンタクトセンターで、着信時にAWSのデータベースを参照してチケットフォームを切り替えてみた",
-   "url": "https://dev.classmethod.jp/articles/subaru-zendesk-contactcenter-lambda-dynamodb/",
-   "publishedAt": "2026-12-29T11:23:14Z",
-   "summary": "着信時にAmazon Connect CustomerのフローからLambdaでDynamoDBのデータを参照し、その結果に応じてZendeskコンタクトセンターのチケットフォーム"
-  },
-  {
-   "id": "eaf78eb3a18af90b",
-   "blog": "DevelopersIO（クラスメソッド）",
-   "category": "国内企業",
-   "title": "[登壇レポート] BigData-JAWS 勉強会 #36 で「S3 Tablesに直接書き込めるPutRows APIが追加されたのでLambdaからデータを送ってみた」という内容で登壇してきました #bdjaws #jawsug",
-   "url": "https://dev.classmethod.jp/articles/s3-tables-putrows-lambda/",
-   "publishedAt": "2026-12-29T11:17:31Z",
-   "summary": "S3 Tables に新しく追加された PutRows API を Lambda から試してみました。重複排除やコミット時間などは注意が必要です。"
-  },
-  {
-   "id": "b802706f011a660c",
-   "blog": "DevelopersIO（クラスメソッド）",
-   "category": "国内企業",
-   "title": "GuardDuty のサンプル検出を 1 種類だけ指定したら 5 件できたので、検出タイプごとに数えてみた",
-   "url": "https://dev.classmethod.jp/articles/guardduty-sample-findings-count/",
-   "publishedAt": "2026-12-29T10:09:05Z",
-   "summary": "GuardDuty のサンプル検出を作成する際、検出タイプを 1 種類指定しても実際には複数件の検出結果が生成されることがあります。検出タイプごとに何件作成されるのか、そして同じ検"
-  },
-  {
-   "id": "fb445fd5c4cb4895",
-   "blog": "DevelopersIO（クラスメソッド）",
-   "category": "国内企業",
-   "title": "【Security Hub修復手順】[ELB.10] Classic Load Balancer は、複数のアベイラビリティーゾーンにまたがっている必要があります",
-   "url": "https://dev.classmethod.jp/articles/securityhub-fsbp-remediation-elb-10/",
-   "publishedAt": "2026-12-29T10:06:58Z",
-   "summary": "AWS Security Hubの検出項目「ELB.10」に対応するため、Classic Load Balancerを複数のアベイラビリティーゾーンにまたがる設定に修復する手順をご"
-  },
-  {
-   "id": "812a856acc07c15d",
-   "blog": "DevelopersIO（クラスメソッド）",
-   "category": "国内企業",
-   "title": "Okta の Authentication policies で Authentication method chain を使って3要素認証してみる",
-   "url": "https://dev.classmethod.jp/articles/okta-authentication-method-chain-three-factor-authentication/",
-   "publishedAt": "2026-12-29T09:26:59Z",
-   "summary": "OktaのAuthentication method chainを使い、Google Authenticator、Okta Verify、パスワードをすべて必須にして、知識・所有・"
   },
   {
    "id": "332fdde12f6151b9",
@@ -3000,15 +3036,6 @@
    "summary": "Safari Technology Preview Release 258 is now available for download for macOS Golden Gate "
   },
   {
-   "id": "d114c4d5533cad6d",
-   "blog": "GitHub Blog（Engineering）",
-   "category": "海外企業",
-   "title": "Update on the May 2026 GitHub security incident",
-   "url": "https://blog.github.com/security/update-on-the-may-2026-github-security-incident/",
-   "publishedAt": "2026-12-10T22:01:44Z",
-   "summary": "We have completed our review of this incident. In this post, we’re sharing the root cause,"
-  },
-  {
    "id": "cb410a2646ea2589",
    "blog": "Meta Engineering",
    "category": "海外企業",
@@ -3952,42 +3979,6 @@
    "url": "https://techblog.lycorp.co.jp/ja/20261201b",
    "publishedAt": "2026-12-01T02:00:00Z",
    "summary": "こんにちは。LINEヤフーのGo言語サポートチームです。2026年9月11日に中野セントラルパークサウスで開催されたGo Conference 2026にブロンズスポンサーとして協"
-  },
-  {
-   "id": "1b6cf1046f40cb06",
-   "blog": "TVer Tech Blog",
-   "category": "国内企業",
-   "title": "【入社エントリー】TVer の広告データチームに入って半年、挑戦したこと",
-   "url": "https://techblog.tver.co.jp/entry/2026/12/01/094106",
-   "publishedAt": "2026-12-01T00:41:06Z",
-   "summary": "こんにちは！ 現在 TVer の広告プロダクト開発部でデータサイエンティストをしている三浦です。 この記事は TVer Advent Calendar 2026 1 日目の記事です"
-  },
-  {
-   "id": "153ce18ecff6205f",
-   "blog": "Netflix TechBlog",
-   "category": "海外企業",
-   "title": "How Netflix Turns Low-Fidelity Media into Production-Grade HDR with GlowNet",
-   "url": "https://netflixtechblog.com/how-netflix-turns-low-fidelity-media-into-production-grade-hdr-with-glownet-a13b8b1ae8da",
-   "publishedAt": "2026-11-30T17:01:05Z",
-   "summary": "Leo Isikdogan , Adam Davis, Francesco Luigi Giardiello, Benjamin Babcock, Carolyn Soo, Ana"
-  },
-  {
-   "id": "0527251291a5640b",
-   "blog": "Expo Blog",
-   "category": "公式・プラットフォーム",
-   "title": "Expo Router 58: even more native",
-   "url": "https://expo.dev/blog/expo-router-sdk-58-even-more-native",
-   "publishedAt": "2026-11-30T16:45:41Z",
-   "summary": "Expo Router 58 makes data loaders, server rendering, middleware, Native Tabs and Toolbar s"
-  },
-  {
-   "id": "0eb62ac4cfbb667c",
-   "blog": "Cybozu Inside Out",
-   "category": "国内企業",
-   "title": "［State of JS の運営者に聞く］10 年続くサーベイは、AI 時代にどう変わるのか",
-   "url": "https://blog.cybozu.io/entry/state-of-survey-interview",
-   "publishedAt": "2026-11-30T03:00:00Z",
-   "summary": "State of JS, HTML, CSS などを運営されている Sacha Greif さんにインタビューを行いました。長年の運営から、Web 技術の潮流を読み解きます。"
   }
  ]
 }
